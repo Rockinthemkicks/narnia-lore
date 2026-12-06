@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "notes": "Visual looks per setting (owner review, 2026-12-01). A production maps chapters to looks with 'chapter_looks' ({\"ch03\": \"winter\"}); a visual can override with its own 'look'. The grade is applied locally to already-made images at render time (free, cached), so paid images are never regenerated for a look. 'prompt' is appended to NEW image prompts in that chapter only when the production sets \"look_prompts\": true (changing a prompt means a new paid image). 'accent' colours the drawn graphics and chapter cards; the gold typography stays the brand colour. 'score' picks the original background-music bed for that chapter (modules/gaming/score.py). Narnia looks added 2026-12-06.",
+  "looks": {
+    "neutral": {
+      "label": "Neutral",
+      "grade": {},
+      "accent": "#D9B45A",
+      "card_tint": [
+        22,
+        18,
+        34
+      ],
+      "score": "neutral",
+      "prompt": ""
+    },
+    "wood_between_worlds": {
+      "label": "The Wood between the Worlds",
+      "grade": {
+        "gamma": 0.92,
+        "saturation": 1.15,
+        "contrast": 0.96,
+        "brightness": 1.04,
+        "temperature": 0.03,
+        "shadows": [
+          20,
+          60,
+          40
+        ],
+        "shadows_amount": 0.16,
+        "highlights": [
+          255,
+          236,
+          170
+        ],
+        "highlights_amount": 0.2,
+        "bloom": 0.45,
+        "vignette": 0.12
+      },
+      "accent": "#9CCB6A",
+      "accent_2": "#F2D27A",
+      "card_tint": [
+        16,
+        34,
+        22
+      ],
+      "score": "wonder",
+      "prompt": "Colour: drowsy green-gold woodland light, still air, sunlight filtering through dense leaves, quiet and dreamlike."
+    },
+    "charn": {
+      "label": "Charn",
+      "grade": {
+        "gamma": 0.88,
+        "saturation": 0.85,
+        "contrast": 1.08,
+        "brightness": 0.96,
+        "temperature": 0.1,
+        "shadows": [
+          60,
+          20,
+          20
+        ],
+        "shadows_amount": 0.2,
+        "highlights": [
+          255,
+          120,
+          70
+        ],
+        "highlights_amount": 0.22,
+        "vignette": 0.22
+      },
+      "accent": "#D2553C",
+      "accent_2": "#F0A05A",
+      "card_tint": [
+        38,
+        14,
+        12
+      ],
+      "score": "industrial",
+      "prompt": "Colour: a dim, dying red sun, dusty crimson and rust tones, vast silent ruins, long shadows."
+    },
+    "winter": {
+      "label": "Endless winter",
+      "grade": {
+        "gamma": 0.95,
+        "saturation": 0.8,
+        "contrast": 1.02,
+        "brightness": 1.06,
+        "temperature": -0.1,
+        "shadows": [
+          30,
+          50,
+          90
+        ],
+        "shadows_amount": 0.2,
+        "highlights": [
+          220,
+          240,
+          255
+        ],
+        "highlights_amount": 0.2,
+        "bloom": 0.35,
+        "vignette": 0.12
+      },
+      "accent": "#8EC3E8",
+      "accent_2": "#E6F2FF",
+      "card_tint": [
+        14,
+        22,
+        38
+      ],
+      "score": "frost",
+      "prompt": "Colour: cold blue-white snow light, frosted forest, pale silver sky, breath visible in the air."
+    },
+    "golden_age": {
+      "label": "Golden age",
+      "grade": {
+        "gamma": 0.9,
+        "saturation": 1.2,
+        "contrast": 1.02,
+        "brightness": 1.06,
+        "temperature": 0.08,
+        "shadows": [
+          50,
+          35,
+          20
+        ],
+        "shadows_amount": 0.12,
+        "highlights": [
+          255,
+          220,
+          150
+        ],
+        "highlights_amount": 0.22,
+        "bloom": 0.4,
+        "vignette": 0.1
+      },
+      "accent": "#E3B451",
+      "accent_2": "#F5E6B8",
+      "card_tint": [
+        34,
+        26,
+        12
+      ],
+      "score": "wonder",
+      "prompt": "Colour: warm spring and summer gold, banners, sea light, a joyful festival atmosphere."
+    },
+    "southern_desert": {
+      "label": "Southern desert empire",
+      "grade": {
+        "gamma": 0.9,
+        "saturation": 1.15,
+        "contrast": 1.06,
+        "brightness": 1.05,
+        "temperature": 0.12,
+        "shadows": [
+          70,
+          40,
+          30
+        ],
+        "shadows_amount": 0.14,
+        "highlights": [
+          255,
+          200,
+          120
+        ],
+        "highlights_amount": 0.2,
+        "vignette": 0.14
+      },
+      "accent": "#E08A3C",
+      "accent_2": "#3FA7A0",
+      "card_tint": [
+        40,
+        24,
+        14
+      ],
+      "score": "sunset",
+      "prompt": "Colour: hot desert sun, terracotta, saffron and deep turquoise, crowded terraced city, heat haze."
+    },
+    "underland": {
+      "label": "Underground realm",
+      "grade": {
+        "gamma": 0.8,
+        "saturation": 0.9,
+        "contrast": 1.1,
+        "brightness": 0.92,
+        "temperature": -0.02,
+        "shadows": [
+          20,
+          30,
+          40
+        ],
+        "shadows_amount": 0.24,
+        "highlights": [
+          120,
+          220,
+          180
+        ],
+        "highlights_amount": 0.18,
+        "vignette": 0.28
+      },
+      "accent": "#5FBF9A",
+      "accent_2": "#B07AE0",
+      "card_tint": [
+        10,
+        18,
+        20
+      ],
+      "score": "neutral",
+      "prompt": "Colour: deep underground caverns, faint green lamplight, dark glassy water, quiet and oppressive."
+    },
+    "new_creation": {
+      "label": "Creation and endings",
+      "grade": {
+        "gamma": 0.88,
+        "saturation": 1.25,
+        "contrast": 1.0,
+        "brightness": 1.08,
+        "temperature": 0.05,
+        "shadows": [
+          30,
+          30,
+          70
+        ],
+        "shadows_amount": 0.12,
+        "highlights": [
+          255,
+          240,
+          200
+        ],
+        "highlights_amount": 0.26,
+        "bloom": 0.6,
+        "vignette": 0.08
+      },
+      "accent": "#F2C14E",
+      "accent_2": "#7FB8FF",
+      "card_tint": [
+        18,
+        18,
+        36
+      ],
+      "score": "wonder",
+      "prompt": "Colour: first dawn light breaking over a newborn land, luminous gold and fresh green, stars fading in a deep blue sky."
+    }
+  }
+}

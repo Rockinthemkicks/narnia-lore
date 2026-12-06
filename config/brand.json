@@ -1,0 +1,13 @@
+{
+  "name": "CHANNEL NAME TBD",
+  "tagline": null,
+  "logo": null,
+  "colors": {
+    "accent": "#E3B451",
+    "accent_2": "#2F6FB0",
+    "highlight": "#9CCB6A",
+    "text": "#F4EEDF",
+    "background": "#0F1420"
+  },
+  "notes": "Brand for the Narnia lore channel (set up 2026-12-06). The owner hasn't named the channel yet: while the name is 'CHANNEL NAME TBD' uploads refuse to run. Set the real name here (avoid putting 'Narnia' itself in the channel name: it's a trademark). 'logo' is a path relative to the repo (transparent PNG). Colours are hex strings. Changing these restyles only locally drawn cards, thumbnails and text; generated illustrations are never regenerated for branding."
+}

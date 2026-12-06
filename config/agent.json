@@ -1,0 +1,39 @@
+{
+  "notes": "Settings for the autonomous Narnia lore channel agent (owner decision 2026-12-06: same standing authorization as Unplayed History; it runs the channel on its own and keeps learning). Change limits here; the agent never raises them. These limits are this channel's own and are separate from Unplayed History's.",
+  "monthly_cap_usd": 30,
+  "episode_cap_usd": 10,
+  "run_cap_usd": 8,
+  "episodes_dir": "episodes/narnia",
+  "scout": {
+    "lookback_days": 30,
+    "queries": [
+      "Narnia lore",
+      "Chronicles of Narnia explained",
+      "Narnia theory",
+      "Magician's Nephew",
+      "Narnia Netflix Greta Gerwig",
+      "Aslan explained",
+      "White Witch Jadis",
+      "Narnia timeline",
+      "Narnia books vs movies",
+      "C.S. Lewis Narnia",
+      "fantasy lore explained"
+    ],
+    "min_views": 5000,
+    "min_seconds": 240,
+    "top": 15
+  },
+  "key_dates": {
+    "notes": "Planning calendar from news reports checked 2026-12-06 (Netflix Tudum, Variety). Re-verify against an official source before any video states a date.",
+    "netflix_nephew_imax_previews": "2027-02-10",
+    "netflix_nephew_theaters": "2027-02-12",
+    "netflix_nephew_streaming": "2027-04-02",
+    "source": "https://www.netflix.com/tudum/articles/narnia-release-date"
+  },
+  "content_plan": {
+    "pre_release": "Until the film opens: book-canon explainers that set up The Magician's Nephew (creation, Jadis, Charn, the Wood between the Worlds, Digory and Polly, the wardrobe's origin, reading order) and 'what to know before the movie'. Cite only official sources or reputable press for anything about the film; label it as reported.",
+    "release_window": "From the theatrical release: book-vs-film comparisons, easter eggs and 'what the movie changed', each with a clear spoiler warning in the title or thumbnail and the first seconds. Never use footage, stills or trailer frames.",
+    "evergreen": "Deep dives across all seven books (characters, places, theology and symbolism as interpretation, Lewis's inspirations as real-world facts), roundups ('every king and queen of Narnia'), and timeline videos."
+  },
+  "channel_focus": "Long-form lore documentaries about The Chronicles of Narnia: book canon first, adaptations compared as separate continuities. Respectful toward the books' religious themes: present allegory and symbolism as interpretation with sources, never mock or preach."
+}

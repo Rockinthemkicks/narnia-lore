@@ -1,0 +1,218 @@
+{
+  "franchise_id": "narnia",
+  "name": "The Chronicles of Narnia",
+  "notes": "The engine calls each work a 'game' (field name kept for compatibility). Here a 'game' is a book or an adaptation. In research.json, source type primary_game means the books themselves (locator: book title + chapter number); official = the C.S. Lewis Company, the publishers, Netflix/studio press releases; secondary = biographies, scholarship, reputable press; community = fan wikis and forums (never enough on their own).",
+  "publisher_policy": {
+    "name": "C.S. Lewis Company / estate, publishers and film studios",
+    "url": null,
+    "summary_for_review": "No published fan-content policy recorded. Treat everything as fully copyrighted: the novels (Lewis died in 1963, so they are still in copyright in the UK and US), Pauline Baynes's original illustrations, the 1979 animated film, the BBC series, the Walden/Disney/Fox films and the Netflix film (including trailers, stills, posters, music and logos). Commentary and analysis in our own words is the channel's whole approach: no footage, no stills, no film music, no scans of illustrations, no readings of the text beyond a few words quoted for discussion. Re-check before every publication.",
+    "checked": "2026-12-06"
+  },
+  "continuities": {
+    "books": {
+      "label": "The seven novels (canon)",
+      "note": "C.S. Lewis's seven Chronicles, 1950-1956. The only canon. When adaptations differ, the books win and the difference is named as an adaptation change."
+    },
+    "animated-1979": {
+      "label": "1979 animated film",
+      "note": "Adaptation of The Lion, the Witch and the Wardrobe. Not canon."
+    },
+    "bbc": {
+      "label": "BBC television series (1988-1990)",
+      "note": "Adapts four books. Not canon; separate from every film continuity."
+    },
+    "walden-films": {
+      "label": "Walden Media film series (2005-2010)",
+      "note": "Three films (Disney, then 20th Century Fox). Its changes (added scenes, merged characters, altered timelines) are not book canon and do not carry into the Netflix films."
+    },
+    "netflix": {
+      "label": "Netflix / Greta Gerwig films (2027 onward)",
+      "note": "A new continuity starting with Narnia: The Magician's Nephew. Nothing from the Walden films carries over unless an official source says so. Pre-release claims (cast, plot, changes) must cite official Netflix sources or reputable press, and are labelled as reported, not confirmed."
+    }
+  },
+  "games": [
+    {
+      "id": "lww",
+      "title": "The Lion, the Witch and the Wardrobe",
+      "continuity": "books",
+      "published": 1950,
+      "chronological_order": 2
+    },
+    {
+      "id": "caspian",
+      "title": "Prince Caspian",
+      "continuity": "books",
+      "published": 1951,
+      "chronological_order": 4
+    },
+    {
+      "id": "dawn-treader",
+      "title": "The Voyage of the Dawn Treader",
+      "continuity": "books",
+      "published": 1952,
+      "chronological_order": 5
+    },
+    {
+      "id": "silver-chair",
+      "title": "The Silver Chair",
+      "continuity": "books",
+      "published": 1953,
+      "chronological_order": 6
+    },
+    {
+      "id": "horse-boy",
+      "title": "The Horse and His Boy",
+      "continuity": "books",
+      "published": 1954,
+      "chronological_order": 3
+    },
+    {
+      "id": "nephew",
+      "title": "The Magician's Nephew",
+      "continuity": "books",
+      "published": 1955,
+      "chronological_order": 1
+    },
+    {
+      "id": "last-battle",
+      "title": "The Last Battle",
+      "continuity": "books",
+      "published": 1956,
+      "chronological_order": 7
+    },
+    {
+      "id": "lww-1979",
+      "title": "The Lion, the Witch and the Wardrobe (1979 animated film)",
+      "continuity": "animated-1979"
+    },
+    {
+      "id": "bbc-lww",
+      "title": "The Lion, the Witch and the Wardrobe (BBC, 1988)",
+      "continuity": "bbc"
+    },
+    {
+      "id": "bbc-caspian-dt",
+      "title": "Prince Caspian and The Voyage of the Dawn Treader (BBC, 1989)",
+      "continuity": "bbc"
+    },
+    {
+      "id": "bbc-silver-chair",
+      "title": "The Silver Chair (BBC, 1990)",
+      "continuity": "bbc"
+    },
+    {
+      "id": "film-lww",
+      "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (2005 film)",
+      "continuity": "walden-films"
+    },
+    {
+      "id": "film-caspian",
+      "title": "The Chronicles of Narnia: Prince Caspian (2008 film)",
+      "continuity": "walden-films"
+    },
+    {
+      "id": "film-dawn-treader",
+      "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader (2010 film)",
+      "continuity": "walden-films"
+    },
+    {
+      "id": "netflix-nephew",
+      "title": "Narnia: The Magician's Nephew (Netflix, Greta Gerwig)",
+      "continuity": "netflix"
+    }
+  ],
+  "release_info": {
+    "policy": "Release dates, cast and platforms for upcoming adaptations are NOT trusted from this file. Verify them against an official Netflix source (Tudum / Netflix press) or reputable trade press at research time and record that source in the dossier. config/agent.json key_dates is a planning calendar only.",
+    "verify_url": "https://www.netflix.com/tudum/articles/narnia-release-date"
+  },
+  "protected_terms": [
+    "Narnia",
+    "Narnian",
+    "Chronicles of Narnia",
+    "C.S. Lewis",
+    "C. S. Lewis",
+    "Pauline Baynes",
+    "Aslan",
+    "Jadis",
+    "White Witch",
+    "Tumnus",
+    "Mr Tumnus",
+    "Mr. Tumnus",
+    "Maugrim",
+    "Fenris Ulf",
+    "Pevensie",
+    "Lucy Pevensie",
+    "Edmund",
+    "Susan Pevensie",
+    "Peter Pevensie",
+    "Digory",
+    "Digory Kirke",
+    "Professor Kirke",
+    "Polly Plummer",
+    "Uncle Andrew",
+    "Andrew Ketterley",
+    "Fledge",
+    "Caspian",
+    "Miraz",
+    "Trumpkin",
+    "Trufflehunter",
+    "Nikabrik",
+    "Reepicheep",
+    "Doctor Cornelius",
+    "Eustace",
+    "Eustace Scrubb",
+    "Jill Pole",
+    "Puddleglum",
+    "Rilian",
+    "Lady of the Green Kirtle",
+    "Ramandu",
+    "Coriakin",
+    "Shasta",
+    "Aravis",
+    "Bree",
+    "Hwin",
+    "Rabadash",
+    "Tisroc",
+    "Lasaraleen",
+    "Tirian",
+    "Tash",
+    "Emeth",
+    "Rishda",
+    "Cair Paravel",
+    "Charn",
+    "Calormen",
+    "Archenland",
+    "Telmar",
+    "Telmarine",
+    "Tashbaan",
+    "Underland",
+    "Bism",
+    "Harfang",
+    "Deplorable Word",
+    "Wood between the Worlds",
+    "Lantern Waste",
+    "Stone Table",
+    "Netflix",
+    "Disney",
+    "Walden Media",
+    "20th Century Fox",
+    "Greta Gerwig",
+    "BBC",
+    "Daniel Craig",
+    "Meryl Streep",
+    "Carey Mulligan",
+    "Emma Mackey",
+    "Tilda Swinton",
+    "Liam Neeson",
+    "James McAvoy",
+    "Georgie Henley",
+    "Skandar Keynes",
+    "William Moseley",
+    "Anna Popplewell",
+    "Ben Barnes",
+    "Will Poulter"
+  ],
+  "protected_terms_note": "Whole-word match, case-insensitive, in image prompts only. Everyday words that are also names (beaver, jewel, strawberry, puzzle) are left out on purpose: describe an unnamed original creature instead of naming the character.",
+  "about_text": "About this video: an independent fan documentary about the world of C.S. Lewis's Chronicles of Narnia. Narration is an AI voice; illustrations are original AI-generated artwork, not from any film, series or book edition. Facts are researched against the sources listed above (book references by chapter); interpretations are presented as interpretations.",
+  "affiliation_text": "Not affiliated with or endorsed by the C.S. Lewis Company, the publishers, Netflix or any studio. The Chronicles of Narnia, its names and trademarks belong to their owners. Short references are for commentary and discussion."
+}
