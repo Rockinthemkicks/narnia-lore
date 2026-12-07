@@ -213,3 +213,12 @@ def test_produce_workflow_commits_the_ledger_and_keeps_safeguards():
     assert 'HO_SPEND_LEDGER: ${{ github.workspace }}/channel/spend_ledger.jsonl' in text
     assert "git add channel/spend_ledger.jsonl" in text and "actions/cache/save@v4\n        with:\n          path: |\n            ~/.historical_oddities" not in text
     assert 'if [ "$CONFIRM" != "RUN" ]' in text and "budget_gate" in text and "episodes/narnia/$SLUG" in text
+
+
+def test_workflow_steps_have_no_empty_with_blocks():
+    import glob
+    import yaml
+    for f in glob.glob(os.path.join(ROOT, ".github", "workflows", "*.yml")):
+        for job in yaml.safe_load(open(f))["jobs"].values():
+            for step in job["steps"]:
+                assert not ("with" in step and step["with"] is None), (f, step)
