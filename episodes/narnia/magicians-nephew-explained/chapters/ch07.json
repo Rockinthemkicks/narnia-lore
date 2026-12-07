@@ -1,0 +1,145 @@
+{
+  "chapter_id": "ch07",
+  "summary": "Digory's errand, the garden, the temptation, the tree.",
+  "segments": [
+    {
+      "narration": "Then the lion turns to Digory. Before this new world is even a day old, he says, an evil has already entered it, and Digory is the one who woke it and brought it here.",
+      "claim_ids": [
+        "C18"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_lion_boy",
+          "kind": "illustration",
+          "prompt": "Solemn, gentle, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands looking up, ashamed but brave, at a great golden lion with a deep shaggy mane and kind, solemn eyes who looks down at him kindly and seriously, in a sunlit meadow of a new world. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Digory owns up. And he asks, nervously, for one thing: help for his dying mother.",
+      "claim_ids": [
+        "C18",
+        "C21"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_lion_boy",
+          "motion": "zoom_to:0.35,0.5,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "The lion gives him a task instead. Far to the west, beyond the mountains, there is a walled garden on a green hill. Digory must go there, pick an apple, and bring it back.",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_west",
+          "kind": "illustration",
+          "prompt": "Wondrous, cinematic, non-graphic. Seen from high above, a range of snowy mountains with a green valley and a blue lake beyond, and far off on a steep green hill a small circular garden enclosed by a high green wall, golden evening light. No people, no text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "narration": "For the journey, Strawberry the cab horse is given wings, and a new name: Fledge. And Frank the cab driver, with his wife Helen, brought over from London, will be the new world's first king and queen.",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "img_fledge",
+          "kind": "illustration",
+          "prompt": "Joyful, adventurous, non-graphic. a stout, gentle brown cab horse now with great feathered wings the colour of chestnut and copper flies over mountain peaks with a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches on its back, the children holding on and laughing, clouds below. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "At the garden's golden gates, a sign tells them to take its fruit for others, never for yourself. Polly waits outside. Digory goes in alone, and picks an apple.",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_gates",
+          "kind": "illustration",
+          "prompt": "Mysterious, wondrous, non-graphic. Tall closed golden gates set in a high wall of green turf on a hilltop at dawn, the top of a great tree with silvery fruit just visible over the wall, faint old letters on the gate too small to read. No people, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Then he realises he isn't alone. Jadis is there too. She has climbed over the wall, and she has already eaten one.",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "img_garden_queen",
+          "kind": "illustration",
+          "prompt": "Tense, suspenseful, non-graphic. In a quiet walled garden under a great tree with silvery fruit, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands half in shadow, her face now deathly white, holding a half-eaten apple, while a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches holds a single shining apple close to his chest. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "She tempts him. Eat one yourself, she says, and live forever. When that fails, she finds the thing that truly hurts. Take it home to your mother, and she'll be well. No one need ever know.",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_garden_queen",
+          "motion": "zoom_to:0.35,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "It's the hardest choice in the book. Digory thinks of his mother, and of his promise to the lion, and he says no. He flies back with the apple.",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_fledge",
+          "motion": "zoom_to:0.5,0.5,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "The lion has him plant it. A tree springs up, and its scent will keep the witch away from this land for a very long time. She has got what she wanted, the lion says: endless days. But they will only ever be misery to her.",
+      "claim_ids": [
+        "C22",
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "img_new_tree",
+          "kind": "illustration",
+          "prompt": "Joyful, solemn, non-graphic. A young tree with silvery apples stands by a riverbank in a new green land, a crowd of animals gathered around it, a great golden lion with a deep shaggy mane and kind, solemn eyes beside it, and a cheerful, ruddy London cab driver in a bowler hat and heavy coat and a kind countrywoman in simple crowns of leaves and gold standing proudly, golden light. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "kind": "text_card",
+          "style": "title",
+          "heading": "THE TREE OF PROTECTION",
+          "lines": [
+            "Keeps the witch away for a very long time"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_new_tree"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "chapter_id": "ch08",
+  "summary": "Digory's mother, the rings buried, the wardrobe, the Professor.",
+  "segments": [
+    {
+      "narration": "And then, the gift. The lion gives Digory an apple from the new tree, to take home to his mother.",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_gift",
+          "kind": "illustration",
+          "prompt": "Tender, warm, non-graphic. a great golden lion with a deep shaggy mane and kind, solemn eyes gently watches as a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches holds a single glowing silvery apple in both hands, eyes full of hope, soft golden light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Back in London, she eats it, and she gets well.",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "id": "img_mother",
+          "kind": "illustration",
+          "prompt": "Tender, hopeful, non-graphic. A bright Edwardian bedroom with the curtains open to sunshine, a woman sitting up in bed smiling with colour returning to her face, a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches beside her holding an apple core, flowers on the sill. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Digory buries the core in the back garden, with the magic rings buried around it, so that no one can ever use them again. The core grows into a fine apple tree.",
+      "claim_ids": [
+        "C24"
+      ],
+      "visuals": [
+        {
+          "id": "img_backyard",
+          "kind": "illustration",
+          "prompt": "Gentle, quiet, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches kneels in a small London back garden, pressing earth down with his hands, a little ring of tiny yellow and green rings half-buried in the soil around the spot, evening light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Years later, a storm blows that tree down. Digory, grown up now, doesn't want to lose the wood, so he has it made into a wardrobe, and keeps it in his big house in the country.",
+      "claim_ids": [
+        "C24"
+      ],
+      "visuals": [
+        {
+          "id": "img_wardrobe",
+          "kind": "illustration",
+          "prompt": "Mysterious, inviting, non-graphic. A tall, heavy old wooden wardrobe with carved doors stands alone in an otherwise empty room of a large English country house, a window letting in pale sunlight, dust motes in the air, one door slightly open. No people, no text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "That boy becomes a famous professor. And one day, during a war, four children come to stay at his house. The youngest finds a wardrobe in an empty room.",
+      "claim_ids": [
+        "C25"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_wardrobe",
+          "motion": "zoom_to:0.5,0.5,0.7"
+        }
+      ]
+    },
+    {
+      "narration": "She walks through it into a snowy wood, with a lamp-post burning in the middle of it. And the queen who rules that frozen land is named Jadis.",
+      "claim_ids": [
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamppost_snow",
+          "kind": "illustration",
+          "prompt": "Atmospheric, wondrous, non-graphic. An old iron street lamp glowing warmly alone in the middle of a snowy pine wood at dusk, snow falling softly, footprints leading towards it. No people, no text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "The rings, the bell, the witch, the lamp-post, the wardrobe. Every piece of that famous first adventure was set up here.",
+      "claim_ids": [
+        "C24",
+        "C26"
+      ],
+      "visuals": [
+        {
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "FROM A RING TO A WARDROBE",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "rings",
+            "bell",
+            "witch",
+            "lamp-post",
+            "wardrobe"
+          ],
+          "events": [
+            {
+              "year": "1",
+              "label": "THE RINGS",
+              "sub": "into the wood",
+              "look": "wood_between_worlds"
+            },
+            {
+              "year": "2",
+              "label": "THE BELL",
+              "sub": "a dead world",
+              "look": "charn"
+            },
+            {
+              "year": "3",
+              "label": "THE WITCH",
+              "sub": "follows them",
+              "look": "charn"
+            },
+            {
+              "year": "4",
+              "label": "THE LAMP-POST",
+              "sub": "grows from iron",
+              "look": "new_creation"
+            },
+            {
+              "year": "5",
+              "label": "THE WARDROBE",
+              "sub": "from the apple tree",
+              "look": "winter"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

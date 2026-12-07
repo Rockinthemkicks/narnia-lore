@@ -1,0 +1,133 @@
+{
+  "chapter_id": "ch04",
+  "summary": "Charn, the bell, Jadis and the Deplorable Word.",
+  "segments": [
+    {
+      "narration": "The next pool leads somewhere dead. A vast, empty city under a huge red sun that looks old and tired. Nothing moves. Not a bird. Not a weed.",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_dead_city",
+          "kind": "illustration",
+          "prompt": "Atmospheric, somber, non-graphic. A vast ancient city of enormous dark stone palaces, towers and empty courtyards, utterly lifeless and silent, under a huge, low, dim red sun in a dark sky, everything washed in dull red light. No people, no text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "The children wander through empty courtyards into a great hall, lined with figures sitting perfectly still, in rich robes and crowns.",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "img_hall_figures",
+          "kind": "illustration",
+          "prompt": "Mysterious, eerie, non-graphic. A very long stone hall lined on both sides with richly dressed seated figures in crowns and robes, perfectly still like waxworks, dust on their velvet, dim red light from high windows, the row disappearing into shadow. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Down the line, the faces change. The first look kind and wise. Further along they turn proud, then cruel, then cruel and hopeless. The last is a tall woman, with a face of fierce and terrible beauty.",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_queen_throne",
+          "motion": "zoom_to:0.5,0.3,0.4"
+        }
+      ]
+    },
+    {
+      "narration": "In the middle of the hall stands a little golden arch with a bell, a small hammer, and a rhyme. Strike the bell and face the danger, it says, or spend your life wondering what would have happened if you had.",
+      "claim_ids": [
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "img_bell",
+          "kind": "illustration",
+          "prompt": "Mysterious, still, non-graphic. Close view of a small golden arch on a stone pillar, a little golden bell hanging from it, a tiny golden hammer resting beside it, faint old letters carved in the stone pillar too worn to read, dim red light. No readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "kind": "reuse",
+          "of": "img_bell_hall",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "Polly wants to leave. Digory grabs her wrist, and strikes the bell. The note swells and swells, until part of the roof comes crashing down, and the tall woman rises from her throne.",
+      "claim_ids": [
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "img_queen_rises",
+          "kind": "illustration",
+          "prompt": "Tense, dramatic, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown rises from her stone throne at the end of a long hall, eyes open and blazing, while dust and broken stone fall from the roof in the distance, deep red light. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stand small in the foreground, seen from behind. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "She is Jadis, the last queen of Charn. And she tells them, proudly, what happened to her world.",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_queen_rises",
+          "motion": "zoom_to:0.5,0.35,0.5"
+        }
+      ]
+    },
+    {
+      "narration": "She fought a war against her own sister. When her sister was about to win, Jadis spoke the Deplorable Word, a secret word that ended every living thing in her world except herself. Then she put herself to sleep, to wait for someone to ring the bell.",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "THE DEPLORABLE WORD",
+          "lines": [
+            "The Magician's Nephew, ch. 5"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_dead_city"
+        },
+        {
+          "kind": "reuse",
+          "of": "img_dead_city",
+          "motion": "zoom_to:0.4,0.5,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "The children have just woken the one person who ended a world.",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_queen_throne",
+          "motion": "zoom_to:0.5,0.4,0.7"
+        }
+      ]
+    }
+  ]
+}

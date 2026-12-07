@@ -1,0 +1,20 @@
+{
+  "research": {
+    "by": "owner",
+    "note": "agent, standing owner authorization (2026-12-06); all free checks passed",
+    "hash": "f945dae0fea66d0245d90654263d9648ee01927b30a69168e4bf607f183cfd99",
+    "at": "2026-12-07T03:51:21+00:00"
+  },
+  "outline": {
+    "by": "owner",
+    "note": "agent, standing owner authorization (2026-12-06); all free checks passed",
+    "hash": "74c83602450d2e6dba2a07ef1723c1453d091edec0053c50a925de154d71ebec",
+    "at": "2026-12-07T03:52:49+00:00"
+  },
+  "script": {
+    "by": "owner",
+    "note": "agent, standing owner authorization (2026-12-06); all free checks passed; claim check, copy check and storyboard rights/IP check passed; free dry-run preview QC passed",
+    "hash": "f89b812739ab859900b72653cafa524576a52c51590bff6cec73506be43a8459",
+    "at": "2026-12-07T03:52:50+00:00"
+  }
+}

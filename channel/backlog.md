@@ -7,8 +7,28 @@ and moves made topics to "Done" with the video link.
 Planning calendar (re-verify before stating dates): Netflix's *Narnia: The Magician's Nephew* — IMAX previews
 Feb 10, 2027; theaters Feb 12, 2027; Netflix Apr 2, 2027.
 
+## Weekly scout, 2026-12-06 (agent)
+
+Phase: **pre-release** (today 2026-12-06; Netflix Tudum, checked today, confirms IMAX previews Feb 10, theaters
+Feb 12, Netflix Apr 2, 2027). The first trailer came out in mid-October 2026 (GamesRadar+, 13 Oct), so
+"what to know before the movie" searches are already live. YouTube: no channel videos yet, so no own data;
+outside benchmarks from the playbook's outlier table: Narnia nostalgia (2005 cast "then and now", 5.7x) and film
+news/controversy (Gerwig/Aslan casting, 3-5x) are beating channel averages; full-story explainers do well in
+neighbouring fantasy niches ("The ENTIRE Story of Final Fantasy VII Explained", 8.3x). Book-canon explainers of
+The Magician's Nephew itself look under-served next to film-news reaction videos.
+
+Ranked ideas (demand · fit · timing · competition):
+1. **The Magician's Nephew explained: how Narnia began (before the movie)** — trailer interest + full-story
+   format that outperforms in fantasy lore; exact fit; best now (2 months out); mostly reaction/news competition. **Picked: in production.**
+2. Who is the White Witch? Her full story from her dead world to the hundred-year winter — high curiosity after
+   the trailer; strong fit; good for January.
+3. The right order to read Narnia (publication vs chronological) — perennial search; spikes before the film.
+4. Every confirmed detail about Gerwig's Narnia so far (official sources only) — high demand but crowded with
+   news channels and goes stale; do close to release if at all.
+5. The world that died: the full history of Charn and the Deplorable Word — deep cut, pairs with #2.
+
 ## Phase 1 — before the film (now to Feb 2027): set up The Magician's Nephew
-1. The Magician's Nephew explained: how Narnia began (creation, the song, the first animals) — "before the movie" hook
+1. The Magician's Nephew explained: how Narnia began — IN PRODUCTION (episodes/narnia/magicians-nephew-explained)
 2. Who is the White Witch? Her full story from her dead world to the hundred-year winter
 3. The world that died: the full history of Charn and the Deplorable Word
 4. The Wood between the Worlds: how the rings work and every world we know of

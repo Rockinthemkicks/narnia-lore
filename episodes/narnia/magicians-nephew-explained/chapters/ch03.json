@@ -1,0 +1,96 @@
+{
+  "chapter_id": "ch03",
+  "summary": "The in-between wood and how the rings really work.",
+  "segments": [
+    {
+      "narration": "Digory comes up out of a pool into a wood unlike anywhere else. The light is green and warm through the leaves, and it is utterly still. No birds. No wind. No insects.",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_wood",
+          "kind": "illustration",
+          "prompt": "Atmospheric, dreamy, non-graphic. A deep, quiet wood of tall slender trees with thick leaves, the light green and warm and golden, completely still air, soft grass, and between the trees many small round pools of still water a few feet apart, each perfectly calm. No people, no text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "And everywhere there are pools, a few feet apart. Each one is a doorway into a different world.",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_pools",
+          "kind": "illustration",
+          "prompt": "Dreamy, wondrous, non-graphic. Close view of several small round pools in a green wood, each reflecting a different sky: one a starry night, one a dim red sky, one a bright blue morning, one dark and empty. No people, no text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "The wood makes you drowsy. Polly is lying there half asleep, and for a while neither child can quite remember who they are or how they got there.",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_children_wood",
+          "kind": "illustration",
+          "prompt": "Dreamy, gentle, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress lies half asleep in the soft grass beside a small round pool in a green, still wood, and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches sits nearby looking dazed and peaceful, golden-green light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Then Digory works it out. The yellow rings don't take you to another world. They pull you into this wood, the place in between. The green rings push you out again, into whichever pool you jump. Uncle Andrew never understood his own magic.",
+      "claim_ids": [
+        "C06"
+      ],
+      "visuals": [
+        {
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "HOW THE RINGS WORK",
+          "lines": [],
+          "rows": [
+            [
+              "YELLOW",
+              "pulls you INTO the wood"
+            ],
+            [
+              "GREEN",
+              "pushes you OUT, through a pool"
+            ],
+            [
+              "THE POOLS",
+              "one for every world"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_wood"
+        }
+      ]
+    },
+    {
+      "narration": "The children mark the pool that leads home. Then, with London safe behind them, they decide to try another.",
+      "claim_ids": [
+        "C05",
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "img_jump",
+          "kind": "illustration",
+          "prompt": "Playful, adventurous, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches hold hands and leap feet-first into a small round pool in a green wood, green rings glinting on their fingers, a splash of light instead of water. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

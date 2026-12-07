@@ -1,0 +1,175 @@
+{
+  "chapter_id": "ch09",
+  "summary": "Publication order, Lewis's own words, the film facts.",
+  "segments": [
+    {
+      "narration": "Here's the twist. Lewis wrote this origin story sixth, in 1955, five years after the wardrobe book came out. That's why readers still argue about where to start.",
+      "claim_ids": [
+        "C27"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "PUBLISHED",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "events": [
+            {
+              "year": 1950,
+              "label": "WARDROBE",
+              "look": "winter"
+            },
+            {
+              "year": 1951,
+              "label": "CASPIAN",
+              "look": "golden_age"
+            },
+            {
+              "year": 1952,
+              "label": "VOYAGE",
+              "look": "golden_age"
+            },
+            {
+              "year": 1953,
+              "label": "SILVER CHAIR",
+              "look": "underland"
+            },
+            {
+              "year": 1954,
+              "label": "HORSE & BOY",
+              "look": "southern_desert"
+            },
+            {
+              "year": 1955,
+              "label": "NEPHEW",
+              "sub": "story comes first",
+              "look": "new_creation"
+            },
+            {
+              "year": 1956,
+              "label": "LAST BATTLE",
+              "look": "new_creation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "narration": "In 1957, a young reader asked Lewis himself. He said he agreed with reading the stories in their own order, but that the series hadn't been planned in advance, and perhaps the order doesn't matter very much.",
+      "claim_ids": [
+        "C28"
+      ],
+      "visuals": [
+        {
+          "id": "img_desk",
+          "kind": "illustration",
+          "prompt": "Quiet, warm, documentary, non-graphic. An old 1950s writing desk by a window overlooking an English college quadrangle, a dip pen, an inkwell, a pipe in a tray and a neat stack of handwritten letters in envelopes, soft afternoon light. No people, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "There's something personal here too. Lewis's own mother died of cancer in 1908, when he was nine. Scholars note that, like Digory, he faced losing his mother as a child, and many readers see Digory's apple as a wish Lewis could only grant in a story.",
+      "claim_ids": [
+        "C29",
+        "C30"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_mother",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "As for meaning: in a 1961 letter to a young reader, Lewis summed this book up as the creation, and how evil entered his world. But he didn't call it allegory. He called the stories a supposal: an imagined answer to what Christ might be like in another world.",
+      "claim_ids": [
+        "C32",
+        "C33"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_desk",
+          "motion": "zoom_to:0.6,0.6,0.6"
+        },
+        {
+          "kind": "reuse",
+          "of": "img_lion_dawn",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "Now, the film. Netflix's Narnia: The Magician's Nephew is written and directed by Greta Gerwig. IMAX sneak previews begin February tenth, 2027. It opens in theaters on February twelfth, and arrives on Netflix on April second.",
+      "claim_ids": [
+        "C34"
+      ],
+      "visuals": [
+        {
+          "id": "img_cinema",
+          "kind": "illustration",
+          "prompt": "Atmospheric, cinematic, non-graphic. Rows of empty red velvet cinema seats in a dark theatre facing a huge blank screen glowing with soft golden light, no image on the screen. No people, no logos, no text.",
+          "motion": "zoom_in"
+        },
+        {
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE FILM",
+          "lines": [],
+          "rows": [
+            [
+              "IMAX PREVIEWS",
+              "Feb 10, 2027"
+            ],
+            [
+              "IN THEATERS",
+              "Feb 12, 2027"
+            ],
+            [
+              "ON NETFLIX",
+              "Apr 2, 2027"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_cinema",
+          "note": "Source: Netflix Tudum, checked Dec 6, 2026"
+        }
+      ]
+    },
+    {
+      "narration": "Netflix calls it the first adaptation of this book, and Gerwig describes the creation as a universe built out of music. Trade press has reported that Meryl Streep voices the lion, Emma Mackey plays the witch, and Daniel Craig is Uncle Andrew.",
+      "claim_ids": [
+        "C35",
+        "C36"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_stars",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "Whatever the film changes, it's its own version; the book is the one we follow here. So: which order did you read them in, and what do you hope the movie gets right? Tell us in the comments.",
+      "claim_ids": [
+        "C37"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_lamppost_snow",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    }
+  ]
+}

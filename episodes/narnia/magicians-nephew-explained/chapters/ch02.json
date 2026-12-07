@@ -1,0 +1,128 @@
+{
+  "chapter_id": "ch02",
+  "summary": "Setup: London c.1900, Digory, Polly, Uncle Andrew, the rings.",
+  "segments": [
+    {
+      "narration": "This is The Magician's Nephew: the book that explains where it all began. One warning before we start. We're covering the whole book, ending included.",
+      "claim_ids": [
+        "C27"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_london_row",
+          "kind": "illustration",
+          "prompt": "Atmospheric, cosy, non-graphic. A long row of tall, narrow Edwardian terraced houses in London around 1900 on a wet summer afternoon, rain on the slate roofs, chimney pots, gas lamps, a horse-drawn cart in the distance, warm light in a few windows. No people in focus, no text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "London, around 1900. The narrator places it in the days when Sherlock Holmes was still living in Baker Street. Two children live next door to each other in a long row of houses: Digory Kirke and Polly Plummer.",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "img_two_children",
+          "kind": "illustration",
+          "prompt": "Lighthearted, warm, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches meet in a small walled London back garden on a rainy summer day around 1900, the boy looking glum, the girl curious, ivy on the brick wall. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Digory is miserable. His father is away in India. His mother is very ill. And they've come to live with his Aunt Letty and his very strange Uncle Andrew.",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "img_boy_window",
+          "kind": "illustration",
+          "prompt": "Somber, gentle, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches sits on a window seat in a gloomy Edwardian London house, looking out at the rain, a closed bedroom door behind him with soft lamplight under it. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Polly knows a secret way through the attics, a passage that runs behind the whole row of houses. They set out to explore it, miscount the doors, and climb out into the one room Digory was never meant to enter: Uncle Andrew's study.",
+      "claim_ids": [
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "img_attic",
+          "kind": "illustration",
+          "prompt": "Suspenseful, playful, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches creep along a dark, dusty attic passage between roof beams, the girl holding a candle stub, many small wooden doors along one side, cobwebs and old boxes. No text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "narration": "And Uncle Andrew is delighted to see them. He's an amateur magician, and he's been looking for someone to try his experiment on.",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "img_study",
+          "kind": "illustration",
+          "prompt": "Tense, eerie, non-graphic. A cluttered Edwardian study full of books, papers and strange instruments, a fire in the grate. a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat stands smiling a little too widely, holding out a wooden tray on which lie small rings, some bright yellow and some green. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "His godmother, Mrs Lefay, left him a box of dust that he believed came from Atlantis. From it, he made rings: yellow and green. He offers Polly a pretty yellow ring. She touches it, and she vanishes.",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "img_box",
+          "kind": "illustration",
+          "prompt": "Mysterious, atmospheric, non-graphic. A small, very old carved box on a desk, its lid open, glittering fine dust inside catching the candlelight, a few small yellow and green rings beside it. Close-up still life. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "UNCLE ANDREW'S RINGS",
+          "lines": [],
+          "rows": [
+            [
+              "YELLOW",
+              "made from the dust in the box"
+            ],
+            [
+              "GREEN",
+              "made from the same dust"
+            ],
+            [
+              "TESTED ON",
+              "Polly, without warning"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_box"
+        }
+      ]
+    },
+    {
+      "narration": "Uncle Andrew won't go after her himself. So Digory, furious, takes a yellow ring for himself and two green ones to bring Polly home, and follows her.",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_study",
+          "motion": "zoom_to:0.6,0.5,0.5"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1307 @@
+{
+  "title": "The Magician's Nephew Explained: How Narnia Began (Before the Movie)",
+  "mode": "gaming-lore",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "narration": "A boy stands in a silent hall, in a dead world, under a dim red sun. In front of him: a small golden bell, a hammer, and a rhyme daring him to strike it. He does. And the woman he wakes will one day rule another world as its queen.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Cold Open",
+      "claim_ids": [
+        "C07",
+        "C08",
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "img_bell_hall",
+          "kind": "illustration",
+          "prompt": "Atmospheric, mysterious, non-graphic. Inside a vast silent stone hall of a ruined ancient palace, a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands before a small golden arch from which hangs a little golden bell, a tiny golden hammer on a pillar beside it. Dim red light from a huge low red sun pours through tall broken windows. Dust in the air. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_queen_throne",
+          "kind": "illustration",
+          "prompt": "Atmospheric, mysterious, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown sits utterly still on a high stone throne at the end of a long dim hall, eyes closed as if in enchanted sleep, frost-like dust on her shoulders, deep red light from tall windows. No text.",
+          "motion": "zoom_to:0.5,0.35,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 2,
+      "narration": "This is The Magician's Nephew: the book that explains where it all began. One warning before we start. We're covering the whole book, ending included.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Forbidden Study",
+      "claim_ids": [
+        "C27"
+      ],
+      "visuals": [
+        {
+          "id": "v003",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_london_row",
+          "kind": "illustration",
+          "prompt": "Atmospheric, cosy, non-graphic. A long row of tall, narrow Edwardian terraced houses in London around 1900 on a wet summer afternoon, rain on the slate roofs, chimney pots, gas lamps, a horse-drawn cart in the distance, warm light in a few windows. No people in focus, no text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 3,
+      "narration": "London, around 1900. The narrator places it in the days when Sherlock Holmes was still living in Baker Street. Two children live next door to each other in a long row of houses: Digory Kirke and Polly Plummer.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Forbidden Study",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "img_two_children",
+          "kind": "illustration",
+          "prompt": "Lighthearted, warm, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches meet in a small walled London back garden on a rainy summer day around 1900, the boy looking glum, the girl curious, ivy on the brick wall. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 4,
+      "narration": "Digory is miserable. His father is away in India. His mother is very ill. And they've come to live with his Aunt Letty and his very strange Uncle Andrew.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Forbidden Study",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "img_boy_window",
+          "kind": "illustration",
+          "prompt": "Somber, gentle, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches sits on a window seat in a gloomy Edwardian London house, looking out at the rain, a closed bedroom door behind him with soft lamplight under it. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 5,
+      "narration": "Polly knows a secret way through the attics, a passage that runs behind the whole row of houses. They set out to explore it, miscount the doors, and climb out into the one room Digory was never meant to enter: Uncle Andrew's study.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Forbidden Study",
+      "claim_ids": [
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "img_attic",
+          "kind": "illustration",
+          "prompt": "Suspenseful, playful, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches creep along a dark, dusty attic passage between roof beams, the girl holding a candle stub, many small wooden doors along one side, cobwebs and old boxes. No text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 6,
+      "narration": "And Uncle Andrew is delighted to see them. He's an amateur magician, and he's been looking for someone to try his experiment on.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Forbidden Study",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "img_study",
+          "kind": "illustration",
+          "prompt": "Tense, eerie, non-graphic. A cluttered Edwardian study full of books, papers and strange instruments, a fire in the grate. a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat stands smiling a little too widely, holding out a wooden tray on which lie small rings, some bright yellow and some green. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 7,
+      "narration": "His godmother, Mrs Lefay, left him a box of dust that he believed came from Atlantis. From it, he made rings: yellow and green. He offers Polly a pretty yellow ring. She touches it, and she vanishes.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Forbidden Study",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "img_box",
+          "kind": "illustration",
+          "prompt": "Mysterious, atmospheric, non-graphic. A small, very old carved box on a desk, its lid open, glittering fine dust inside catching the candlelight, a few small yellow and green rings beside it. Close-up still life. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v010",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "UNCLE ANDREW'S RINGS",
+          "lines": [],
+          "rows": [
+            [
+              "YELLOW",
+              "made from the dust in the box"
+            ],
+            [
+              "GREEN",
+              "made from the same dust"
+            ],
+            [
+              "TESTED ON",
+              "Polly, without warning"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_box"
+        }
+      ]
+    },
+    {
+      "scene_number": 8,
+      "narration": "Uncle Andrew won't go after her himself. So Digory, furious, takes a yellow ring for himself and two green ones to bring Polly home, and follows her.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Forbidden Study",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "v011",
+          "kind": "reuse",
+          "of": "img_study",
+          "motion": "zoom_to:0.6,0.5,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 9,
+      "narration": "Digory comes up out of a pool into a wood unlike anywhere else. The light is green and warm through the leaves, and it is utterly still. No birds. No wind. No insects.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Wood between the Worlds",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "v012",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_wood",
+          "kind": "illustration",
+          "prompt": "Atmospheric, dreamy, non-graphic. A deep, quiet wood of tall slender trees with thick leaves, the light green and warm and golden, completely still air, soft grass, and between the trees many small round pools of still water a few feet apart, each perfectly calm. No people, no text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 10,
+      "narration": "And everywhere there are pools, a few feet apart. Each one is a doorway into a different world.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Wood between the Worlds",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_pools",
+          "kind": "illustration",
+          "prompt": "Dreamy, wondrous, non-graphic. Close view of several small round pools in a green wood, each reflecting a different sky: one a starry night, one a dim red sky, one a bright blue morning, one dark and empty. No people, no text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 11,
+      "narration": "The wood makes you drowsy. Polly is lying there half asleep, and for a while neither child can quite remember who they are or how they got there.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Wood between the Worlds",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_children_wood",
+          "kind": "illustration",
+          "prompt": "Dreamy, gentle, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress lies half asleep in the soft grass beside a small round pool in a green, still wood, and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches sits nearby looking dazed and peaceful, golden-green light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 12,
+      "narration": "Then Digory works it out. The yellow rings don't take you to another world. They pull you into this wood, the place in between. The green rings push you out again, into whichever pool you jump. Uncle Andrew never understood his own magic.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Wood between the Worlds",
+      "claim_ids": [
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "v016",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "HOW THE RINGS WORK",
+          "lines": [],
+          "rows": [
+            [
+              "YELLOW",
+              "pulls you INTO the wood"
+            ],
+            [
+              "GREEN",
+              "pushes you OUT, through a pool"
+            ],
+            [
+              "THE POOLS",
+              "one for every world"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_wood"
+        }
+      ]
+    },
+    {
+      "scene_number": 13,
+      "narration": "The children mark the pool that leads home. Then, with London safe behind them, they decide to try another.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Wood between the Worlds",
+      "claim_ids": [
+        "C05",
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "img_jump",
+          "kind": "illustration",
+          "prompt": "Playful, adventurous, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches hold hands and leap feet-first into a small round pool in a green wood, green rings glinting on their fingers, a splash of light instead of water. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 14,
+      "narration": "The next pool leads somewhere dead. A vast, empty city under a huge red sun that looks old and tired. Nothing moves. Not a bird. Not a weed.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Dead World",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "v018",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_dead_city",
+          "kind": "illustration",
+          "prompt": "Atmospheric, somber, non-graphic. A vast ancient city of enormous dark stone palaces, towers and empty courtyards, utterly lifeless and silent, under a huge, low, dim red sun in a dark sky, everything washed in dull red light. No people, no text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 15,
+      "narration": "The children wander through empty courtyards into a great hall, lined with figures sitting perfectly still, in rich robes and crowns.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Dead World",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "img_hall_figures",
+          "kind": "illustration",
+          "prompt": "Mysterious, eerie, non-graphic. A very long stone hall lined on both sides with richly dressed seated figures in crowns and robes, perfectly still like waxworks, dust on their velvet, dim red light from high windows, the row disappearing into shadow. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 16,
+      "narration": "Down the line, the faces change. The first look kind and wise. Further along they turn proud, then cruel, then cruel and hopeless. The last is a tall woman, with a face of fierce and terrible beauty.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Dead World",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "v021",
+          "kind": "reuse",
+          "of": "img_queen_throne",
+          "motion": "zoom_to:0.5,0.3,0.4"
+        }
+      ]
+    },
+    {
+      "scene_number": 17,
+      "narration": "In the middle of the hall stands a little golden arch with a bell, a small hammer, and a rhyme. Strike the bell and face the danger, it says, or spend your life wondering what would have happened if you had.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Dead World",
+      "claim_ids": [
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "img_bell",
+          "kind": "illustration",
+          "prompt": "Mysterious, still, non-graphic. Close view of a small golden arch on a stone pillar, a little golden bell hanging from it, a tiny golden hammer resting beside it, faint old letters carved in the stone pillar too worn to read, dim red light. No readable text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v023",
+          "kind": "reuse",
+          "of": "img_bell_hall",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 18,
+      "narration": "Polly wants to leave. Digory grabs her wrist, and strikes the bell. The note swells and swells, until part of the roof comes crashing down, and the tall woman rises from her throne.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Dead World",
+      "claim_ids": [
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "img_queen_rises",
+          "kind": "illustration",
+          "prompt": "Tense, dramatic, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown rises from her stone throne at the end of a long hall, eyes open and blazing, while dust and broken stone fall from the roof in the distance, deep red light. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stand small in the foreground, seen from behind. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 19,
+      "narration": "She is Jadis, the last queen of Charn. And she tells them, proudly, what happened to her world.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Dead World",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "v025",
+          "kind": "reuse",
+          "of": "img_queen_rises",
+          "motion": "zoom_to:0.5,0.35,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 20,
+      "narration": "She fought a war against her own sister. When her sister was about to win, Jadis spoke the Deplorable Word, a secret word that ended every living thing in her world except herself. Then she put herself to sleep, to wait for someone to ring the bell.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Dead World",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "v026",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "THE DEPLORABLE WORD",
+          "lines": [
+            "The Magician's Nephew, ch. 5"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_dead_city"
+        },
+        {
+          "id": "v027",
+          "kind": "reuse",
+          "of": "img_dead_city",
+          "motion": "zoom_to:0.4,0.5,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 21,
+      "narration": "The children have just woken the one person who ended a world.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Dead World",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "v028",
+          "kind": "reuse",
+          "of": "img_queen_throne",
+          "motion": "zoom_to:0.5,0.4,0.7"
+        }
+      ]
+    },
+    {
+      "scene_number": 22,
+      "narration": "Digory and Polly reach for their rings and escape into the wood. But Jadis has hold of them, and she comes too.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "A Queen Loose in London",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "v029",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_queen_wood",
+          "kind": "illustration",
+          "prompt": "Tense, eerie, non-graphic. In a quiet green wood of small pools, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown looks pale, weak and furious, gripping the shoulder of a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, while a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress stares in alarm. Soft green light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 23,
+      "narration": "In the wood she turns pale and weak; this quiet place doesn't suit her. But when the children jump into the pool for home, she clings to Digory all the way back to London.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "A Queen Loose in London",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "v031",
+          "kind": "reuse",
+          "of": "img_queen_wood",
+          "motion": "zoom_to:0.4,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 24,
+      "narration": "In our world her strength comes back. She makes Uncle Andrew her servant and demands a chariot. She robs a shop, and comes thundering down the street on a hansom cab, its horse out of control and a crowd running after her.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "A Queen Loose in London",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_london_cab",
+          "kind": "illustration",
+          "prompt": "Lighthearted, chaotic, non-graphic. A runaway horse-drawn hansom cab careers down a wet Edwardian London street around 1900, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown standing tall on top of it like a charioteer, a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat clinging on behind, a crowd of astonished onlookers in hats running after, gas lamps. No text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 25,
+      "narration": "In the struggle she wrenches the iron crossbar off a lamp-post, and swings it like a weapon.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "A Queen Loose in London",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamp_bar",
+          "kind": "illustration",
+          "prompt": "Atmospheric, non-graphic. A Victorian iron street lamp on a wet London street at dusk, one of its iron crossbars missing and the metal bent where it was torn away, its gas flame still glowing, puddles reflecting the light. No people, no text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 26,
+      "narration": "Digory and Polly grab her heel and slip on their rings. But everyone touching her comes along: Jadis, Uncle Andrew, Frank the cab driver, and his horse, Strawberry.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "A Queen Loose in London",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_group",
+          "kind": "illustration",
+          "prompt": "Lighthearted, chaotic, non-graphic. A tangled group caught mid-moment in a swirl of golden light on a London street: a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat, a cheerful, ruddy London cab driver in a bowler hat and heavy coat, a stout, gentle brown cab horse, and a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches holding on to the queen's heel. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 27,
+      "narration": "They arrive somewhere that is nothing at all. No light. No wind. Just cold, flat darkness underfoot.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "A Queen Loose in London",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_darkness",
+          "kind": "illustration",
+          "prompt": "Atmospheric, mysterious, non-graphic. Almost total darkness: the faint silhouettes of a few small figures and a horse standing on flat, empty, featureless ground, no sky, no stars, no light except a barely visible outline. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 28,
+      "narration": "Then, in the darkness, a voice begins to sing.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A World Sung into Being",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "v036",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "v037",
+          "kind": "reuse",
+          "of": "img_darkness",
+          "motion": "zoom_to:0.5,0.5,0.8"
+        }
+      ]
+    },
+    {
+      "scene_number": 29,
+      "narration": "It's a deep voice, with no words the children can make out, and it seems to come from everywhere at once. Then the sky is full of stars, all at the same moment, and the stars are singing too, in high, cold, silvery voices.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A World Sung into Being",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_stars",
+          "kind": "illustration",
+          "prompt": "Wondrous, cinematic, non-graphic. A black sky suddenly filled with countless bright newborn stars and constellations, all appearing at once, faint shimmering waves of silver light between them as if they were singing, over a dark empty land. No people, no text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 30,
+      "narration": "Light spreads along the horizon. A sun comes up, young and bright, and in its light they see the singer: a huge, shining lion, pacing across the empty land.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A World Sung into Being",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_lion_dawn",
+          "kind": "illustration",
+          "prompt": "Wondrous, cinematic, non-graphic. a great golden lion with a deep shaggy mane and kind, solemn eyes paces across a bare, empty valley of earth and rock at the first sunrise of a new world, mouth open in song, a huge young golden sun rising behind the hills, the sky turning from deep blue to gold. No people, no text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 31,
+      "narration": "As his song changes, the world answers. Grass ripples out from him like water. Trees burst up along the hillsides. Flowers open.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A World Sung into Being",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_grass",
+          "kind": "illustration",
+          "prompt": "Wondrous, joyful, non-graphic. A wave of bright green grass spreading outward across a bare brown valley like ripples on water, young trees bursting up along the hillsides, wildflowers opening, golden morning light. No people, no text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 32,
+      "narration": "Then the ground starts to swell into humps, and the humps break open, and out come animals, shaking the earth off their backs, stretching, calling.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A World Sung into Being",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_animals",
+          "kind": "illustration",
+          "prompt": "Whimsical, joyful, non-graphic. Across a new green meadow, mounds of soft earth are bursting open and animals are climbing out of them: a stag shaking soil off its antlers, a pair of moles, an elephant heaving itself up, birds fluttering out, frogs, a family of rabbits, golden light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 33,
+      "narration": "Jadis understands what she's seeing, and she hates it. She hurls the iron bar straight at the lion. It glances off him and falls into the soft new ground. And it begins to grow, into a lamp-post, lit and shining.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A World Sung into Being",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamppost_grows",
+          "kind": "illustration",
+          "prompt": "Wondrous, gentle, non-graphic. A small young iron street lamp, like a sapling, growing up out of fresh green grass in a new meadow, its little gas flame already glowing, roots of iron at its base, morning light. No people, no text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v043",
+          "kind": "reuse",
+          "of": "img_lion_dawn",
+          "motion": "zoom_to:0.6,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "scene_number": 34,
+      "narration": "That's why, in another book, there will be a lamp-post standing all alone in the middle of a wood.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A World Sung into Being",
+      "claim_ids": [
+        "C15",
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "v044",
+          "kind": "reuse",
+          "of": "img_lamppost_grows",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 35,
+      "narration": "The lion walks among the new animals and chooses some of them, two of each kind. He breathes on them and gives them speech. They are the first talking beasts, and almost at once one of them makes the world's very first joke.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A World Sung into Being",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "img_talking",
+          "kind": "illustration",
+          "prompt": "Joyful, whimsical, non-graphic. a great golden lion with a deep shaggy mane and kind, solemn eyes stands in a wide circle of animals in a sunny meadow, two of each kind, a pair of beavers, two deer, two bears, two dogs, birds on branches, all looking up at him in wonder as he breathes a warm golden mist over them. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 36,
+      "narration": "Uncle Andrew hears none of it as song. He's decided it can only be a wild animal, so to him it's all growling and roaring.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A World Sung into Being",
+      "claim_ids": [
+        "C17"
+      ],
+      "visuals": [
+        {
+          "id": "img_uncle_bush",
+          "kind": "illustration",
+          "prompt": "Comedic, lighthearted, non-graphic. a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat crouches behind a bush in a bright new meadow, fingers in his ears, eyes squeezed shut, looking terrified while flowers bloom all around him. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 37,
+      "narration": "Then the lion turns to Digory. Before this new world is even a day old, he says, an evil has already entered it, and Digory is the one who woke it and brought it here.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Apple and the Witch",
+      "claim_ids": [
+        "C18"
+      ],
+      "visuals": [
+        {
+          "id": "v047",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_lion_boy",
+          "kind": "illustration",
+          "prompt": "Solemn, gentle, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands looking up, ashamed but brave, at a great golden lion with a deep shaggy mane and kind, solemn eyes who looks down at him kindly and seriously, in a sunlit meadow of a new world. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 38,
+      "narration": "Digory owns up. And he asks, nervously, for one thing: help for his dying mother.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Apple and the Witch",
+      "claim_ids": [
+        "C18",
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "v049",
+          "kind": "reuse",
+          "of": "img_lion_boy",
+          "motion": "zoom_to:0.35,0.5,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 39,
+      "narration": "The lion gives him a task instead. Far to the west, beyond the mountains, there is a walled garden on a green hill. Digory must go there, pick an apple, and bring it back.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Apple and the Witch",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_west",
+          "kind": "illustration",
+          "prompt": "Wondrous, cinematic, non-graphic. Seen from high above, a range of snowy mountains with a green valley and a blue lake beyond, and far off on a steep green hill a small circular garden enclosed by a high green wall, golden evening light. No people, no text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 40,
+      "narration": "For the journey, Strawberry the cab horse is given wings, and a new name: Fledge. And Frank the cab driver, with his wife Helen, brought over from London, will be the new world's first king and queen.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Apple and the Witch",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "img_fledge",
+          "kind": "illustration",
+          "prompt": "Joyful, adventurous, non-graphic. a stout, gentle brown cab horse now with great feathered wings the colour of chestnut and copper flies over mountain peaks with a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches on its back, the children holding on and laughing, clouds below. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 41,
+      "narration": "At the garden's golden gates, a sign tells them to take its fruit for others, never for yourself. Polly waits outside. Digory goes in alone, and picks an apple.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Apple and the Witch",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_gates",
+          "kind": "illustration",
+          "prompt": "Mysterious, wondrous, non-graphic. Tall closed golden gates set in a high wall of green turf on a hilltop at dawn, the top of a great tree with silvery fruit just visible over the wall, faint old letters on the gate too small to read. No people, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 42,
+      "narration": "Then he realises he isn't alone. Jadis is there too. She has climbed over the wall, and she has already eaten one.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Apple and the Witch",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "img_garden_queen",
+          "kind": "illustration",
+          "prompt": "Tense, suspenseful, non-graphic. In a quiet walled garden under a great tree with silvery fruit, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands half in shadow, her face now deathly white, holding a half-eaten apple, while a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches holds a single shining apple close to his chest. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 43,
+      "narration": "She tempts him. Eat one yourself, she says, and live forever. When that fails, she finds the thing that truly hurts. Take it home to your mother, and she'll be well. No one need ever know.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Apple and the Witch",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "v054",
+          "kind": "reuse",
+          "of": "img_garden_queen",
+          "motion": "zoom_to:0.35,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 44,
+      "narration": "It's the hardest choice in the book. Digory thinks of his mother, and of his promise to the lion, and he says no. He flies back with the apple.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Apple and the Witch",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "v055",
+          "kind": "reuse",
+          "of": "img_fledge",
+          "motion": "zoom_to:0.5,0.5,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 45,
+      "narration": "The lion has him plant it. A tree springs up, and its scent will keep the witch away from this land for a very long time. She has got what she wanted, the lion says: endless days. But they will only ever be misery to her.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Apple and the Witch",
+      "claim_ids": [
+        "C22",
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "img_new_tree",
+          "kind": "illustration",
+          "prompt": "Joyful, solemn, non-graphic. A young tree with silvery apples stands by a riverbank in a new green land, a crowd of animals gathered around it, a great golden lion with a deep shaggy mane and kind, solemn eyes beside it, and a cheerful, ruddy London cab driver in a bowler hat and heavy coat and a kind countrywoman in simple crowns of leaves and gold standing proudly, golden light. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v057",
+          "kind": "text_card",
+          "style": "title",
+          "heading": "THE TREE OF PROTECTION",
+          "lines": [
+            "Keeps the witch away for a very long time"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_new_tree"
+        }
+      ]
+    },
+    {
+      "scene_number": 46,
+      "narration": "And then, the gift. The lion gives Digory an apple from the new tree, to take home to his mother.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "From an Apple to a Wardrobe",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "id": "v058",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_gift",
+          "kind": "illustration",
+          "prompt": "Tender, warm, non-graphic. a great golden lion with a deep shaggy mane and kind, solemn eyes gently watches as a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches holds a single glowing silvery apple in both hands, eyes full of hope, soft golden light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 47,
+      "narration": "Back in London, she eats it, and she gets well.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "From an Apple to a Wardrobe",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "id": "img_mother",
+          "kind": "illustration",
+          "prompt": "Tender, hopeful, non-graphic. A bright Edwardian bedroom with the curtains open to sunshine, a woman sitting up in bed smiling with colour returning to her face, a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches beside her holding an apple core, flowers on the sill. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 48,
+      "narration": "Digory buries the core in the back garden, with the magic rings buried around it, so that no one can ever use them again. The core grows into a fine apple tree.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "From an Apple to a Wardrobe",
+      "claim_ids": [
+        "C24"
+      ],
+      "visuals": [
+        {
+          "id": "img_backyard",
+          "kind": "illustration",
+          "prompt": "Gentle, quiet, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches kneels in a small London back garden, pressing earth down with his hands, a little ring of tiny yellow and green rings half-buried in the soil around the spot, evening light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 49,
+      "narration": "Years later, a storm blows that tree down. Digory, grown up now, doesn't want to lose the wood, so he has it made into a wardrobe, and keeps it in his big house in the country.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "From an Apple to a Wardrobe",
+      "claim_ids": [
+        "C24"
+      ],
+      "visuals": [
+        {
+          "id": "img_wardrobe",
+          "kind": "illustration",
+          "prompt": "Mysterious, inviting, non-graphic. A tall, heavy old wooden wardrobe with carved doors stands alone in an otherwise empty room of a large English country house, a window letting in pale sunlight, dust motes in the air, one door slightly open. No people, no text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 50,
+      "narration": "That boy becomes a famous professor. And one day, during a war, four children come to stay at his house. The youngest finds a wardrobe in an empty room.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "From an Apple to a Wardrobe",
+      "claim_ids": [
+        "C25"
+      ],
+      "visuals": [
+        {
+          "id": "v063",
+          "kind": "reuse",
+          "of": "img_wardrobe",
+          "motion": "zoom_to:0.5,0.5,0.7"
+        }
+      ]
+    },
+    {
+      "scene_number": 51,
+      "narration": "She walks through it into a snowy wood, with a lamp-post burning in the middle of it. And the queen who rules that frozen land is named Jadis.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "From an Apple to a Wardrobe",
+      "claim_ids": [
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamppost_snow",
+          "kind": "illustration",
+          "prompt": "Atmospheric, wondrous, non-graphic. An old iron street lamp glowing warmly alone in the middle of a snowy pine wood at dusk, snow falling softly, footprints leading towards it. No people, no text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 52,
+      "narration": "The rings, the bell, the witch, the lamp-post, the wardrobe. Every piece of that famous first adventure was set up here.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "From an Apple to a Wardrobe",
+      "claim_ids": [
+        "C24",
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "v065",
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "FROM A RING TO A WARDROBE",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "cues": [
+            "rings",
+            "bell",
+            "witch",
+            "lamp-post",
+            "wardrobe"
+          ],
+          "events": [
+            {
+              "year": "1",
+              "label": "THE RINGS",
+              "sub": "into the wood",
+              "look": "wood_between_worlds"
+            },
+            {
+              "year": "2",
+              "label": "THE BELL",
+              "sub": "a dead world",
+              "look": "charn"
+            },
+            {
+              "year": "3",
+              "label": "THE WITCH",
+              "sub": "follows them",
+              "look": "charn"
+            },
+            {
+              "year": "4",
+              "label": "THE LAMP-POST",
+              "sub": "grows from iron",
+              "look": "new_creation"
+            },
+            {
+              "year": "5",
+              "label": "THE WARDROBE",
+              "sub": "from the apple tree",
+              "look": "winter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_number": 53,
+      "narration": "Here's the twist. Lewis wrote this origin story sixth, in 1955, five years after the wardrobe book came out. That's why readers still argue about where to start.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Before the Movie",
+      "claim_ids": [
+        "C27"
+      ],
+      "visuals": [
+        {
+          "id": "v066",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "v067",
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "PUBLISHED",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "events": [
+            {
+              "year": 1950,
+              "label": "WARDROBE",
+              "look": "winter"
+            },
+            {
+              "year": 1951,
+              "label": "CASPIAN",
+              "look": "golden_age"
+            },
+            {
+              "year": 1952,
+              "label": "VOYAGE",
+              "look": "golden_age"
+            },
+            {
+              "year": 1953,
+              "label": "SILVER CHAIR",
+              "look": "underland"
+            },
+            {
+              "year": 1954,
+              "label": "HORSE & BOY",
+              "look": "southern_desert"
+            },
+            {
+              "year": 1955,
+              "label": "NEPHEW",
+              "sub": "story comes first",
+              "look": "new_creation"
+            },
+            {
+              "year": 1956,
+              "label": "LAST BATTLE",
+              "look": "new_creation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_number": 54,
+      "narration": "In 1957, a young reader asked Lewis himself. He said he agreed with reading the stories in their own order, but that the series hadn't been planned in advance, and perhaps the order doesn't matter very much.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Before the Movie",
+      "claim_ids": [
+        "C28"
+      ],
+      "visuals": [
+        {
+          "id": "img_desk",
+          "kind": "illustration",
+          "prompt": "Quiet, warm, documentary, non-graphic. An old 1950s writing desk by a window overlooking an English college quadrangle, a dip pen, an inkwell, a pipe in a tray and a neat stack of handwritten letters in envelopes, soft afternoon light. No people, no readable text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 55,
+      "narration": "There's something personal here too. Lewis's own mother died of cancer in 1908, when he was nine. Scholars note that, like Digory, he faced losing his mother as a child, and many readers see Digory's apple as a wish Lewis could only grant in a story.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Before the Movie",
+      "claim_ids": [
+        "C29",
+        "C30"
+      ],
+      "visuals": [
+        {
+          "id": "v069",
+          "kind": "reuse",
+          "of": "img_mother",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 56,
+      "narration": "As for meaning: in a 1961 letter to a young reader, Lewis summed this book up as the creation, and how evil entered his world. But he didn't call it allegory. He called the stories a supposal: an imagined answer to what Christ might be like in another world.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Before the Movie",
+      "claim_ids": [
+        "C32",
+        "C33"
+      ],
+      "visuals": [
+        {
+          "id": "v070",
+          "kind": "reuse",
+          "of": "img_desk",
+          "motion": "zoom_to:0.6,0.6,0.6"
+        },
+        {
+          "id": "v071",
+          "kind": "reuse",
+          "of": "img_lion_dawn",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 57,
+      "narration": "Now, the film. Netflix's Narnia: The Magician's Nephew is written and directed by Greta Gerwig. IMAX sneak previews begin February tenth, 2027. It opens in theaters on February twelfth, and arrives on Netflix on April second.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Before the Movie",
+      "claim_ids": [
+        "C34"
+      ],
+      "visuals": [
+        {
+          "id": "img_cinema",
+          "kind": "illustration",
+          "prompt": "Atmospheric, cinematic, non-graphic. Rows of empty red velvet cinema seats in a dark theatre facing a huge blank screen glowing with soft golden light, no image on the screen. No people, no logos, no text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v073",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE FILM",
+          "lines": [],
+          "rows": [
+            [
+              "IMAX PREVIEWS",
+              "Feb 10, 2027"
+            ],
+            [
+              "IN THEATERS",
+              "Feb 12, 2027"
+            ],
+            [
+              "ON NETFLIX",
+              "Apr 2, 2027"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_cinema",
+          "note": "Source: Netflix Tudum, checked Dec 6, 2026"
+        }
+      ]
+    },
+    {
+      "scene_number": 58,
+      "narration": "Netflix calls it the first adaptation of this book, and Gerwig describes the creation as a universe built out of music. Trade press has reported that Meryl Streep voices the lion, Emma Mackey plays the witch, and Daniel Craig is Uncle Andrew.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Before the Movie",
+      "claim_ids": [
+        "C35",
+        "C36"
+      ],
+      "visuals": [
+        {
+          "id": "v074",
+          "kind": "reuse",
+          "of": "img_stars",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 59,
+      "narration": "Whatever the film changes, it's its own version; the book is the one we follow here. So: which order did you read them in, and what do you hope the movie gets right? Tell us in the comments.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Before the Movie",
+      "claim_ids": [
+        "C37"
+      ],
+      "visuals": [
+        {
+          "id": "v075",
+          "kind": "reuse",
+          "of": "img_lamppost_snow",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    }
+  ]
+}

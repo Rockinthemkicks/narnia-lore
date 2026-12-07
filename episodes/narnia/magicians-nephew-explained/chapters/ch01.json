@@ -1,0 +1,28 @@
+{
+  "chapter_id": "ch01",
+  "summary": "Experiment: 20-25 s cold open straight into the story.",
+  "segments": [
+    {
+      "narration": "A boy stands in a silent hall, in a dead world, under a dim red sun. In front of him: a small golden bell, a hammer, and a rhyme daring him to strike it. He does. And the woman he wakes will one day rule another world as its queen.",
+      "claim_ids": [
+        "C07",
+        "C08",
+        "C26"
+      ],
+      "visuals": [
+        {
+          "id": "img_bell_hall",
+          "kind": "illustration",
+          "prompt": "Atmospheric, mysterious, non-graphic. Inside a vast silent stone hall of a ruined ancient palace, a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands before a small golden arch from which hangs a little golden bell, a tiny golden hammer on a pillar beside it. Dim red light from a huge low red sun pours through tall broken windows. Dust in the air. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_queen_throne",
+          "kind": "illustration",
+          "prompt": "Atmospheric, mysterious, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown sits utterly still on a high stone throne at the end of a long dim hall, eyes closed as if in enchanted sleep, frost-like dust on her shoulders, deep red light from tall windows. No text.",
+          "motion": "zoom_to:0.5,0.35,0.5"
+        }
+      ]
+    }
+  ]
+}

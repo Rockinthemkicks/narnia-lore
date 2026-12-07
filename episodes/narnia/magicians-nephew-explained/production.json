@@ -1,0 +1,21 @@
+{
+  "mode": "gaming-lore",
+  "title": "The Magician's Nephew Explained: How Narnia Began (Before the Movie)",
+  "franchise": "narnia",
+  "games": ["nephew", "lww", "netflix-nephew"],
+  "continuity": ["books", "netflix"],
+  "documentary_format": "explainer",
+  "target_minutes": [11, 14],
+  "spoiler_level": "full",
+  "scope": "The whole of The Magician's Nephew in book canon (full book spoilers, announced in the first seconds), how it sets up The Lion, the Witch and the Wardrobe, Lewis's own words, and only the officially announced facts about the 2027 Netflix film. No film footage, stills or plot speculation.",
+  "thesis": "Before the wardrobe there was a ring, a bell and a song.",
+  "experiment": "Opening length: 20-25 s cold open straight into the first story (playbook 'next experiment', 2026-12-07), instead of the 35-40 s hook.",
+  "description": "Before the wardrobe, there was a ring, a bell and a song. The full story of C.S. Lewis's The Magician's Nephew, the book Greta Gerwig's Netflix film adapts: two children in 1900s London, a wood full of pools, a dead world and its queen, a world sung into being, and the apple that leads to the wardrobe.\n\nFull spoilers for the book. Nothing here is from the film beyond Netflix's own announcements; the books are the canon this channel follows, and every adaptation is its own continuity.",
+  "chapter_looks": {"ch01": "charn", "ch02": "neutral", "ch03": "wood_between_worlds", "ch04": "charn", "ch05": "neutral", "ch06": "new_creation", "ch07": "golden_age", "ch08": "winter", "ch09": "neutral"},
+  "score": true,
+  "watch_names": ["Jadis", "Charn", "Digory", "Ketterley", "Lefay", "Fledge", "Strawberry", "Gerwig", "Mackey", "Capron"],
+  "extra_visuals": [
+    {"id": "thumbnail_bg", "prompt": "Cinematic, wondrous, non-graphic. A great golden lion with a deep mane stands on a dark hilltop under a sky filling with newborn stars, its mouth open as if singing, ribbons of golden light rising from the ground around it, a single old iron street lamp glowing in the grass nearby. Large empty dark area on the left for title text. No people, no text."}
+  ],
+  "thumbnail": {"bg": "thumbnail_bg", "lines": ["HOW NARNIA", "BEGAN"], "tag": "BEFORE THE MOVIE · BOOK SPOILERS"}
+}

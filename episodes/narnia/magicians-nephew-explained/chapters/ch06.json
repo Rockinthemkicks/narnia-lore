@@ -1,0 +1,139 @@
+{
+  "chapter_id": "ch06",
+  "summary": "The creation by song; the lamp-post; talking beasts.",
+  "segments": [
+    {
+      "narration": "Then, in the darkness, a voice begins to sing.",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "kind": "reuse",
+          "of": "img_darkness",
+          "motion": "zoom_to:0.5,0.5,0.8"
+        }
+      ]
+    },
+    {
+      "narration": "It's a deep voice, with no words the children can make out, and it seems to come from everywhere at once. Then the sky is full of stars, all at the same moment, and the stars are singing too, in high, cold, silvery voices.",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_stars",
+          "kind": "illustration",
+          "prompt": "Wondrous, cinematic, non-graphic. A black sky suddenly filled with countless bright newborn stars and constellations, all appearing at once, faint shimmering waves of silver light between them as if they were singing, over a dark empty land. No people, no text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "Light spreads along the horizon. A sun comes up, young and bright, and in its light they see the singer: a huge, shining lion, pacing across the empty land.",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_lion_dawn",
+          "kind": "illustration",
+          "prompt": "Wondrous, cinematic, non-graphic. a great golden lion with a deep shaggy mane and kind, solemn eyes paces across a bare, empty valley of earth and rock at the first sunrise of a new world, mouth open in song, a huge young golden sun rising behind the hills, the sky turning from deep blue to gold. No people, no text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "As his song changes, the world answers. Grass ripples out from him like water. Trees burst up along the hillsides. Flowers open.",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_grass",
+          "kind": "illustration",
+          "prompt": "Wondrous, joyful, non-graphic. A wave of bright green grass spreading outward across a bare brown valley like ripples on water, young trees bursting up along the hillsides, wildflowers opening, golden morning light. No people, no text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "Then the ground starts to swell into humps, and the humps break open, and out come animals, shaking the earth off their backs, stretching, calling.",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_animals",
+          "kind": "illustration",
+          "prompt": "Whimsical, joyful, non-graphic. Across a new green meadow, mounds of soft earth are bursting open and animals are climbing out of them: a stag shaking soil off its antlers, a pair of moles, an elephant heaving itself up, birds fluttering out, frogs, a family of rabbits, golden light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Jadis understands what she's seeing, and she hates it. She hurls the iron bar straight at the lion. It glances off him and falls into the soft new ground. And it begins to grow, into a lamp-post, lit and shining.",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamppost_grows",
+          "kind": "illustration",
+          "prompt": "Wondrous, gentle, non-graphic. A small young iron street lamp, like a sapling, growing up out of fresh green grass in a new meadow, its little gas flame already glowing, roots of iron at its base, morning light. No people, no text.",
+          "motion": "zoom_in"
+        },
+        {
+          "kind": "reuse",
+          "of": "img_lion_dawn",
+          "motion": "zoom_to:0.6,0.4,0.5"
+        }
+      ]
+    },
+    {
+      "narration": "That's why, in another book, there will be a lamp-post standing all alone in the middle of a wood.",
+      "claim_ids": [
+        "C15",
+        "C26"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_lamppost_grows",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "The lion walks among the new animals and chooses some of them, two of each kind. He breathes on them and gives them speech. They are the first talking beasts, and almost at once one of them makes the world's very first joke.",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "img_talking",
+          "kind": "illustration",
+          "prompt": "Joyful, whimsical, non-graphic. a great golden lion with a deep shaggy mane and kind, solemn eyes stands in a wide circle of animals in a sunny meadow, two of each kind, a pair of beavers, two deer, two bears, two dogs, birds on branches, all looking up at him in wonder as he breathes a warm golden mist over them. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Uncle Andrew hears none of it as song. He's decided it can only be a wild animal, so to him it's all growling and roaring.",
+      "claim_ids": [
+        "C17"
+      ],
+      "visuals": [
+        {
+          "id": "img_uncle_bush",
+          "kind": "illustration",
+          "prompt": "Comedic, lighthearted, non-graphic. a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat crouches behind a bush in a bright new meadow, fingers in his ears, eyes squeezed shut, looking terrified while flowers bloom all around him. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

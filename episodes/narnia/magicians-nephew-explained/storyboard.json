@@ -1,0 +1,614 @@
+{
+  "visuals": [
+    {
+      "visual_id": "img_bell_hall",
+      "scene": 1,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Atmospheric, mysterious, non-graphic. Inside a vast silent stone hall of a ruined ancient palace, a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands before a small golden arch from which hangs a little golden bell, a tiny golden hammer on a pillar beside it. Dim red light from a huge low red sun pours through tall broken windows. Dust in the air. No text."
+    },
+    {
+      "visual_id": "img_queen_throne",
+      "scene": 1,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Atmospheric, mysterious, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown sits utterly still on a high stone throne at the end of a long dim hall, eyes closed as if in enchanted sleep, frost-like dust on her shoulders, deep red light from tall windows. No text."
+    },
+    {
+      "visual_id": "v003",
+      "scene": 2,
+      "chapter": "ch02",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_london_row",
+      "scene": 2,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Atmospheric, cosy, non-graphic. A long row of tall, narrow Edwardian terraced houses in London around 1900 on a wet summer afternoon, rain on the slate roofs, chimney pots, gas lamps, a horse-drawn cart in the distance, warm light in a few windows. No people in focus, no text."
+    },
+    {
+      "visual_id": "img_two_children",
+      "scene": 3,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Lighthearted, warm, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches meet in a small walled London back garden on a rainy summer day around 1900, the boy looking glum, the girl curious, ivy on the brick wall. No text."
+    },
+    {
+      "visual_id": "img_boy_window",
+      "scene": 4,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Somber, gentle, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches sits on a window seat in a gloomy Edwardian London house, looking out at the rain, a closed bedroom door behind him with soft lamplight under it. No text."
+    },
+    {
+      "visual_id": "img_attic",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Suspenseful, playful, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches creep along a dark, dusty attic passage between roof beams, the girl holding a candle stub, many small wooden doors along one side, cobwebs and old boxes. No text."
+    },
+    {
+      "visual_id": "img_study",
+      "scene": 6,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Tense, eerie, non-graphic. A cluttered Edwardian study full of books, papers and strange instruments, a fire in the grate. a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat stands smiling a little too widely, holding out a wooden tray on which lie small rings, some bright yellow and some green. No text."
+    },
+    {
+      "visual_id": "img_box",
+      "scene": 7,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Mysterious, atmospheric, non-graphic. A small, very old carved box on a desk, its lid open, glittering fine dust inside catching the candlelight, a few small yellow and green rings beside it. Close-up still life. No text."
+    },
+    {
+      "visual_id": "v010",
+      "scene": 7,
+      "chapter": "ch02",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v011",
+      "scene": 8,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v012",
+      "scene": 9,
+      "chapter": "ch03",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_wood",
+      "scene": 9,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Atmospheric, dreamy, non-graphic. A deep, quiet wood of tall slender trees with thick leaves, the light green and warm and golden, completely still air, soft grass, and between the trees many small round pools of still water a few feet apart, each perfectly calm. No people, no text."
+    },
+    {
+      "visual_id": "img_pools",
+      "scene": 10,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Dreamy, wondrous, non-graphic. Close view of several small round pools in a green wood, each reflecting a different sky: one a starry night, one a dim red sky, one a bright blue morning, one dark and empty. No people, no text."
+    },
+    {
+      "visual_id": "img_children_wood",
+      "scene": 11,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Dreamy, gentle, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress lies half asleep in the soft grass beside a small round pool in a green, still wood, and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches sits nearby looking dazed and peaceful, golden-green light. No text."
+    },
+    {
+      "visual_id": "v016",
+      "scene": 12,
+      "chapter": "ch03",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_jump",
+      "scene": 13,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Playful, adventurous, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches hold hands and leap feet-first into a small round pool in a green wood, green rings glinting on their fingers, a splash of light instead of water. No text."
+    },
+    {
+      "visual_id": "v018",
+      "scene": 14,
+      "chapter": "ch04",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_dead_city",
+      "scene": 14,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Atmospheric, somber, non-graphic. A vast ancient city of enormous dark stone palaces, towers and empty courtyards, utterly lifeless and silent, under a huge, low, dim red sun in a dark sky, everything washed in dull red light. No people, no text."
+    },
+    {
+      "visual_id": "img_hall_figures",
+      "scene": 15,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Mysterious, eerie, non-graphic. A very long stone hall lined on both sides with richly dressed seated figures in crowns and robes, perfectly still like waxworks, dust on their velvet, dim red light from high windows, the row disappearing into shadow. No text."
+    },
+    {
+      "visual_id": "v021",
+      "scene": 16,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_bell",
+      "scene": 17,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Mysterious, still, non-graphic. Close view of a small golden arch on a stone pillar, a little golden bell hanging from it, a tiny golden hammer resting beside it, faint old letters carved in the stone pillar too worn to read, dim red light. No readable text."
+    },
+    {
+      "visual_id": "v023",
+      "scene": 17,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_queen_rises",
+      "scene": 18,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Tense, dramatic, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown rises from her stone throne at the end of a long hall, eyes open and blazing, while dust and broken stone fall from the roof in the distance, deep red light. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stand small in the foreground, seen from behind. No text."
+    },
+    {
+      "visual_id": "v025",
+      "scene": 19,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v026",
+      "scene": 20,
+      "chapter": "ch04",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v027",
+      "scene": 20,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v028",
+      "scene": 21,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v029",
+      "scene": 22,
+      "chapter": "ch05",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_queen_wood",
+      "scene": 22,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Tense, eerie, non-graphic. In a quiet green wood of small pools, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown looks pale, weak and furious, gripping the shoulder of a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, while a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress stares in alarm. Soft green light. No text."
+    },
+    {
+      "visual_id": "v031",
+      "scene": 23,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_london_cab",
+      "scene": 24,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Lighthearted, chaotic, non-graphic. A runaway horse-drawn hansom cab careers down a wet Edwardian London street around 1900, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown standing tall on top of it like a charioteer, a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat clinging on behind, a crowd of astonished onlookers in hats running after, gas lamps. No text."
+    },
+    {
+      "visual_id": "img_lamp_bar",
+      "scene": 25,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Atmospheric, non-graphic. A Victorian iron street lamp on a wet London street at dusk, one of its iron crossbars missing and the metal bent where it was torn away, its gas flame still glowing, puddles reflecting the light. No people, no text."
+    },
+    {
+      "visual_id": "img_group",
+      "scene": 26,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Lighthearted, chaotic, non-graphic. A tangled group caught mid-moment in a swirl of golden light on a London street: a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat, a cheerful, ruddy London cab driver in a bowler hat and heavy coat, a stout, gentle brown cab horse, and a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches holding on to the queen's heel. No text."
+    },
+    {
+      "visual_id": "img_darkness",
+      "scene": 27,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Atmospheric, mysterious, non-graphic. Almost total darkness: the faint silhouettes of a few small figures and a horse standing on flat, empty, featureless ground, no sky, no stars, no light except a barely visible outline. No text."
+    },
+    {
+      "visual_id": "v036",
+      "scene": 28,
+      "chapter": "ch06",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "v037",
+      "scene": 28,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_stars",
+      "scene": 29,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Wondrous, cinematic, non-graphic. A black sky suddenly filled with countless bright newborn stars and constellations, all appearing at once, faint shimmering waves of silver light between them as if they were singing, over a dark empty land. No people, no text."
+    },
+    {
+      "visual_id": "img_lion_dawn",
+      "scene": 30,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Wondrous, cinematic, non-graphic. a great golden lion with a deep shaggy mane and kind, solemn eyes paces across a bare, empty valley of earth and rock at the first sunrise of a new world, mouth open in song, a huge young golden sun rising behind the hills, the sky turning from deep blue to gold. No people, no text."
+    },
+    {
+      "visual_id": "img_grass",
+      "scene": 31,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Wondrous, joyful, non-graphic. A wave of bright green grass spreading outward across a bare brown valley like ripples on water, young trees bursting up along the hillsides, wildflowers opening, golden morning light. No people, no text."
+    },
+    {
+      "visual_id": "img_animals",
+      "scene": 32,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Whimsical, joyful, non-graphic. Across a new green meadow, mounds of soft earth are bursting open and animals are climbing out of them: a stag shaking soil off its antlers, a pair of moles, an elephant heaving itself up, birds fluttering out, frogs, a family of rabbits, golden light. No text."
+    },
+    {
+      "visual_id": "img_lamppost_grows",
+      "scene": 33,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Wondrous, gentle, non-graphic. A small young iron street lamp, like a sapling, growing up out of fresh green grass in a new meadow, its little gas flame already glowing, roots of iron at its base, morning light. No people, no text."
+    },
+    {
+      "visual_id": "v043",
+      "scene": 33,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v044",
+      "scene": 34,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_talking",
+      "scene": 35,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Joyful, whimsical, non-graphic. a great golden lion with a deep shaggy mane and kind, solemn eyes stands in a wide circle of animals in a sunny meadow, two of each kind, a pair of beavers, two deer, two bears, two dogs, birds on branches, all looking up at him in wonder as he breathes a warm golden mist over them. No text."
+    },
+    {
+      "visual_id": "img_uncle_bush",
+      "scene": 36,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Comedic, lighthearted, non-graphic. a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat crouches behind a bush in a bright new meadow, fingers in his ears, eyes squeezed shut, looking terrified while flowers bloom all around him. No text."
+    },
+    {
+      "visual_id": "v047",
+      "scene": 37,
+      "chapter": "ch07",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_lion_boy",
+      "scene": 37,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Solemn, gentle, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands looking up, ashamed but brave, at a great golden lion with a deep shaggy mane and kind, solemn eyes who looks down at him kindly and seriously, in a sunlit meadow of a new world. No text."
+    },
+    {
+      "visual_id": "v049",
+      "scene": 38,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_west",
+      "scene": 39,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Wondrous, cinematic, non-graphic. Seen from high above, a range of snowy mountains with a green valley and a blue lake beyond, and far off on a steep green hill a small circular garden enclosed by a high green wall, golden evening light. No people, no text."
+    },
+    {
+      "visual_id": "img_fledge",
+      "scene": 40,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Joyful, adventurous, non-graphic. a stout, gentle brown cab horse now with great feathered wings the colour of chestnut and copper flies over mountain peaks with a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches on its back, the children holding on and laughing, clouds below. No text."
+    },
+    {
+      "visual_id": "img_gates",
+      "scene": 41,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Mysterious, wondrous, non-graphic. Tall closed golden gates set in a high wall of green turf on a hilltop at dawn, the top of a great tree with silvery fruit just visible over the wall, faint old letters on the gate too small to read. No people, no readable text."
+    },
+    {
+      "visual_id": "img_garden_queen",
+      "scene": 42,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Tense, suspenseful, non-graphic. In a quiet walled garden under a great tree with silvery fruit, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands half in shadow, her face now deathly white, holding a half-eaten apple, while a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches holds a single shining apple close to his chest. No text."
+    },
+    {
+      "visual_id": "v054",
+      "scene": 43,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v055",
+      "scene": 44,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_new_tree",
+      "scene": 45,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Joyful, solemn, non-graphic. A young tree with silvery apples stands by a riverbank in a new green land, a crowd of animals gathered around it, a great golden lion with a deep shaggy mane and kind, solemn eyes beside it, and a cheerful, ruddy London cab driver in a bowler hat and heavy coat and a kind countrywoman in simple crowns of leaves and gold standing proudly, golden light. No text."
+    },
+    {
+      "visual_id": "v057",
+      "scene": 45,
+      "chapter": "ch07",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v058",
+      "scene": 46,
+      "chapter": "ch08",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_gift",
+      "scene": 46,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Tender, warm, non-graphic. a great golden lion with a deep shaggy mane and kind, solemn eyes gently watches as a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches holds a single glowing silvery apple in both hands, eyes full of hope, soft golden light. No text."
+    },
+    {
+      "visual_id": "img_mother",
+      "scene": 47,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Tender, hopeful, non-graphic. A bright Edwardian bedroom with the curtains open to sunshine, a woman sitting up in bed smiling with colour returning to her face, a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches beside her holding an apple core, flowers on the sill. No text."
+    },
+    {
+      "visual_id": "img_backyard",
+      "scene": 48,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Gentle, quiet, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches kneels in a small London back garden, pressing earth down with his hands, a little ring of tiny yellow and green rings half-buried in the soil around the spot, evening light. No text."
+    },
+    {
+      "visual_id": "img_wardrobe",
+      "scene": 49,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Mysterious, inviting, non-graphic. A tall, heavy old wooden wardrobe with carved doors stands alone in an otherwise empty room of a large English country house, a window letting in pale sunlight, dust motes in the air, one door slightly open. No people, no text."
+    },
+    {
+      "visual_id": "v063",
+      "scene": 50,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_lamppost_snow",
+      "scene": 51,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Atmospheric, wondrous, non-graphic. An old iron street lamp glowing warmly alone in the middle of a snowy pine wood at dusk, snow falling softly, footprints leading towards it. No people, no text."
+    },
+    {
+      "visual_id": "v065",
+      "scene": 52,
+      "chapter": "ch08",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v066",
+      "scene": 53,
+      "chapter": "ch09",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "v067",
+      "scene": 53,
+      "chapter": "ch09",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_desk",
+      "scene": 54,
+      "chapter": "ch09",
+      "kind": "illustration",
+      "prompt": "Quiet, warm, documentary, non-graphic. An old 1950s writing desk by a window overlooking an English college quadrangle, a dip pen, an inkwell, a pipe in a tray and a neat stack of handwritten letters in envelopes, soft afternoon light. No people, no readable text."
+    },
+    {
+      "visual_id": "v069",
+      "scene": 55,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v070",
+      "scene": 56,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v071",
+      "scene": 56,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_cinema",
+      "scene": 57,
+      "chapter": "ch09",
+      "kind": "illustration",
+      "prompt": "Atmospheric, cinematic, non-graphic. Rows of empty red velvet cinema seats in a dark theatre facing a huge blank screen glowing with soft golden light, no image on the screen. No people, no logos, no text."
+    },
+    {
+      "visual_id": "v073",
+      "scene": 57,
+      "chapter": "ch09",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v074",
+      "scene": 58,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v075",
+      "scene": 59,
+      "chapter": "ch09",
+      "kind": "reuse"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "passed": true,
+  "open_slots": {},
+  "variety": {
+    "chapters": {
+      "ch01": {
+        "new_pictures": 2,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 0
+      },
+      "ch02": {
+        "new_pictures": 6,
+        "repeats": 1,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch03": {
+        "new_pictures": 4,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      },
+      "ch04": {
+        "new_pictures": 4,
+        "repeats": 4,
+        "reframes": 1,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch05": {
+        "new_pictures": 5,
+        "repeats": 0,
+        "reframes": 1,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      },
+      "ch06": {
+        "new_pictures": 7,
+        "repeats": 2,
+        "reframes": 1,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 4
+      },
+      "ch07": {
+        "new_pictures": 6,
+        "repeats": 1,
+        "reframes": 2,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 3
+      },
+      "ch08": {
+        "new_pictures": 5,
+        "repeats": 0,
+        "reframes": 1,
+        "graphics": 1,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 3
+      },
+      "ch09": {
+        "new_pictures": 2,
+        "repeats": 5,
+        "reframes": 0,
+        "graphics": 1,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      }
+    },
+    "totals": {
+      "new_pictures": 41,
+      "repeats": 13,
+      "reframes": 6,
+      "graphics": 2,
+      "cards": 5,
+      "footage": 0,
+      "footage_slots": 0,
+      "generic_pictures": 18
+    },
+    "most_shown": {
+      "img_queen_throne": 3,
+      "img_lion_dawn": 3,
+      "img_bell_hall": 2,
+      "img_study": 2,
+      "img_dead_city": 2,
+      "img_stars": 2,
+      "img_lamppost_grows": 2,
+      "img_fledge": 2
+    },
+    "warnings": []
+  }
+}

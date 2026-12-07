@@ -1,0 +1,76 @@
+{
+  "errors": [],
+  "warnings": [
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Book chapter locators were not re-read against a printed copy this run; the owner may spot-check against her own copy."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Cast roles (C36) come from trade press; Netflix's Tudum page lists the cast without roles. Labelled 'reported' in the script."
+    }
+  ],
+  "passed": true,
+  "structurally_valid": true,
+  "factually_verified": false,
+  "readiness": {
+    "C01": "matched",
+    "C02": "matched",
+    "C03": "matched",
+    "C04": "matched",
+    "C05": "matched",
+    "C06": "corroborated",
+    "C07": "matched",
+    "C08": "matched",
+    "C09": "matched",
+    "C10": "matched",
+    "C11": "matched",
+    "C12": "matched",
+    "C13": "corroborated",
+    "C14": "corroborated",
+    "C15": "matched",
+    "C16": "corroborated",
+    "C17": "corroborated",
+    "C18": "corroborated",
+    "C19": "matched",
+    "C20": "matched",
+    "C21": "matched",
+    "C22": "matched",
+    "C23": "matched",
+    "C24": "matched",
+    "C25": "matched",
+    "C26": "corroborated",
+    "C27": "corroborated",
+    "C28": "matched",
+    "C29": "matched",
+    "C30": "matched",
+    "C31": "matched",
+    "C32": "matched",
+    "C33": "matched",
+    "C34": "corroborated",
+    "C35": "corroborated",
+    "C36": "corroborated",
+    "C37": "corroborated"
+  },
+  "readiness_counts": {
+    "verified": 0,
+    "corroborated": 12,
+    "matched": 25,
+    "unsupported": 0,
+    "disputed": 0
+  },
+  "escalate": [],
+  "stats": {
+    "sources": 16,
+    "claims": 37,
+    "confirmed_canon": 26,
+    "interpretation": 5,
+    "fan_theory": 0,
+    "speculation": 0,
+    "real_world_fact": 6
+  }
+}

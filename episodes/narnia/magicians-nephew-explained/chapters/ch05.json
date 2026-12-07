@@ -1,0 +1,92 @@
+{
+  "chapter_id": "ch05",
+  "summary": "Jadis follows them home; the cab, the lamp-post bar, the empty world.",
+  "segments": [
+    {
+      "narration": "Digory and Polly reach for their rings and escape into the wood. But Jadis has hold of them, and she comes too.",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_queen_wood",
+          "kind": "illustration",
+          "prompt": "Tense, eerie, non-graphic. In a quiet green wood of small pools, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown looks pale, weak and furious, gripping the shoulder of a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, while a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress stares in alarm. Soft green light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "In the wood she turns pale and weak; this quiet place doesn't suit her. But when the children jump into the pool for home, she clings to Digory all the way back to London.",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_queen_wood",
+          "motion": "zoom_to:0.4,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "In our world her strength comes back. She makes Uncle Andrew her servant and demands a chariot. She robs a shop, and comes thundering down the street on a hansom cab, its horse out of control and a crowd running after her.",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_london_cab",
+          "kind": "illustration",
+          "prompt": "Lighthearted, chaotic, non-graphic. A runaway horse-drawn hansom cab careers down a wet Edwardian London street around 1900, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown standing tall on top of it like a charioteer, a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat clinging on behind, a crowd of astonished onlookers in hats running after, gas lamps. No text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "narration": "In the struggle she wrenches the iron crossbar off a lamp-post, and swings it like a weapon.",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamp_bar",
+          "kind": "illustration",
+          "prompt": "Atmospheric, non-graphic. A Victorian iron street lamp on a wet London street at dusk, one of its iron crossbars missing and the metal bent where it was torn away, its gas flame still glowing, puddles reflecting the light. No people, no text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Digory and Polly grab her heel and slip on their rings. But everyone touching her comes along: Jadis, Uncle Andrew, Frank the cab driver, and his horse, Strawberry.",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_group",
+          "kind": "illustration",
+          "prompt": "Lighthearted, chaotic, non-graphic. A tangled group caught mid-moment in a swirl of golden light on a London street: a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat, a cheerful, ruddy London cab driver in a bowler hat and heavy coat, a stout, gentle brown cab horse, and a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress and a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches holding on to the queen's heel. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "They arrive somewhere that is nothing at all. No light. No wind. Just cold, flat darkness underfoot.",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_darkness",
+          "kind": "illustration",
+          "prompt": "Atmospheric, mysterious, non-graphic. Almost total darkness: the faint silhouettes of a few small figures and a horse standing on flat, empty, featureless ground, no sky, no stars, no light except a barely visible outline. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

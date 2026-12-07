@@ -1,0 +1,118 @@
+{
+  "status": "Agent outline 2026-12-06 (standing owner authorization)",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Cold Open",
+      "purpose": "Experiment: 20-25 s cold open straight into the story.",
+      "target_words": 50,
+      "claim_ids": [
+        "C07",
+        "C08",
+        "C26"
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "The Forbidden Study",
+      "purpose": "Setup: London c.1900, Digory, Polly, Uncle Andrew, the rings.",
+      "target_words": 222,
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C27"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "The Wood between the Worlds",
+      "purpose": "The in-between wood and how the rings really work.",
+      "target_words": 141,
+      "claim_ids": [
+        "C05",
+        "C06"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "The Dead World",
+      "purpose": "Charn, the bell, Jadis and the Deplorable Word.",
+      "target_words": 237,
+      "claim_ids": [
+        "C07",
+        "C08",
+        "C09"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "A Queen Loose in London",
+      "purpose": "Jadis follows them home; the cab, the lamp-post bar, the empty world.",
+      "target_words": 161,
+      "claim_ids": [
+        "C10",
+        "C11",
+        "C12"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "A World Sung into Being",
+      "purpose": "The creation by song; the lamp-post; talking beasts.",
+      "target_words": 258,
+      "claim_ids": [
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C26"
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "The Apple and the Witch",
+      "purpose": "Digory's errand, the garden, the temptation, the tree.",
+      "target_words": 283,
+      "claim_ids": [
+        "C18",
+        "C19",
+        "C20",
+        "C21",
+        "C22"
+      ]
+    },
+    {
+      "id": "ch08",
+      "title": "From an Apple to a Wardrobe",
+      "purpose": "Digory's mother, the rings buried, the wardrobe, the Professor.",
+      "target_words": 178,
+      "claim_ids": [
+        "C23",
+        "C24",
+        "C25",
+        "C26"
+      ]
+    },
+    {
+      "id": "ch09",
+      "title": "Before the Movie",
+      "purpose": "Publication order, Lewis's own words, the film facts.",
+      "target_words": 276,
+      "claim_ids": [
+        "C27",
+        "C28",
+        "C29",
+        "C30",
+        "C32",
+        "C33",
+        "C34",
+        "C35",
+        "C36",
+        "C37"
+      ]
+    }
+  ]
+}

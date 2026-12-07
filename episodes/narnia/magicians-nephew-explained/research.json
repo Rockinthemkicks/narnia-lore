@@ -1,0 +1,1007 @@
+{
+  "topic": "The Magician's Nephew explained: how Narnia began (before the Netflix film)",
+  "scope": "Book canon of The Magician's Nephew from start to finish (full spoilers for the book), its link to The Lion, the Witch and the Wardrobe, Lewis's own words on reading order and meaning, and the officially announced facts about the 2027 Netflix film (labelled as reported where only press confirms them). No film plot speculation.",
+  "research_status": "Agent research 2026-12-06 under standing owner authorization. Book chapters from the agent's knowledge, cross-checked against an encyclopedia summary; web sources read by the agent, not by a human.",
+  "thesis": "Before the wardrobe there was a ring, a bell and a song: the book that explains where Narnia, its witch, its lamp-post and its wardrobe came from.",
+  "sources": [
+    {
+      "id": "S01",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 1-2",
+      "locator": "The Magician's Nephew, ch. 1 (The Wrong Door) and ch. 2 (Digory and His Uncle)",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summary (S10)."
+    },
+    {
+      "id": "S02",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 3",
+      "locator": "The Magician's Nephew, ch. 3 (The Wood between the Worlds)",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summary (S10)."
+    },
+    {
+      "id": "S03",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 4-5",
+      "locator": "The Magician's Nephew, ch. 4 (The Bell and the Hammer) and ch. 5 (The Deplorable Word)",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summary (S10)."
+    },
+    {
+      "id": "S04",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 6-8",
+      "locator": "The Magician's Nephew, ch. 6-8 (Uncle Andrew's Troubles; What Happened at the Front Door; The Fight at the Lamp-Post)",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summary (S10)."
+    },
+    {
+      "id": "S05",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 8-10",
+      "locator": "The Magician's Nephew, end of ch. 8, ch. 9 (The Founding of Narnia) and ch. 10 (The First Joke and Other Matters)",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summary (S10)."
+    },
+    {
+      "id": "S06",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 11-12",
+      "locator": "The Magician's Nephew, ch. 11 (Digory and His Uncle Are Both in Trouble) and ch. 12 (Strawberry's Adventure)",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summary (S10)."
+    },
+    {
+      "id": "S07",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 13-14",
+      "locator": "The Magician's Nephew, ch. 13 (An Unexpected Meeting) and ch. 14 (The Planting of the Tree)",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summary (S10)."
+    },
+    {
+      "id": "S08",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 15",
+      "locator": "The Magician's Nephew, ch. 15 (The End of This Story and the Beginning of All the Others)",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summary (S10)."
+    },
+    {
+      "id": "S09",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Lion, the Witch and the Wardrobe (Geoffrey Bles, 1950), ch. 1 and ch. 6",
+      "locator": "The Lion, the Witch and the Wardrobe, ch. 1 (Lucy Looks into a Wardrobe: the Professor's house, the wardrobe, the lamp-post in the wood) and ch. 6 (Into the Forest: the arrest notice naming Jadis, Queen of Narnia)",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summary (S10)."
+    },
+    {
+      "id": "S10",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: The Magician's Nephew (plot, publication, parallels with Lewis's life citing Hinten; reading order citing Letters to Children)",
+      "url": "https://en.wikipedia.org/wiki/The_Magician%27s_Nephew",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "read_by_assistant": "2026-12-06",
+      "notes": "Read by Claude 2026-12-06 (summarised page). Not checked by a human."
+    },
+    {
+      "id": "S11",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Poetry Foundation: C. S. Lewis biography",
+      "url": "https://www.poetryfoundation.org/poets/c-s-lewis",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "read_by_assistant": "2026-12-06",
+      "notes": "Read by Claude 2026-12-06. States his mother died of cancer on 23 August 1908; the novel is set in 1900."
+    },
+    {
+      "id": "S12",
+      "type": "official",
+      "family": "official",
+      "title": "Netflix Tudum: Greta Gerwig's 'Narnia: The Magician's Nephew' release date, cast, news",
+      "url": "https://www.netflix.com/tudum/articles/narnia-release-date",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "read_by_assistant": "2026-12-06",
+      "notes": "Read by Claude 2026-12-06. Official Netflix page: written and directed by Greta Gerwig; IMAX sneak previews from Feb. 10, 2027; theaters Feb. 12, 2027; Netflix April 2, 2027; first adaptation of the novel; Gerwig describes a universe built out of music."
+    },
+    {
+      "id": "S13",
+      "type": "secondary",
+      "family": "press",
+      "title": "GamesRadar+: Narnia: The Magician's Nephew trailer (13 Oct 2026)",
+      "url": "https://www.gamesradar.com/entertainment/fantasy-movies/narnia-the-magicians-nephew-trailer/",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "read_by_assistant": "2026-12-06",
+      "notes": "Read by Claude 2026-12-06. Reports the first trailer and cast roles (Meryl Streep as the lion, Emma Mackey as the witch, Daniel Craig as Uncle Andrew, David McKenna as Digory, Beatrice Campbell as Polly). Reported, not confirmed by Netflix in S12."
+    },
+    {
+      "id": "S14",
+      "type": "secondary",
+      "family": "press",
+      "title": "Crosswalk: What is the correct reading order for the Chronicles of Narnia? (quotes Lewis's 1957 letter to Laurence Krieg)",
+      "url": "https://www.crosswalk.com/special-coverage/c-s-lewis/what-is-the-correct-reading-order-for-the-chronicles-of-narnia.html",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "read_by_assistant": "2026-12-06",
+      "notes": "Read by Claude 2026-12-06. Letter published in C.S. Lewis, Letters to Children (ed. Dorsett and Mead, 1985).",
+      "excerpt": "I think I agree with your order for reading the books more than with your mother's. The series was not planned beforehand as she thinks. So perhaps it does not matter very much in which order anyone read them"
+    },
+    {
+      "id": "S15",
+      "type": "secondary",
+      "family": "press",
+      "title": "The Gospel Coalition: Why Narnia isn't allegorical (quotes Lewis's letter to Mrs Hook, 29 Dec 1958, Letters of C. S. Lewis)",
+      "url": "https://www.thegospelcoalition.org/article/why-narnia-isnt-allegorical/",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "read_by_assistant": "2026-12-06",
+      "notes": "Read by Claude 2026-12-06.",
+      "excerpt": "an invention giving an imaginary answer to the question. This is not allegory at all. Allegory and such supposals differ because they mix the real and the unreal in different ways"
+    },
+    {
+      "id": "S16",
+      "type": "community",
+      "family": "community",
+      "title": "One Eternal Day (blog): the deeper meaning of Narnia (scan and transcription of Lewis's 1961 letter to an eleven-year-old reader, via Will Vaus)",
+      "url": "https://www.one-eternal-day.com/2010/03/deeper-meaning-of-narnia.html",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "read_by_assistant": "2026-12-06",
+      "notes": "Read by Claude 2026-12-06. Blog, not a publisher; the letter (to Anne Jenkins, 5 March 1961) also appears in Lewis's Collected Letters vol. III, not opened in this run.",
+      "excerpt": "tells the creation and how evil entered Narnia"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "Digory Kirke and Polly Plummer are neighbours in a row of London houses around 1900, in the days when, the narrator says, Sherlock Holmes still lived in Baker Street.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S01",
+        "S10",
+        "S11"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "In 1900 London, neighbours Digory and Polly...",
+          "accessed": "2026-12-06"
+        },
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "The book is set in 1900; Digory's friend and neighbour Polly Plummer.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "text": "Digory's mother is very ill and his father is away in India; they are living with his Aunt Letty and Uncle Andrew Ketterley.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S01",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Digory ... dying mother; Digory's father is in India.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "text": "Exploring the attic passage that runs behind the row of houses, the children miscount and come out in Uncle Andrew's forbidden study.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S01",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "discover a passage between their houses that leads them into the study of Digory's eccentric Uncle Andrew.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "text": "Uncle Andrew, an amateur magician, made magic rings from dust in a box his godmother Mrs Lefay left him, dust he believed came from Atlantis; he tricks Polly into touching a yellow ring and she vanishes, so Digory must follow her with the rings.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S01",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Andrew uses magic rings to send Polly to another world and forces Digory to follow her.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "text": "The rings bring the children to a quiet, drowsy wood full of pools, each pool a way into a different world.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S02",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "The two land in a quiet wood of pools, each leading to a different world.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "text": "Digory works out that the yellow rings draw you into the wood and the green rings take you out of it, into whichever pool you jump; Uncle Andrew had misunderstood his own rings.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S02",
+        "S03"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S02",
+          "status": "matched",
+          "passage": "Ch. 3-4: Digory reasons that the yellow rings pull towards the in-between place and the green rings push out of it.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "text": "In another pool they find Charn, a dead city under a huge, dim red sun, and a hall of seated, motionless figures of kings and queens whose faces grow crueller down the line.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S03",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "They enter Charn, a dead city...",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "text": "A golden bell stands with a small hammer and a rhyme daring the visitor to strike it; Digory strikes it despite Polly, and the last figure, a tall queen, wakes.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S03",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "where Digory rings a bell that wakes Jadis, a witch-queen.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "text": "The queen, Jadis, says that in a war with her sister she spoke the Deplorable Word, which ended every living thing in her world except herself.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S03",
+        "S10"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Jadis, a witch-queen who destroyed her own world with a single word.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "Jadis grows pale and weak in the wood between the worlds, but she clings to the children and is pulled back with them into London.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S04",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Jadis follows them back to London and causes chaos there.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "In London she makes Uncle Andrew her servant, robs a shop and rides a crashing hansom cab through the streets; in the fight she wrenches the iron crossbar from a lamp-post.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S04",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Jadis follows them back to London and causes chaos there. Jadis's iron rod becomes a lamp-post.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "Trying to drag her out of our world, the children accidentally take Uncle Andrew, the cab driver Frank and his horse Strawberry with them, into a dark, empty world.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S04",
+        "S05",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "they accidentally bring Uncle Andrew, a cab driver named Frank, and his horse Strawberry with them... the empty void",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "In the darkness a single deep voice begins to sing; stars appear and join the song, then a sun rises and the singer is revealed as a great lion.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S05",
+        "S10",
+        "S12"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "they watch Aslan create the new world.",
+          "accessed": "2026-12-06"
+        },
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "a cosmic lion bringing Narnia into being through song",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "As the lion sings, grass, trees and flowers spread across the empty land, and animals rise out of the earth itself.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S05"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S05",
+          "status": "matched",
+          "passage": "Ch. 9: the land grows under the song; the earth swells and animals emerge from it.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "Jadis hurls the iron bar at the lion; it falls to the new ground and grows into a lamp-post, still shining.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S05",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Jadis's iron rod becomes a lamp-post.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "The lion chooses some of the animals and gives them speech, and the first joke in the new world follows soon after.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S05"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S05",
+          "status": "matched",
+          "passage": "Ch. 9-10: talking beasts chosen and woken; ch. 10 is titled The First Joke and Other Matters.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "Uncle Andrew, who does not want to understand, hears the song only as growling and roaring.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S05"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S05",
+          "status": "matched",
+          "passage": "Ch. 10: Uncle Andrew hears only roars and snarls.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "The lion tells the new creatures that an evil has already entered their world, woken and brought there by Digory.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S06"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S06",
+          "status": "matched",
+          "passage": "Ch. 11: Aslan says evil has already come into the world, waked and brought by Digory.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "Frank and his wife Helen, brought from London, become the first king and queen, and Strawberry is turned into a winged horse, Fledge.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Aslan crowns Frank and Helen as the first king and queen, and turns Strawberry into a winged horse.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "Digory is sent west, beyond the mountains, to a walled garden on a hill to fetch an apple for the lion.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S06",
+        "S07",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Aslan sends Digory to a distant garden to fetch an apple.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "At the garden Jadis has already climbed in and eaten an apple; she tempts Digory to eat one, then to take one home to cure his dying mother, and he refuses.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S07",
+        "S10"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Jadis tempts him to eat one, then to take one home to cure his dying mother. He refuses.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "The apple Digory brings back is planted and grows into a tree that keeps the witch away from the new world for a very long time; the lion says she has won endless days but they will be misery to her.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S07",
+        "S10"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Jadis eats an apple and becomes immortal but miserable, and the tree that grows from the planted core protects Narnia for centuries.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "The lion gives Digory an apple from the new tree for his mother, and she recovers.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S07",
+        "S08",
+        "S10"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Digory brings an apple home, and his mother recovers.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "Digory plants the core in his garden in London with the rings buried around it; the tree that grows is later blown down in a storm and its timber made into a wardrobe.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S08",
+        "S10"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "The apple's core, planted with the magic rings, grows into a tree, which eventually becomes the wardrobe.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "Digory grows up to become a famous professor, the same old Professor whose house the four children stay in during The Lion, the Witch and the Wardrobe.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S08",
+        "S09",
+        "S10",
+        "S11"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew",
+        "lww"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Digory grows up to be a professor who takes in evacuated children during World War II.",
+          "accessed": "2026-12-06"
+        },
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "Digory Kirke, who later becomes the old Professor of The Lion, the Witch and the Wardrobe.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "In The Lion, the Witch and the Wardrobe a lamp-post burns in the middle of a snowy wood, and the queen ruling the land then is named as Jadis.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S09"
+      ],
+      "spoiler": "none",
+      "games": [
+        "lww"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "LWW ch. 1: Lucy finds a lamp-post in the wood; ch. 6: the notice in the faun's cave names Jadis, Queen of Narnia.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "text": "The Magician's Nephew was published in 1955 by The Bodley Head, the sixth of the seven Chronicles to appear, though its story comes first.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S10",
+        "S14"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "published in 1955 by The Bodley Head",
+          "accessed": "2026-12-06"
+        },
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "Publication order: ... 6. The Magician's Nephew: 1955; 7. The Last Battle: 1956",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "text": "Asked by a young reader in 1957 about reading order, Lewis wrote that he agreed with reading the books in story order, but that the series was not planned in advance and the order perhaps does not matter very much.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S14",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "I think I agree with your order for reading the books more than with your mother's ... perhaps it does not matter very much in which order anyone read them.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "text": "Lewis's own mother died of cancer in August 1908, when he was nine.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S11"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "on August 23, 1908, when his mother died of cancer",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "text": "Scholars note that Digory, like Lewis, faced losing his mother in childhood; many readers see Digory's hope of saving her as personal for Lewis.",
+      "status": "interpretation",
+      "source_ids": [
+        "S10",
+        "S11"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "both faced the death of their mothers in childhood (Hinten)",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "text": "Commentators have noted that Uncle Andrew resembles Robert Capron, a headmaster from Lewis's own schooldays.",
+      "status": "interpretation",
+      "source_ids": [
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Uncle Andrew resembles Robert Capron, a schoolmaster from Lewis's school days, in age, appearance and behaviour.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "text": "In a 1961 letter to a young reader, Lewis summed up The Magician's Nephew as the story of the creation and of how evil entered his world.",
+      "status": "interpretation",
+      "source_ids": [
+        "S16"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S16",
+          "status": "matched",
+          "passage": "The Magician's Nephew tells the creation and how evil entered Narnia.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "text": "Lewis rejected calling the lion an allegory: he called the stories a 'supposal', an imagined answer to what Christ might be like in another world.",
+      "status": "interpretation",
+      "source_ids": [
+        "S15"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "an invention giving an imaginary answer to the question ... This is not allegory at all.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C34",
+      "text": "Netflix's Narnia: The Magician's Nephew is written and directed by Greta Gerwig, with IMAX sneak previews from February 10, 2027, a theatrical release on February 12, 2027, and Netflix streaming from April 2, 2027.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S12"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "in theaters on Feb. 12, 2027 ... on Netflix on April 2, 2027 ... Sneak previews only in IMAX begin Feb. 10, 2027.",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C35",
+      "text": "Netflix describes the film as the first adaptation of the novel, and Gerwig has described the creation of Narnia through song as a universe built out of music.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S12"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "first adaptation of The Magician's Nephew ... 'a universe built out of music'",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C36",
+      "text": "Trade press reported, with the first trailer in October 2026, that Meryl Streep voices the lion, Emma Mackey plays the witch, Daniel Craig plays Uncle Andrew, and David McKenna and Beatrice Campbell play Digory and Polly.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S13",
+        "S12"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "Meryl Streep as Aslan; Emma Mackey as the White Witch; Daniel Craig as Uncle Andrew; David McKenna as Digory; Beatrice Campbell as Polly.",
+          "accessed": "2026-12-06"
+        },
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "Cast list: David McKenna, Beatrice Campbell, Emma Mackey, ... Daniel Craig, Meryl Streep ...",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C37",
+      "text": "The film is a separate continuity: anything it changes is an adaptation choice, and the novel remains the canon this channel follows.",
+      "status": "interpretation",
+      "source_ids": [
+        "S12"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "continuity": "books",
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "based on C. S. Lewis's 1955 novel",
+          "accessed": "2026-12-06"
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Book chapter locators were not re-read against a printed copy this run; the owner may spot-check against her own copy.",
+    "Cast roles (C36) come from trade press; Netflix's Tudum page lists the cast without roles. Labelled 'reported' in the script."
+  ]
+}
