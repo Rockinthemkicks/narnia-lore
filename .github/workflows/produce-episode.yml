@@ -47,7 +47,8 @@ jobs:
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-      ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+      # The channel's narrator (config/brand.json narrator_voice_id); a repository secret overrides it.
+      ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID || 'H538pP1BbhodCGiYVMKD' }}
       SLUG: ${{ github.event.inputs.episode }}
       SPEED: ${{ github.event.inputs.narration_speed }}
       # The spend ledger is committed in the repo (never cached), so it can't expire or be lost.
@@ -60,7 +61,7 @@ jobs:
           if [ "$CONFIRM" != "RUN" ]; then echo "::error::Not confirmed (type RUN). Nothing was spent."; exit 1; fi
           if ! [[ "$SLUG" =~ ^[a-z0-9][a-z0-9-]{1,80}$ ]]; then echo "::error::Bad episode name. Nothing was spent."; exit 1; fi
           for k in OPENAI_API_KEY ELEVENLABS_API_KEY ELEVENLABS_VOICE_ID; do
-            if [ -z "${!k}" ]; then echo "::error::Missing repository secret $k. Nothing was spent."; exit 1; fi
+            if [ -z "${!k}" ]; then echo "::error::Missing $k (repository secret). Nothing was spent."; exit 1; fi
           done
           echo "E=episodes/narnia/$SLUG" >> "$GITHUB_ENV"
 

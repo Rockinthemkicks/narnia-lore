@@ -47,9 +47,10 @@ agent uploads finished episodes as **private** and tells the owner, who makes th
 1. **Create the channel** in YouTube (a separate channel under your Google account). Pick its name, then put
    the same name in `config/brand.json` ("name"). Tip: keep the word "Narnia" out of the channel name itself
    (it's a trademark); it's fine in video titles.
-2. **Narrator voice.** In ElevenLabs, pick a voice for this channel (different from Todd) and copy its voice ID.
+2. **Narrator voice.** Done: picked 2026-12-06 (`config/brand.json` narrator_voice_id). Keep it in My Voices in ElevenLabs.
 3. **API keys as repository secrets** (GitHub → this repo → Settings → Secrets and variables → Actions):
-   `OPENAI_API_KEY`, `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID` (the new voice).
+   `OPENAI_API_KEY` and `ELEVENLABS_API_KEY`. (The narrator voice is already set in `config/brand.json`;
+   an `ELEVENLABS_VOICE_ID` secret would override it.)
 4. **YouTube access.** You can reuse the Google Cloud project and OAuth client you made for Unplayed History
    (same Client ID and secret), or make a new one the same way (docs in the unplayedhistory repo). Then:
    open https://developers.google.com/oauthplayground → gear icon → tick **Use your own OAuth credentials** →

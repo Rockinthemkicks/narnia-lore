@@ -222,3 +222,10 @@ def test_workflow_steps_have_no_empty_with_blocks():
         for job in yaml.safe_load(open(f))["jobs"].values():
             for step in job["steps"]:
                 assert not ("with" in step and step["with"] is None), (f, step)
+
+
+def test_workflow_narrator_matches_the_brand_file():
+    import json
+    voice = json.load(open(os.path.join(ROOT, "config", "brand.json")))["narrator_voice_id"]
+    text = open(os.path.join(ROOT, ".github", "workflows", "produce-episode.yml")).read()
+    assert f"ELEVENLABS_VOICE_ID: ${{{{ secrets.ELEVENLABS_VOICE_ID || '{voice}' }}}}" in text

@@ -29,7 +29,7 @@ Read next: `docs/AGENT.md` (the loop and hard limits), `docs/NARNIA_LORE.md` (ho
   reported. Release dates in `config/agent.json` are a planning calendar; re-verify before stating them.
 - Spoilers: anything from the new film's story (once out) gets a clear spoiler warning in the title or
   thumbnail and the first seconds. Book endings in a deep dive get the production's `spoiler_level`.
-- Narration: the channel's own ElevenLabs voice (repository secret `ELEVENLABS_VOICE_ID`), not Unplayed
+- Narration: the channel's own ElevenLabs voice (`config/brand.json` narrator_voice_id), not Unplayed
   History's "Todd". Never pick or create a voice that imitates a real, identifiable person (no Liam Neeson-
   style Aslan, no actor impressions).
 

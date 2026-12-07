@@ -9,6 +9,7 @@
     "text": "#F4EEDF",
     "background": "#0F1420"
   },
-  "notes": "Brand for the Narnia lore channel (set up 2026-12-06). Channel named by the owner 2026-12-06: handle @beyondthelamppostmedia. If the name is ever reset to 'CHANNEL NAME TBD', uploads refuse to run. 'logo' is a path relative to the repo (transparent PNG). Colours are hex strings. Changing these restyles only locally drawn cards, thumbnails and text; generated illustrations are never regenerated for branding.",
-  "handle": "@beyondthelamppostmedia"
+  "notes": "Brand for the Narnia lore channel (set up 2026-12-06). Channel named by the owner 2026-12-06: handle @beyondthelamppostmedia. If the name is ever reset to 'CHANNEL NAME TBD', uploads refuse to run. 'logo' is a path relative to the repo (transparent PNG). Colours are hex strings. Changing these restyles only locally drawn cards, thumbnails and text; generated illustrations are never regenerated for branding. narrator_voice_id: the channel's ElevenLabs narrator, picked by the owner 2026-12-06 from the Voice Library (not a Default voice, which ElevenLabs retires on 2026-12-31). Not a secret; the produce workflow uses it unless the ELEVENLABS_VOICE_ID secret is set.",
+  "handle": "@beyondthelamppostmedia",
+  "narrator_voice_id": "H538pP1BbhodCGiYVMKD"
 }
