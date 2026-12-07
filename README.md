@@ -1,4 +1,4 @@
-# Narnia lore channel — autonomous YouTube agent
+# Beyond the Lamppost — autonomous Narnia lore YouTube agent
 
 An AI agent that runs a long-form YouTube channel about the lore of **The Chronicles of Narnia**, and gets better
 from its own results. Built on the Unplayed History documentary engine, as its own channel with its own

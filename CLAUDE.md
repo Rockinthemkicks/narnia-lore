@@ -2,8 +2,8 @@
 
 Autonomous YouTube channel agent for long-form lore documentaries about **The Chronicles of Narnia**.
 Built 2026-12-06 from the Unplayed History engine (`Rockinthemkicks/unplayedhistory`), as a separate repo
-with its own YouTube login, budget, playbook, look and narrator. Channel name: not chosen yet
-(`config/brand.json` says `CHANNEL NAME TBD`; uploads refuse until it's set).
+with its own YouTube login, budget, playbook, look and narrator. Channel: **Beyond the Lamppost**
+(@beyondthelamppostmedia, `config/brand.json`).
 
 Read next: `docs/AGENT.md` (the loop and hard limits), `docs/NARNIA_LORE.md` (how an episode is made),
 `config/agent.json` (limits, scout, release calendar, content plan), `channel/playbook.md`, `channel/backlog.md`.
