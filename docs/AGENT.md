@@ -49,7 +49,9 @@ agent uploads finished episodes as **private** and tells the owner, who makes th
    (it's a trademark); it's fine in video titles.
 2. **Narrator voice.** Done: picked 2026-12-06 (`config/brand.json` narrator_voice_id). Keep it in My Voices in ElevenLabs.
 3. **API keys as repository secrets** (GitHub → this repo → Settings → Secrets and variables → Actions):
-   `OPENAI_API_KEY` and `ELEVENLABS_API_KEY`. (The narrator voice is already set in `config/brand.json`;
+   `OPENAI_API_KEY` and `ELEVENLABS_API_KEY`. The ElevenLabs key must have the **Text to Speech** permission (in ElevenLabs →
+   API keys, a restricted key needs "Text to Speech: Access"; the 2026-12-06 run stopped with "missing the
+   permission text_to_speech" before spending anything). (The narrator voice is already set in `config/brand.json`;
    an `ELEVENLABS_VOICE_ID` secret would override it.)
 4. **YouTube access.** You can reuse the Google Cloud project and OAuth client you made for Unplayed History
    (same Client ID and secret), or make a new one the same way (docs in the unplayedhistory repo). Then:
