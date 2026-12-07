@@ -19,7 +19,7 @@ The Magician's Nephew itself look under-served next to film-news reaction videos
 
 Ranked ideas (demand · fit · timing · competition):
 1. **The Magician's Nephew explained: how Narnia began (before the movie)** — trailer interest + full-story
-   format that outperforms in fantasy lore; exact fit; best now (2 months out); mostly reaction/news competition. **Picked: in production.**
+   format that outperforms in fantasy lore; exact fit; best now (2 months out); mostly reaction/news competition. **Made: uploaded private 2026-12-07.**
 2. Who is the White Witch? Her full story from her dead world to the hundred-year winter — high curiosity after
    the trailer; strong fit; good for January.
 3. The right order to read Narnia (publication vs chronological) — perennial search; spikes before the film.
@@ -28,7 +28,7 @@ Ranked ideas (demand · fit · timing · competition):
 5. The world that died: the full history of Charn and the Deplorable Word — deep cut, pairs with #2.
 
 ## Phase 1 — before the film (now to Feb 2027): set up The Magician's Nephew
-1. The Magician's Nephew explained: how Narnia began — IN PRODUCTION (episodes/narnia/magicians-nephew-explained)
+1. ~~The Magician's Nephew explained: how Narnia began~~ (done, see below)
 2. Who is the White Witch? Her full story from her dead world to the hundred-year winter
 3. The world that died: the full history of Charn and the Deplorable Word
 4. The Wood between the Worlds: how the rings work and every world we know of
@@ -54,4 +54,4 @@ Ranked ideas (demand · fit · timing · competition):
 20. The biggest differences between the books and the 2005-2010 films
 
 ## Done
-(none yet)
+- 2026-12-07: The Magician's Nephew Explained: How Narnia Began (Before the Movie), 13.0 min, $5.26, uploaded private as https://youtu.be/kvWOZMpYhwU (experiment: 20-25 s cold open).
