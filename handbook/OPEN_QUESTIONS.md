@@ -2,4 +2,4 @@
 
 Conflicting instructions and questions for the owner. Answered ones move to team_log/decisions.md.
 
-{bl(x['questions'])}
+- Should TikTok/Instagram get cut-downs from the start, or after the first long-form episode?
