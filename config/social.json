@@ -14,5 +14,22 @@
     "cslewis",
     "booktok",
     "lore"
-  ]
+  ],
+  "expect": {
+    "youtube": [
+      "beyondthelamppostmedia",
+      "beyond the lamppost"
+    ],
+    "facebook": [
+      "beyond the lamppost",
+      "beyondthelamppostmedia"
+    ],
+    "instagram": [
+      "beyondthelamppostmedia"
+    ],
+    "tiktok": [
+      "beyondthelamppost",
+      "beyond the lamppost"
+    ]
+  }
 }
