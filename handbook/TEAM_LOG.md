@@ -12,3 +12,9 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 
 ## Reports (newest first)
 
+```
+[Insights] Finished — 2026-12-07 19:54 · Workflow 01
+• Did: Run finished — nothing new this time
+• Blocked: nothing
+```
+

@@ -1,5 +1,40 @@
 {
- "videos": [],
+ "videos": [
+  {
+   "id": "kvWOZMpYhwU",
+   "title": "The Magician's Nephew Explained: How Narnia Began (Before the Movie)",
+   "published": "2026-12-07",
+   "age_days": 1,
+   "minutes": 13.03,
+   "production": "magicians-nephew-explained",
+   "views": 3,
+   "avg_view_pct": null,
+   "avg_view_min": 0.0,
+   "retention_30s": null,
+   "ctr_pct": null,
+   "impressions": null,
+   "subs": null,
+   "likes": null,
+   "top_traffic": "-",
+   "features": {
+    "words": 1801,
+    "opening_words": 50,
+    "chapters": 9,
+    "graphics_share": 0.09,
+    "new_pictures": 41,
+    "looks": [
+     "charn",
+     "golden_age",
+     "neutral",
+     "new_creation",
+     "winter",
+     "wood_between_worlds"
+    ],
+    "kind": "roundup"
+   },
+   "drop_offs": []
+  }
+ ],
  "lessons": [],
  "enough_data": false,
  "next_experiment": {
