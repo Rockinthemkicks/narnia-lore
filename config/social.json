@@ -1,0 +1,35 @@
+{
+  "youtube": false,
+  "facebook": true,
+  "instagram": true,
+  "tiktok": true,
+  "youtube_privacy": "private",
+  "youtube_category": "27",
+  "label_ai_content": true,
+  "tiktok_mode": "inbox",
+  "graph_api_version": "v21.0",
+  "hashtags": [
+    "narnia",
+    "chroniclesofnarnia",
+    "cslewis",
+    "booktok",
+    "lore"
+  ],
+  "expect": {
+    "youtube": [
+      "beyondthelamppostmedia",
+      "beyond the lamppost"
+    ],
+    "facebook": [
+      "beyond the lamppost",
+      "beyondthelamppostmedia"
+    ],
+    "instagram": [
+      "beyondthelamppostmedia"
+    ],
+    "tiktok": [
+      "beyondthelamppost",
+      "beyond the lamppost"
+    ]
+  }
+}
