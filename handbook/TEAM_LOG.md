@@ -16,6 +16,17 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-09 15:06 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ Beyond the Lamppost (@beyondthelamppostmedia)
+   – facebook: ✅ Page "Beyond the Lamppost"
+   – instagram: ✅ @beyondthelamppostmedia
+   – tiktok: ➖ keys missing
+• Blocked: nothing
+```
+
+```
 [Publisher] Finished — 2026-12-09 14:43 · Workflow 06
 • Did: Run finished
 • Key findings:
