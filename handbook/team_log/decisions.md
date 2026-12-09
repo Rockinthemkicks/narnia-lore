@@ -8,3 +8,9 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - APPROVED: One AI-agnostic knowledge base: each repo's `handbook/` for the project, the private `agent-hq` repo for portfolio-wide rules, goals and the approval queue.
 - APPROVED (2026-12-07): Build Instagram/Facebook/TikTok posting by reusing the reels agent's publisher. Every public post needs the owner (she runs it with action = post).
 - APPROVED (2026-12-08): Instagram/Facebook stats are read weekly by the agent with the brand Page's own keys; Muse is not connected to the owner's personal Meta account.
+
+### 2026-12-09 15:27 — proposed by the Manager (waiting for the owner)
+- PROPOSED: Workflow 06 / code (social/check.py): exit non-zero only on ❌, never on ➖, and list ❌ lines first in the 'Run failed' summary. Add a dated Improvement note to the Workflow 06 doc.
+- PROPOSED: Workflow 06 doc: add a troubleshooting note for the two errors seen this week (Facebook invalidated session; Instagram '(#100) account_type'), including what actually fixed each once known.
+- PROPOSED: 00_INDEX.md: links for workflows 05-07 are missing the 'workflows/' prefix used by 01-04, so they may not resolve. Fix the paths.
+- PROPOSED: Workflow 01 doc: add a step that a 'nothing new' run must state the reason in the report.
