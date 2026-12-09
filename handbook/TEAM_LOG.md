@@ -4,13 +4,25 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 
 ## Lessons (active)
 
-- None yet.
+- **#1** (2026-12-09, Publisher → Publisher): Workflow 06 failed with: ➖ instagram: keys missing ➖ tiktok: keys missing. Check this before repeating the step.
 
 ## Recent problems
 
-- None.
+- 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-09 10:31 · Workflow 06
+• Key findings:
+   – youtube: ✅ Beyond the Lamppost (@beyondthelamppostmedia)
+   – instagram: ➖ keys missing
+   – tiktok: ➖ keys missing
+• Blocked:
+   – facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.
+   – Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding: tiktok: ➖ keys missing | ✅ youtube: Beyond the Lamppost (@beyondthelamppostmedia) | ❌ facebook: Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. | ➖ instagram: keys missing | ➖ tiktok: keys missing
+• Links: https://github.com/Rockinthemkicks/narnia-lore/actions/runs/48362732029
+```
 
 ```
 [Publisher] Finished — 2026-12-08 16:25 · Workflow 06
