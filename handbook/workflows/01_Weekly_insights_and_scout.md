@@ -19,3 +19,4 @@ Playbook updated; report names concrete findings.
 
 ## Improvement notes
 - 2026-12-07: Workflow doc created with the Agent Handbook.
+- 2026-12-09: A 'nothing new' run must say why in its report (no new data, no new videos, outlier search empty…). (Owner-approved.)
