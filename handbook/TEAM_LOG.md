@@ -9,6 +9,8 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#5** (2026-12-09, Manager → Publisher): A '(#100) nonexisting field' error from Instagram means the check asked for a field the login or API type doesn't support. When it's fixed, state in the report whether the fix was the key or the code, so the cause isn't lost.
 - **#6** (2026-12-09, Manager → Insights): A report that says 'nothing new' must say why (e.g. no new videos, no data returned) and name the next experiment. An empty report doesn't show the workflow worked.
 - **#7** (2026-12-10, Producer → Producer): Production of who-is-the-white-witch ended 'failure'; read the failing step before re-running.
+- **#8** (2026-12-10, Claude · Manager): The local free preview writes out/ paths into assets/provenance.json; reset it to an empty asset list before committing, or the storyboard check fails in Actions.
+- **#9** (2026-12-10, Claude · Manager): ElevenLabs on a 10,000-credit plan covers about one 11-13 minute episode (~8,000 characters); check credits before dispatching a produce run.
 
 ## Recent problems
 
@@ -19,6 +21,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Claude · Manager] Finished — 2026-12-10 13:03 · Workflow 02
+• Did: Weekly scout; built episode 2 who-is-the-white-witch (question-title experiment), free checks and independent fact check passed, approvals recorded; produce run 48633298700 spent $1.73 on 28/39 narration clips
+• Next: Re-run Produce an episode for who-is-the-white-witch once ElevenLabs credits are added
+• Blocked: ElevenLabs quota exceeded (10,000 credits, 5 left): owner must add credits
+```
 
 ```
 [Producer] NEEDS ATTENTION — 2026-12-10 12:56 · Workflow 03
