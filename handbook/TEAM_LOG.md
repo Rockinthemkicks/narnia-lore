@@ -12,12 +12,20 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 
 ## Recent problems
 
+- 2026-12-10 12:56 **Producer** (workflow 03): The run ended with status 'failure'. See the run log for the failing step.
 - 2026-12-10 12:43 **Producer** (workflow 03): The run ended with status 'failure'. See the run log for the failing step.
 - 2026-12-09 12:54 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:38 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Producer] NEEDS ATTENTION — 2026-12-10 12:56 · Workflow 03
+• Did: Production run for who-is-the-white-witch at speed 0.9
+• Blocked: The run ended with status 'failure'. See the run log for the failing step.
+• Links: https://github.com/Rockinthemkicks/narnia-lore/actions/runs/48633298700
+```
 
 ```
 [Producer] NEEDS ATTENTION — 2026-12-10 12:43 · Workflow 03
