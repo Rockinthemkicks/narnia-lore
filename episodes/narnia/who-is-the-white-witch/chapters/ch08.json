@@ -1,0 +1,43 @@
+{
+  "chapter_id": "ch08",
+  "summary": "Can a witch come back? Prince Caspian's hag and werewolf; the Silver Chair's green witch.",
+  "segments": [
+    {
+      "narration": "Is that the end of her? Not everyone in the later books believes it. In Prince Caspian, long after her death, a bitter dwarf joins a hag and a werewolf in a plot to call the White Witch back with dark magic. The plot fails, and all three die.",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_dark_plot",
+          "kind": "illustration",
+          "prompt": "Ominous, shadowy, non-graphic, non-graphic. Three shadowy figures huddled around a small sputtering fire in a dark stone chamber underground, only their hunched outlines visible, a strange circle drawn on the floor, deep shadows. No faces visible. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Then, in The Silver Chair, there's a different witch: a lady in green who rules a kingdom underground, and who killed a prince's mother. An owl guesses she might be of the same crew as the White Witch. That's as far as the books go. They never say the two are connected.",
+      "claim_ids": [
+        "C24"
+      ],
+      "visuals": [
+        {
+          "id": "img_green_lady",
+          "kind": "illustration",
+          "prompt": "Mysterious, dark, non-graphic, non-graphic. A tall, beautiful woman in a long green gown standing in a dim underground hall lit by pale lamps, her face half in shadow, a thin green shimmer around her like the scales of a serpent. Original design. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_owls",
+          "kind": "illustration",
+          "prompt": "Mysterious, nighttime, non-graphic. A gathering of wise old owls perched on the beams of a ruined tower at night under a full moon, their eyes glowing softly, one large white owl in the centre speaking. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "chapter_id": "ch03",
+  "summary": "Jadis in London: weak in the Wood, strong in London, the cab, the lamp-post bar.",
+  "segments": [
+    {
+      "narration": "The children grab their rings to escape. But Jadis grabs them. In the quiet wood between the worlds she turns pale and weak, yet she hangs on, and she comes all the way back with them to London.",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_queen_wood",
+          "kind": "illustration",
+          "prompt": "Tense, eerie, non-graphic, non-graphic. In a quiet green wood of small still pools, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown looks pale, weak and furious, gripping the shoulder of a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, while a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress stares in alarm. Soft green light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "In our world her magic doesn't work. But she is still about seven feet tall and far stronger than any human. She makes Uncle Andrew her servant, robs a shop, and takes a hansom cab through the streets like a chariot.",
+      "claim_ids": [
+        "C06",
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "img_uncle_servant",
+          "kind": "illustration",
+          "prompt": "Comic, tense, non-graphic. In a cluttered Victorian sitting room, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, much taller than everyone, towers over a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat, who bows nervously with his hands clasped, gas lamps glowing. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_london_cab",
+          "kind": "illustration",
+          "prompt": "Lighthearted, chaotic, non-graphic. A runaway horse-drawn hansom cab careers down a wet Edwardian London street around 1900, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown standing tall on top of it like a charioteer, a crowd of astonished onlookers in hats running after, gas lamps. No text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "narration": "When a crowd and a policeman close in, she rips the iron crossbar off a lamp-post and swings it like a weapon. It's the children who get her out, by touching their rings, and they pull her into yet another world.",
+      "claim_ids": [
+        "C08",
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamp_bar",
+          "kind": "illustration",
+          "prompt": "Atmospheric, non-graphic. A Victorian iron street lamp on a wet London street at dusk, one of its iron crossbars missing and the metal bent where it was torn away, its gas flame still glowing, puddles reflecting the light. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

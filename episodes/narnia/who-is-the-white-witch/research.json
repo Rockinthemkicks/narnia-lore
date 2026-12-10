@@ -1,0 +1,1109 @@
+{
+  "topic": "Who is the White Witch? Jadis's full story in the books, from the dead world of Charn to Narnia's hundred-year winter (before the Netflix film)",
+  "scope": "Book canon: The Magician's Nephew and The Lion, the Witch and the Wardrobe in full (spoilers announced in the first seconds), plus brief, light references to Prince Caspian and The Silver Chair. Lewis's own words and sourced scholarship for interpretation. Film: only Netflix's release date and reported casting; no plot speculation, no footage or stills.",
+  "research_status": "Agent research 2026-12-10 (standing owner authorization)",
+  "thesis": "The queen of the endless winter is the same woman a boy woke in a dead world: Narnia's first evil, and the one it took a sacrifice to undo.",
+  "sources": [
+    {
+      "id": "S01",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 4-5",
+      "locator": "The Magician's Nephew, ch. 4 (The Bell and the Hammer) and ch. 5 (The Deplorable Word)",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summaries cited with each claim."
+    },
+    {
+      "id": "S02",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 6-8",
+      "locator": "The Magician's Nephew, ch. 6-8 (The Beginning of Uncle Andrew's Troubles; What Happened at the Front Door; The Fight at the Lamp-Post)",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summaries cited with each claim."
+    },
+    {
+      "id": "S03",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 9-11",
+      "locator": "The Magician's Nephew, ch. 9 (The Founding of Narnia), ch. 10 (The First Joke and Other Matters), ch. 11 (Digory and His Uncle Are Both in Trouble)",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summaries cited with each claim."
+    },
+    {
+      "id": "S04",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 13-14",
+      "locator": "The Magician's Nephew, ch. 13 (An Unexpected Meeting) and ch. 14 (The Planting of the Tree)",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summaries cited with each claim."
+    },
+    {
+      "id": "S05",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Lion, the Witch and the Wardrobe (Geoffrey Bles, 1950), ch. 2-4",
+      "locator": "The Lion, the Witch and the Wardrobe, ch. 2 (What Lucy Found There), ch. 3 (Edmund and the Wardrobe), ch. 4 (Turkish Delight)",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summaries cited with each claim."
+    },
+    {
+      "id": "S06",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Lion, the Witch and the Wardrobe (Geoffrey Bles, 1950), ch. 6 and ch. 8",
+      "locator": "The Lion, the Witch and the Wardrobe, ch. 6 (Into the Forest: the notice naming Jadis, Queen of Narnia) and ch. 8 (What Happened after Dinner: Mr Beaver on the Witch's ancestry)",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summaries cited with each claim.",
+      "excerpt": "Adam's first wife, her they called Lilith"
+    },
+    {
+      "id": "S07",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Lion, the Witch and the Wardrobe (Geoffrey Bles, 1950), ch. 9-11",
+      "locator": "The Lion, the Witch and the Wardrobe, ch. 9 (In the Witch's House), ch. 10 (The Spell Begins to Break) and ch. 11 (Aslan Is Nearer: the thaw, the sledge abandoned)",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summaries cited with each claim."
+    },
+    {
+      "id": "S08",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Lion, the Witch and the Wardrobe (Geoffrey Bles, 1950), ch. 13-15",
+      "locator": "The Lion, the Witch and the Wardrobe, ch. 13 (Deep Magic from the Dawn of Time), ch. 14 (The Triumph of the Witch), ch. 15 (Deeper Magic from Before the Dawn of Time)",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summaries cited with each claim."
+    },
+    {
+      "id": "S09",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Lion, the Witch and the Wardrobe (Geoffrey Bles, 1950), ch. 16-17",
+      "locator": "The Lion, the Witch and the Wardrobe, ch. 16 (What Happened about the Statues) and ch. 17 (The Hunt of the White Stag: Peter's account of Edmund and the wand)",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summaries cited with each claim."
+    },
+    {
+      "id": "S10",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, Prince Caspian (Geoffrey Bles, 1951), ch. 12",
+      "locator": "Prince Caspian, ch. 12 (Sorcery and Sudden Vengeance)",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summaries cited with each claim."
+    },
+    {
+      "id": "S11",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Silver Chair (Geoffrey Bles, 1953), ch. 4",
+      "locator": "The Silver Chair, ch. 4 (A Parliament of Owls)",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the encyclopedia summaries cited with each claim."
+    },
+    {
+      "id": "S12",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: White Witch",
+      "url": "https://en.wikipedia.org/wiki/White_Witch",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "read_by_assistant": "2026-12-10",
+      "notes": "Read by Claude 2026-12-10 (stored copy dated 2026-12-07). Summarises her story across the books; notes the text does not connect her to the Lady of the Green Kirtle; cites Schakel (2005) and Ford (2005). Not checked by a human."
+    },
+    {
+      "id": "S13",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: The Magician's Nephew",
+      "url": "https://en.wikipedia.org/wiki/The_Magician%27s_Nephew",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "read_by_assistant": "2026-12-06",
+      "notes": "Read by Claude 2026-12-06 for episode 1 (plot summary, publication 1955 by The Bodley Head). Not checked by a human."
+    },
+    {
+      "id": "S14",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: The Lion, the Witch and the Wardrobe",
+      "url": "https://en.wikipedia.org/wiki/The_Lion,_the_Witch_and_the_Wardrobe",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "read_by_assistant": "2026-12-10",
+      "notes": "Read by Claude 2026-12-10. Plot summary; published by Geoffrey Bles, 16 October 1950; Lewis's 'It All Began with a Picture' quote about the faun; evacuees at The Kilns in 1939."
+    },
+    {
+      "id": "S15",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: Prince Caspian",
+      "url": "https://en.wikipedia.org/wiki/Prince_Caspian",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "read_by_assistant": "2026-12-10",
+      "notes": "Read by Claude 2026-12-10. Nikabrik, a hag and a werewolf plot to bring back the White Witch; all three are killed. Published 1951."
+    },
+    {
+      "id": "S16",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: The Silver Chair",
+      "url": "https://en.wikipedia.org/wiki/The_Silver_Chair",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "read_by_assistant": "2026-12-10",
+      "notes": "Read by Claude 2026-12-10. The Lady of the Green Kirtle rules Underland; she was the green serpent that killed Rilian's mother. Published 1953."
+    },
+    {
+      "id": "S17",
+      "type": "secondary",
+      "family": "press",
+      "title": "Carina Rumberger-Yanda, 'Nothing Yet in Its True Form: Shifting Portrayals of Female Villains in C. S. Lewis' Chronicles of Narnia', In Pursuit of Truth (C.S. Lewis Foundation journal), 31 Oct 2007",
+      "url": "https://cslewis.org/journal/nothing-yet-in-its-true-form-shifting-portrayals-of-female-villains-in-c-s-lewis-chronicles-of-narnia/view-all",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "read_by_assistant": "2026-12-10",
+      "notes": "Read by Claude 2026-12-10. Scholarly essay (Oxbridge Summer Institute 2005). Links the Witch to George MacDonald's Lilith (white, cold, power-seeking); argues The Magician's Nephew gives her a name, history and motive the earlier book lacked; contrasts her cold evil with the Green Lady's seductive evil."
+    },
+    {
+      "id": "S18",
+      "type": "secondary",
+      "family": "press",
+      "title": "Mental Floss: 16 facts about The Lion, the Witch and the Wardrobe",
+      "url": "https://www.mentalfloss.com/literature/books/16-facts-about-lion-witch-and-wardrobe",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "read_by_assistant": "2026-12-10",
+      "notes": "Read by Claude 2026-12-10. Popular source. Says the White Witch is based on Andersen's Snow Queen (tall women in white who freeze people; both take a boy on a sled); quotes Lewis's essay on the faun picture from age 16. Used only for a hedged comparison."
+    },
+    {
+      "id": "S19",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Magdalen College, Oxford: C.S. Lewis, Words and Worlds - Narnia",
+      "url": "https://cslewiswordsandworlds.magd.ox.ac.uk/narnia/",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "read_by_assistant": "2026-12-10",
+      "notes": "Read by Claude 2026-12-10. Lewis's initial inspiration was mental pictures first seen in his teens of a faun in a snowy wood with an umbrella and parcels, and a witch on a sledge."
+    },
+    {
+      "id": "S20",
+      "type": "official",
+      "family": "official",
+      "title": "Netflix Tudum: Greta Gerwig's 'Narnia: The Magician's Nephew' release date, cast, news (updated 9 Dec 2026)",
+      "url": "https://www.netflix.com/tudum/articles/narnia-release-date",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "read_by_assistant": "2026-12-10",
+      "notes": "Read by Claude 2026-12-10. In theaters Feb. 12, 2027; on Netflix in April; cast list includes Emma Mackey (no roles given)."
+    },
+    {
+      "id": "S21",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: Narnia: The Magician's Nephew (film), cast section citing The Hollywood Reporter and Deadline (25 Apr 2025)",
+      "url": "https://en.wikipedia.org/wiki/Narnia:_The_Magician%27s_Nephew",
+      "accessed": "2026-12-10",
+      "verified": false,
+      "read_by_assistant": "2026-12-10",
+      "notes": "Read by Claude 2026-12-10 (stored copy 2026-12-07). Emma Mackey as Jadis, reported by The Hollywood Reporter and Deadline; first trailer 13 Oct 2026; theatrical release 12 Feb 2027."
+    },
+    {
+      "id": "S22",
+      "type": "secondary",
+      "family": "press",
+      "title": "The Gospel Coalition: Why Narnia isn't allegorical (quotes Lewis's letter to Mrs Hook, 29 Dec 1958)",
+      "url": "https://www.thegospelcoalition.org/article/why-narnia-isnt-allegorical/",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "read_by_assistant": "2026-12-06",
+      "notes": "Read by Claude 2026-12-06 for episode 1.",
+      "excerpt": "an invention giving an imaginary answer to the question. This is not allegory at all."
+    },
+    {
+      "id": "S23",
+      "type": "community",
+      "family": "community",
+      "title": "One Eternal Day (blog): Lewis's 1961 letter to an eleven-year-old reader (via Will Vaus)",
+      "url": "https://www.one-eternal-day.com/2010/03/deeper-meaning-of-narnia.html",
+      "accessed": "2026-12-06",
+      "verified": false,
+      "read_by_assistant": "2026-12-06",
+      "notes": "Read by Claude 2026-12-06 for episode 1. Blog transcription; the letter (to Anne Jenkins, 5 March 1961) is also in Lewis's Collected Letters vol. III, not opened in this run.",
+      "excerpt": "tells the creation and how evil entered Narnia"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "In The Lion, the Witch and the Wardrobe a queen keeps Narnia in a winter that has lasted a hundred years, always winter and never Christmas, and a lamp-post burns in the snowy wood.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S05",
+        "S14"
+      ],
+      "spoiler": "none",
+      "games": [
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "her reign has made winter persist for a hundred years with no end in sight",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C02",
+      "text": "Before she ruled Narnia she was Jadis, last queen of Charn, a dead world, and she was woken by a boy from our world: Digory Kirke.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S01",
+        "S12",
+        "S13"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "Woken by Digory and Polly; Jadis of Charn",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "Charn ... Digory rings the bell, awakening Jadis",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C03",
+      "text": "In Charn the children find a dead city under a huge, dim red sun, and a hall of seated, motionless kings and queens whose faces grow crueller down the line; the last is a very tall, beautiful queen.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S01",
+        "S13"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "Charn, a dead city ... hall of motionless figures of kings and queens",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C04",
+      "text": "A small golden bell with a hammer and a rhyme dares the visitor to strike it; Digory does, despite Polly, and the queen wakes.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S01",
+        "S13"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "Digory rings the bell, awakening Jadis",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C05",
+      "text": "Jadis tells them that, losing a war against her own sister, she spoke the Deplorable Word, a secret spell that ended every living thing in Charn except herself, then put herself into an enchanted sleep.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S01",
+        "S12"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "fought a war of rebellion against her sister; spoke the Deplorable Word, which destroyed all life on Charn except her own; then cast an enchanted sleep on herself",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C06",
+      "text": "She is described as about seven feet tall, like the royal family of Charn, and dazzlingly beautiful.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S02",
+        "S12",
+        "S17"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "seven feet tall, as were all members of the Royal Family of Charn",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S17",
+          "status": "matched",
+          "passage": "seven feet tall and dazzlingly beautiful (quoting the novel, p. 72)",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C07",
+      "text": "In the quiet wood between the worlds Jadis turns pale and weak, but she grips the children and is pulled back with them into London.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S02",
+        "S13"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "Jadis grabs hold of them and is transported with them to London",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C08",
+      "text": "In London her magic does not work, but she keeps her great strength; she makes Uncle Andrew her servant, robs a shop, rides a crashing hansom cab, and wrenches the iron crossbar off a lamp-post to fight with.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S02",
+        "S12"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "Her magic fails there, but she keeps her strength ... wielding the cross-bar she wrenched from a lamp post against police",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C09",
+      "text": "Pulled out of London by the children, she arrives in an empty, dark world and hears a lion singing it into being; she hates the song.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S03",
+        "S13"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "they witness the creation of Narnia by the lion Aslan; Jadis attacks Aslan",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C10",
+      "text": "She throws the iron bar at the lion; it bounces off, falls into the new ground and grows into a lamp-post, and she runs away.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S03",
+        "S12",
+        "S13"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "uses the rod of iron she has torn from a London lamp post against Aslan",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C11",
+      "text": "The lion tells the new creatures that an evil has already entered their world, woken and brought there by Digory.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S03",
+        "S23"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "the book tells the creation and how evil entered Narnia",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C12",
+      "text": "In a walled garden in the west, Jadis climbs in and eats one of the apples, which gives endless life; afterwards her face is deadly white.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S04",
+        "S12"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "eats fruit from a garden west of Narnia, believing it grants immortality ... her skin is bleached white",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C13",
+      "text": "She tempts Digory to eat an apple himself, then to steal one to save his dying mother, even suggesting he leave Polly behind; he refuses.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S04",
+        "S13"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "the witch tempts Digory to take an apple home to his dying mother; he refuses",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C14",
+      "text": "The apple Digory brings back becomes a tree that keeps the witch away from Narnia for a long time; the lion says she has won endless days, but they will be misery to her, and that she has fled far into the north.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S04",
+        "S12",
+        "S17"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "her evil leaves her in eternal misery; she cannot bear the tree",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S17",
+          "status": "matched",
+          "passage": "has fled far away into the North of the world (quoting the novel, p. 206)",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C15",
+      "text": "By the time four children come through a wardrobe, the queen ruling Narnia is named on an official notice as Jadis, Queen of Narnia.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S06",
+        "S12"
+      ],
+      "spoiler": "none",
+      "games": [
+        "lww",
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "She has ruled 100 years by the time the Pevensies arrive",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C16",
+      "text": "She calls herself Queen of Narnia, rides a sledge, and wins Edmund over with enchanted Turkish Delight and the promise of power.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S05",
+        "S14"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "Lured by the White Witch's promise of power and an unlimited supply of Turkish Delight, Edmund betrays his siblings",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C17",
+      "text": "She turns her enemies to stone with her wand, and her castle courtyard is full of statues.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S07",
+        "S14",
+        "S12"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "When provoked, she turns creatures to stone with her wand",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "into stone in the courtyard or the interior of her castle",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C18",
+      "text": "Mr Beaver says she is not human at all: on one side descended from Adam's first wife, Lilith, and one of the Jinn, and on the other from the giants.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S06",
+        "S12",
+        "S17"
+      ],
+      "spoiler": "none",
+      "games": [
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "comes of your father Adam's ... first wife, her they called Lilith ... on the other she comes of the giants",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S17",
+          "status": "matched",
+          "passage": "descends from Adam's first wife [Lilith]",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C19",
+      "text": "As the lion returns her magic weakens: Father Christmas, kept out by her magic, gets back into Narnia, and the snow melts until she has to abandon her sledge.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S07",
+        "S14"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "Father Christmas has been kept out of Narnia by the Witch's magic ... the snow is melting, and they have to abandon the sledge",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C20",
+      "text": "She claims Edmund's life under the Deep Magic from the Dawn of Time, which gives her every traitor; the lion takes his place and she kills him on the Stone Table.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S08",
+        "S14"
+      ],
+      "spoiler": "major",
+      "games": [
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "invokes the Deep Magic from the Dawn of Time, which gives her the right to kill Edmund for his treason ... watch as the Witch puts Aslan to death",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C21",
+      "text": "The lion comes back to life by a Deeper Magic from before the Dawn of Time that she did not know, breathes on her statues to free them, and leads them into battle.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S08",
+        "S09",
+        "S14",
+        "S12"
+      ],
+      "spoiler": "major",
+      "games": [
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "resurrected by the Deeper Magic from before the Dawn of Time",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "unaware of a deeper magic from before Narnia's founding",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C22",
+      "text": "In the battle Edmund smashes her wand, and the lion kills the Witch.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S09",
+        "S14"
+      ],
+      "spoiler": "major",
+      "games": [
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "The Narnian army prevails, and Aslan kills the Witch",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C23",
+      "text": "Generations later, in Prince Caspian, a bitter dwarf, a hag and a werewolf try to call her back with dark magic, and all three are killed.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S10",
+        "S15",
+        "S12"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "caspian"
+      ],
+      "evidence": [
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "plots to resurrect the White Witch ... through black magic ... all three are killed by Caspian and his allies",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "plan to resurrect Jadis to fight for them, even though Caspian and Dr Cornelius say she is dead",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C24",
+      "text": "In The Silver Chair an owl guesses that the green witch who killed a prince's mother may be of the same crew as the White Witch; the books never say they are connected.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S11",
+        "S12",
+        "S16"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "silver-chair"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "Glimfeather speculates the Green Lady may be of the same crew as the White Witch ... Lewis's text does not connect them",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S16",
+          "status": "matched",
+          "passage": "the Green Lady was herself the serpent who killed his mother",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C25",
+      "text": "Lewis said the story began with a picture of a faun with an umbrella and parcels in a snowy wood, which he had carried since about sixteen; Magdalen College, Oxford, lists a witch on a sledge among his early mental pictures.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S19",
+        "S14",
+        "S18"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S18",
+          "status": "matched",
+          "passage": "from age 16 Lewis imagined a Faun carrying an umbrella and parcels in a snowy wood",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S19",
+          "status": "matched",
+          "passage": "mental pictures he had first seen in his teens of a faun in a snowy wood with an umbrella and some packages and a witch on a sledge",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "The Lion all began with a picture of a Faun carrying an umbrella and parcels in a snowy wood",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "The Lion, the Witch and the Wardrobe came out in 1950; The Magician's Nephew, which tells the Witch's origin, followed in 1955.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S14",
+        "S13"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "published by Geoffrey Bles in 1950",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "published in 1955 by The Bodley Head",
+          "accessed": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "text": "Scholar Carina Rumberger-Yanda reads the Witch's Lilith ancestry alongside George MacDonald's novel Lilith: both are white, cold, against life and growth, and hungry for power.",
+      "status": "interpretation",
+      "source_ids": [
+        "S17",
+        "S06"
+      ],
+      "spoiler": "none",
+      "games": [
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S17",
+          "status": "matched",
+          "passage": "links her to George Macdonald's Lilith through shared whiteness, coldness, and a rejection of life and growth ... pursue power",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C28",
+      "text": "Rumberger-Yanda also argues that The Magician's Nephew gave the Witch a name, a history and a motive, making her more complex than the earlier, more symbolic villain.",
+      "status": "interpretation",
+      "source_ids": [
+        "S17"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew",
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S17",
+          "status": "matched",
+          "passage": "Jadis is given a name and history, and she has vulnerabilities ... more complex than the earlier, more symbolic White Witch",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C29",
+      "text": "Some writers compare her with Hans Christian Andersen's Snow Queen: both are tall, white, freezing figures who carry a boy away on a sledge.",
+      "status": "interpretation",
+      "source_ids": [
+        "S18",
+        "S05"
+      ],
+      "spoiler": "none",
+      "games": [
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S18",
+          "status": "matched",
+          "passage": "based on the Snow Queen ... tall women dressed in white who can freeze people ... Both take a boy onto a sled",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C30",
+      "text": "Lewis rejected calling the lion an allegory; he called the stories a supposal, an imagined answer to what Christ might be like in another world, which is how many readers understand the Stone Table.",
+      "status": "interpretation",
+      "source_ids": [
+        "S22",
+        "S08"
+      ],
+      "spoiler": "none",
+      "games": [
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S22",
+          "status": "matched",
+          "passage": "an invention giving an imaginary answer to the question. This is not allegory at all.",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C31",
+      "text": "In a 1961 letter to a young reader Lewis summed up The Magician's Nephew as the creation and how evil entered Narnia; in the story, that evil is Jadis.",
+      "status": "interpretation",
+      "source_ids": [
+        "S23",
+        "S03"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "tells the creation and how evil entered Narnia",
+          "accessed": "2026-12-06"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C32",
+      "text": "Netflix's Narnia: The Magician's Nephew, written and directed by Greta Gerwig, opens in theaters on February 12, 2027, and comes to Netflix in April.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S20",
+        "S21"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S20",
+          "status": "matched",
+          "passage": "in theaters on Feb. 12, 2027 ... on Netflix in April",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S21",
+          "status": "matched",
+          "passage": "Wide theatrical release: February 12, 2027",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "text": "Trade press reported that Emma Mackey plays Jadis in the film; Netflix's own page lists her in the cast without naming roles.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S21",
+        "S20"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S21",
+          "status": "matched",
+          "passage": "Emma Mackey: Jadis, the future White Witch and last Queen of Charn; reported by The Hollywood Reporter and Deadline, April 25, 2025",
+          "accessed": "2026-12-10"
+        },
+        {
+          "source_id": "S20",
+          "status": "matched",
+          "passage": "Cast: ... Emma Mackey ...",
+          "accessed": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "C35",
+      "text": "The narrator says that witches like her are not interested in things or people unless they can use them.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S17"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S17",
+          "status": "matched",
+          "passage": "not interested in things or people unless [she] can use them (quoting the novel, p. 86)",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C34",
+      "text": "The film is a separate continuity: anything it changes about the Witch is an adaptation choice, and the books remain this channel's canon.",
+      "status": "interpretation",
+      "source_ids": [
+        "S20"
+      ],
+      "spoiler": "none",
+      "games": [
+        "netflix-nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S20",
+          "status": "matched",
+          "passage": "Netflix's adaptation of the novel",
+          "accessed": "2026-12-10"
+        }
+      ],
+      "continuity": "netflix"
+    }
+  ],
+  "open_questions": [
+    "Book chapter locators were not re-read against a printed copy this run; the owner may spot-check against her own copy.",
+    "Emma Mackey's role (C33) comes from trade press via the film's encyclopedia page; Netflix's Tudum lists the cast without roles. Labelled 'reported' in the script.",
+    "The Snow Queen comparison (C29) rests on a popular source (Mental Floss, which says based on); the script says only that some writers compare them.",
+    "Independent fact check (separate agent, 2026-12-10): Lewis's own list of opening images in Sometimes Fairy Stories May Say Best says a queen (not witch) on a sledge; the script attributes the sledge image to the Magdalen College page, which says witch. The C35 narrator line may be in The Magician's Nephew ch. 5 rather than ch. 6; both are cited."
+  ]
+}

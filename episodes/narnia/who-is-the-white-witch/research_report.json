@@ -1,0 +1,86 @@
+{
+  "errors": [],
+  "warnings": [
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Book chapter locators were not re-read against a printed copy this run; the owner may spot-check against her own copy."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Emma Mackey's role (C33) comes from trade press via the film's encyclopedia page; Netflix's Tudum lists the cast without roles. Labelled 'reported' in the script."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "The Snow Queen comparison (C29) rests on a popular source (Mental Floss, which says based on); the script says only that some writers compare them."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Independent fact check (separate agent, 2026-12-10): Lewis's own list of opening images in Sometimes Fairy Stories May Say Best says a queen (not witch) on a sledge; the script attributes the sledge image to the Magdalen College page, which says witch. The C35 narrator line may be in The Magician's Nephew ch. 5 rather than ch. 6; both are cited."
+    }
+  ],
+  "passed": true,
+  "structurally_valid": true,
+  "factually_verified": false,
+  "readiness": {
+    "C01": "matched",
+    "C02": "matched",
+    "C03": "matched",
+    "C04": "matched",
+    "C05": "matched",
+    "C06": "corroborated",
+    "C07": "matched",
+    "C08": "matched",
+    "C09": "matched",
+    "C10": "matched",
+    "C11": "matched",
+    "C12": "matched",
+    "C13": "matched",
+    "C14": "corroborated",
+    "C15": "matched",
+    "C16": "matched",
+    "C17": "matched",
+    "C18": "corroborated",
+    "C19": "matched",
+    "C20": "matched",
+    "C21": "matched",
+    "C22": "matched",
+    "C23": "matched",
+    "C24": "matched",
+    "C25": "corroborated",
+    "C26": "matched",
+    "C27": "matched",
+    "C28": "matched",
+    "C29": "matched",
+    "C30": "matched",
+    "C31": "matched",
+    "C32": "corroborated",
+    "C33": "corroborated",
+    "C35": "matched",
+    "C34": "corroborated"
+  },
+  "readiness_counts": {
+    "verified": 0,
+    "corroborated": 7,
+    "matched": 28,
+    "unsupported": 0,
+    "disputed": 0
+  },
+  "escalate": [],
+  "stats": {
+    "sources": 23,
+    "claims": 35,
+    "confirmed_canon": 25,
+    "interpretation": 6,
+    "fan_theory": 0,
+    "speculation": 0,
+    "real_world_fact": 4
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "visuals": [
+    {
+      "visual_id": "img_lamp_snow",
+      "scene": 1,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Atmospheric, wintry, mysterious, non-graphic. An old black iron street lamp, glowing warmly, stands alone in a deep snowy forest of fir trees at dusk, snow falling softly, no path, deep blue shadows between the trees. No text."
+    },
+    {
+      "visual_id": "img_frozen_land",
+      "scene": 1,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Cold, vast, still, non-graphic. A wide frozen landscape of snow-covered hills, iced-over rivers and silent fir forests under a pale grey winter sky, a distant castle of pale stone on a hill, no people. No text."
+    },
+    {
+      "visual_id": "img_queen_sledge",
+      "scene": 2,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Chilling, majestic, non-graphic. a very tall, pale queen with a cold, beautiful face and long black hair under a thin silver crown, wrapped in white furs, stands on a low sledge drawn through a snowy forest, one hand holding a long thin golden wand, her breath misting in the cold air, frost glittering on the fur. No text."
+    },
+    {
+      "visual_id": "v004",
+      "scene": 3,
+      "chapter": "ch02",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_rings_tray",
+      "scene": 3,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Mysterious, cosy, non-graphic. A small wooden tray on a cluttered Victorian study desk holding pairs of shining yellow and green rings, beside old books, a brass lamp and a dusty wooden box, warm lamplight, dust in the air. No text."
+    },
+    {
+      "visual_id": "img_charn_city",
+      "scene": 4,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Desolate, eerie, non-graphic. A vast ruined city of dark red stone, towers and bridges silent and empty, under a huge dim red sun low in a dark sky, no living thing anywhere, dust on the wind. No text."
+    },
+    {
+      "visual_id": "img_figure_hall",
+      "scene": 4,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Atmospheric, eerie, non-graphic. A long dim hall lined on both sides with richly robed seated figures of ancient kings and queens frozen perfectly still like waxworks, their faces growing harder and crueller further down the line, red light from tall windows, no one moving. No text."
+    },
+    {
+      "visual_id": "img_bell_strike",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Tense, atmospheric, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches strikes a small golden bell hanging from a little golden arch with a tiny golden hammer, while a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress reaches out to stop him, in a vast dim hall lit by red light, dust trembling in the air. No text."
+    },
+    {
+      "visual_id": "img_queen_wakes",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Atmospheric, ominous, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown rises from a high stone throne at the end of a long dim hall, eyes open and blazing, cracks running up the stone pillars, dust falling, deep red light. No text."
+    },
+    {
+      "visual_id": "img_word_spoken",
+      "scene": 6,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Dark, majestic, non-violent, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands alone on a high palace terrace above a vast dark red city, one hand raised, as a wave of dull grey silence spreads outward across the empty streets under a dim red sun; no people visible below. No text."
+    },
+    {
+      "visual_id": "v011",
+      "scene": 6,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v012",
+      "scene": 7,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v013",
+      "scene": 8,
+      "chapter": "ch03",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_queen_wood",
+      "scene": 8,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Tense, eerie, non-graphic, non-graphic. In a quiet green wood of small still pools, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown looks pale, weak and furious, gripping the shoulder of a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, while a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress stares in alarm. Soft green light. No text."
+    },
+    {
+      "visual_id": "img_uncle_servant",
+      "scene": 9,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Comic, tense, non-graphic. In a cluttered Victorian sitting room, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, much taller than everyone, towers over a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat, who bows nervously with his hands clasped, gas lamps glowing. No text."
+    },
+    {
+      "visual_id": "img_london_cab",
+      "scene": 9,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Lighthearted, chaotic, non-graphic. A runaway horse-drawn hansom cab careers down a wet Edwardian London street around 1900, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown standing tall on top of it like a charioteer, a crowd of astonished onlookers in hats running after, gas lamps. No text."
+    },
+    {
+      "visual_id": "img_lamp_bar",
+      "scene": 10,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Atmospheric, non-graphic. A Victorian iron street lamp on a wet London street at dusk, one of its iron crossbars missing and the metal bent where it was torn away, its gas flame still glowing, puddles reflecting the light. No people. No text."
+    },
+    {
+      "visual_id": "v018",
+      "scene": 11,
+      "chapter": "ch04",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_first_stars",
+      "scene": 11,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Wondrous, awe-filled, non-graphic. A vast empty dark landscape under a black sky in which the very first stars are appearing all at once, faint golden light rising at the horizon, a feeling of music in the air. No people. No text."
+    },
+    {
+      "visual_id": "img_lion_sings",
+      "scene": 11,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Wondrous, golden, non-graphic. a great golden lion with a deep mane and a kind, solemn face stands on a grassy hill at sunrise, mouth open as if singing, ribbons of golden light rising from the newborn grass and trees spreading across the valley below. No text."
+    },
+    {
+      "visual_id": "img_queen_hates",
+      "scene": 12,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Tense, dramatic, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands at the edge of a new green valley at sunrise, her face twisted with hatred and fear, one hand gripping a bent iron bar, golden light streaming past her. No text."
+    },
+    {
+      "visual_id": "img_bar_grows",
+      "scene": 13,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Magical, wondrous, non-graphic. A small old iron street lamp growing up out of fresh green grass in a new meadow like a young plant, its little flame glowing, tiny shoots of grass around its base, sunrise light. No people. No text."
+    },
+    {
+      "visual_id": "img_council",
+      "scene": 14,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Solemn, wondrous, non-graphic. a great golden lion with a deep mane and a kind, solemn face speaks to a great gathering of animals, deer, beavers, horses, birds and others in a sunlit meadow, while a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands to one side with his head bowed in shame. No text."
+    },
+    {
+      "visual_id": "v024",
+      "scene": 15,
+      "chapter": "ch05",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_garden",
+      "scene": 15,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Wondrous, sacred, quiet, non-graphic. A high green wall with golden gates around a garden on top of a steep green hill, a great tree heavy with shining silver apples visible inside, a blue lake below and snowy mountains beyond, evening light. No people. No text."
+    },
+    {
+      "visual_id": "img_queen_apple",
+      "scene": 15,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Ominous, still, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands beneath a great tree of shining silver apples inside a walled garden, holding a half-eaten silver apple, her face now deathly white, juice on her fingers, evening light. No text."
+    },
+    {
+      "visual_id": "img_temptation",
+      "scene": 16,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Tense, emotional, non-graphic. In a walled garden at evening, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown leans down close to a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, who stands holding a single silver apple tightly to his chest, his face torn and troubled, her face white and smiling. No text."
+    },
+    {
+      "visual_id": "v028",
+      "scene": 17,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_tree_planted",
+      "scene": 18,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Hopeful, wondrous, non-graphic. A young silver-leafed tree with glowing silver apples standing on a riverbank in a new green land at dawn, its sweet light spreading over the meadow. No people. No text."
+    },
+    {
+      "visual_id": "img_north",
+      "scene": 18,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Cold, lonely, non-graphic. A lone tall figure in a crimson cloak walking away across a bleak northern wilderness of rocks and early snow toward dark mountains, small in the distance, grey sky. No text."
+    },
+    {
+      "visual_id": "v031",
+      "scene": 19,
+      "chapter": "ch06",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_notice",
+      "scene": 19,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Ominous, wintry, non-graphic. An official-looking scrap of old parchment notice nailed to the door of a small burrow-house in a snowy wood, a wax seal at the bottom, the writing unreadable, snow drifting across it. No text."
+    },
+    {
+      "visual_id": "v033",
+      "scene": 20,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_statue_court",
+      "scene": 21,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Eerie, wintry, moonlit, non-graphic. A moonlit courtyard of a pale stone castle covered in snow, filled with grey stone statues of animals, a lion-like great cat, a centaur, dwarves and a giant, all frozen mid-movement, frost on their faces. No text."
+    },
+    {
+      "visual_id": "img_edmund_sledge",
+      "scene": 22,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Uneasy, wintry, non-graphic. a boy of about ten with dark hair and a sulky face, in a grey 1940s school jumper and shorts sits beside a sledge in a snowy wood, eating sweets from a small round box with his eyes half-closed, while a very tall, pale queen with a cold, beautiful face and long black hair under a thin silver crown, wrapped in white furs, watches him with a thin, calculating smile. No text."
+    },
+    {
+      "visual_id": "v036",
+      "scene": 23,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_beaver_house",
+      "scene": 24,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Cosy, wintry, non-graphic. Inside a snug little house built in a dam on a frozen river, a fire glowing, a pot steaming, two talking beavers in small aprons sitting at a wooden table with serious faces, snow outside the round window. No text."
+    },
+    {
+      "visual_id": "v038",
+      "scene": 25,
+      "chapter": "ch07",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_thaw",
+      "scene": 25,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Hopeful, fresh, non-graphic. A snowy forest in the first moment of thaw, water dripping from branches, patches of green grass and crocuses appearing through melting snow, a small stream breaking free of ice, golden sunlight. No people. No text."
+    },
+    {
+      "visual_id": "img_sledge_stuck",
+      "scene": 25,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Tense, comic, non-graphic. An empty ornate sledge stuck in mud and slush in a thawing forest, its runners sunk in the wet ground, melting snow all around, birds singing in the branches. No text."
+    },
+    {
+      "visual_id": "img_parley",
+      "scene": 26,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Tense, solemn, non-graphic. On a high hilltop, a very tall, pale queen with a cold, beautiful face and long black hair under a thin silver crown, wrapped in white furs, faces a great golden lion with a deep mane and a kind, solemn face across a short stretch of grass, both utterly still, a crowd of animals and figures watching tensely behind each of them, grey sky. No text."
+    },
+    {
+      "visual_id": "img_stone_table_night",
+      "scene": 27,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Sombre, still, non-graphic, non-graphic. A great flat slab of grey stone on low stone supports, carved with strange ancient lines, standing on a lonely hilltop under a cold moon, empty, with dark trees around and a few pale stars. No figures. No text."
+    },
+    {
+      "visual_id": "v043",
+      "scene": 28,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_table_cracked",
+      "scene": 29,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Wondrous, sunrise, non-graphic. The same great flat slab of grey stone on low supports on a hilltop at sunrise, now cracked clean in two, golden dawn light pouring across it and the grass shining with dew. No figures. No text."
+    },
+    {
+      "visual_id": "img_statues_wake",
+      "scene": 30,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Joyful, wondrous, non-graphic. a great golden lion with a deep mane and a kind, solemn face breathes on a grey stone statue of a giant in a castle courtyard, and colour flows back into it like flame, while other statues of animals and creatures around them turn back to life, warm golden light. No text."
+    },
+    {
+      "visual_id": "img_wand_broken",
+      "scene": 31,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Dramatic, non-graphic, non-graphic. A long thin golden wand lying broken in two on trampled grass at the edge of a battlefield, sunlight breaking through clouds, a fallen white fur cloak nearby. No figures. No text."
+    },
+    {
+      "visual_id": "v047",
+      "scene": 32,
+      "chapter": "ch08",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_dark_plot",
+      "scene": 32,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Ominous, shadowy, non-graphic, non-graphic. Three shadowy figures huddled around a small sputtering fire in a dark stone chamber underground, only their hunched outlines visible, a strange circle drawn on the floor, deep shadows. No faces visible. No text."
+    },
+    {
+      "visual_id": "img_green_lady",
+      "scene": 33,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Mysterious, dark, non-graphic, non-graphic. A tall, beautiful woman in a long green gown standing in a dim underground hall lit by pale lamps, her face half in shadow, a thin green shimmer around her like the scales of a serpent. Original design. No text."
+    },
+    {
+      "visual_id": "img_owls",
+      "scene": 33,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Mysterious, nighttime, non-graphic. A gathering of wise old owls perched on the beams of a ruined tower at night under a full moon, their eyes glowing softly, one large white owl in the centre speaking. No text."
+    },
+    {
+      "visual_id": "v051",
+      "scene": 34,
+      "chapter": "ch09",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_lewis_desk",
+      "scene": 34,
+      "chapter": "ch09",
+      "kind": "illustration",
+      "prompt": "Warm, nostalgic, non-graphic. A cluttered Oxford study in the 1940s, a wooden desk by a window with snow falling outside, a pipe on an ashtray, an open notebook and fountain pen, piles of old books, warm lamplight. No people. No text."
+    },
+    {
+      "visual_id": "v053",
+      "scene": 35,
+      "chapter": "ch09",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_ice_queen",
+      "scene": 36,
+      "chapter": "ch09",
+      "kind": "illustration",
+      "prompt": "Cold, fairy-tale, non-graphic. An old fairy-tale scene: a tall queen made of glittering frost in a white cloak drives a great white sleigh through a whirling snowstorm at night, a small boy wrapped in furs beside her. Original design, not any existing illustration. No text."
+    },
+    {
+      "visual_id": "v055",
+      "scene": 37,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v056",
+      "scene": 38,
+      "chapter": "ch09",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v057",
+      "scene": 39,
+      "chapter": "ch09",
+      "kind": "reuse"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "passed": true,
+  "open_slots": {},
+  "variety": {
+    "chapters": {
+      "ch01": {
+        "new_pictures": 3,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      },
+      "ch02": {
+        "new_pictures": 6,
+        "repeats": 2,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      },
+      "ch03": {
+        "new_pictures": 4,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch04": {
+        "new_pictures": 5,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      },
+      "ch05": {
+        "new_pictures": 5,
+        "repeats": 0,
+        "reframes": 1,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 4
+      },
+      "ch06": {
+        "new_pictures": 4,
+        "repeats": 1,
+        "reframes": 1,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 0
+      },
+      "ch07": {
+        "new_pictures": 7,
+        "repeats": 0,
+        "reframes": 1,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 3
+      },
+      "ch08": {
+        "new_pictures": 3,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 0
+      },
+      "ch09": {
+        "new_pictures": 2,
+        "repeats": 2,
+        "reframes": 0,
+        "graphics": 1,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      }
+    },
+    "totals": {
+      "new_pictures": 39,
+      "repeats": 5,
+      "reframes": 3,
+      "graphics": 1,
+      "cards": 1,
+      "footage": 0,
+      "footage_slots": 0,
+      "generic_pictures": 15
+    },
+    "most_shown": {
+      "img_queen_wakes": 3,
+      "img_lamp_snow": 2,
+      "img_queen_sledge": 2,
+      "img_charn_city": 2,
+      "img_frozen_land": 1,
+      "img_rings_tray": 1,
+      "img_figure_hall": 1,
+      "img_bell_strike": 1
+    },
+    "warnings": []
+  }
+}

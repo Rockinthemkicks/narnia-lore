@@ -1,0 +1,40 @@
+{
+  "chapter_id": "ch01",
+  "summary": "Hook: the lamp-post in the snow, the queen who came from a dead world; spoiler warning.",
+  "segments": [
+    {
+      "narration": "A lamp-post burns in the middle of a snowy wood. The land around it has been frozen for a hundred years: always winter, and never Christmas. And the queen who rules it wasn't born in this world at all.",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamp_snow",
+          "kind": "illustration",
+          "prompt": "Atmospheric, wintry, mysterious, non-graphic. An old black iron street lamp, glowing warmly, stands alone in a deep snowy forest of fir trees at dusk, snow falling softly, no path, deep blue shadows between the trees. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_frozen_land",
+          "kind": "illustration",
+          "prompt": "Cold, vast, still, non-graphic. A wide frozen landscape of snow-covered hills, iced-over rivers and silent fir forests under a pale grey winter sky, a distant castle of pale stone on a hill, no people. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "She came from a dead world, and a boy from London woke her up. So who is the White Witch? Full spoilers for The Magician's Nephew and The Lion, the Witch and the Wardrobe, and light ones for two later books.",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "img_queen_sledge",
+          "kind": "illustration",
+          "prompt": "Chilling, majestic, non-graphic. a very tall, pale queen with a cold, beautiful face and long black hair under a thin silver crown, wrapped in white furs, stands on a low sledge drawn through a snowy forest, one hand holding a long thin golden wand, her breath misting in the cold air, frost glittering on the fur. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

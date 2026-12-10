@@ -1,0 +1,862 @@
+{
+  "title": "Who Is the White Witch? Her Full Story, From a Dead World to Narnia's Endless Winter",
+  "mode": "gaming-lore",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "narration": "A lamp-post burns in the middle of a snowy wood. The land around it has been frozen for a hundred years: always winter, and never Christmas. And the queen who rules it wasn't born in this world at all.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Opening",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamp_snow",
+          "kind": "illustration",
+          "prompt": "Atmospheric, wintry, mysterious, non-graphic. An old black iron street lamp, glowing warmly, stands alone in a deep snowy forest of fir trees at dusk, snow falling softly, no path, deep blue shadows between the trees. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_frozen_land",
+          "kind": "illustration",
+          "prompt": "Cold, vast, still, non-graphic. A wide frozen landscape of snow-covered hills, iced-over rivers and silent fir forests under a pale grey winter sky, a distant castle of pale stone on a hill, no people. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 2,
+      "narration": "She came from a dead world, and a boy from London woke her up. So who is the White Witch? Full spoilers for The Magician's Nephew and The Lion, the Witch and the Wardrobe, and light ones for two later books.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Opening",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "img_queen_sledge",
+          "kind": "illustration",
+          "prompt": "Chilling, majestic, non-graphic. a very tall, pale queen with a cold, beautiful face and long black hair under a thin silver crown, wrapped in white furs, stands on a low sledge drawn through a snowy forest, one hand holding a long thin golden wand, her breath misting in the cold air, frost glittering on the fur. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 3,
+      "narration": "Her story starts in The Magician's Nephew, in London, around the year 1900. Two children, Digory Kirke and Polly Plummer, are tricked by Digory's Uncle Andrew into trying his magic rings. The rings carry them out of our world and into others.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Last Queen of Charn",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "v004",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_rings_tray",
+          "kind": "illustration",
+          "prompt": "Mysterious, cosy, non-graphic. A small wooden tray on a cluttered Victorian study desk holding pairs of shining yellow and green rings, beside old books, a brass lamp and a dusty wooden box, warm lamplight, dust in the air. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 4,
+      "narration": "One of those worlds is Charn. A dead city, silent, under a huge, dim red sun. Inside a palace they find a long hall of figures sitting perfectly still: kings and queens, and down the line their faces grow crueller. The last of them is a woman, taller than any of the others, and beautiful.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Last Queen of Charn",
+      "claim_ids": [
+        "C03",
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "img_charn_city",
+          "kind": "illustration",
+          "prompt": "Desolate, eerie, non-graphic. A vast ruined city of dark red stone, towers and bridges silent and empty, under a huge dim red sun low in a dark sky, no living thing anywhere, dust on the wind. No text.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "img_figure_hall",
+          "kind": "illustration",
+          "prompt": "Atmospheric, eerie, non-graphic. A long dim hall lined on both sides with richly robed seated figures of ancient kings and queens frozen perfectly still like waxworks, their faces growing harder and crueller further down the line, red light from tall windows, no one moving. No text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 5,
+      "narration": "In the middle of the hall stands a small golden bell, with a hammer and a rhyme that dares the visitor to strike it. Polly says no. Digory strikes it anyway. The note grows louder and louder, and the last figure opens her eyes.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Last Queen of Charn",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "img_bell_strike",
+          "kind": "illustration",
+          "prompt": "Tense, atmospheric, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches strikes a small golden bell hanging from a little golden arch with a tiny golden hammer, while a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress reaches out to stop him, in a vast dim hall lit by red light, dust trembling in the air. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_queen_wakes",
+          "kind": "illustration",
+          "prompt": "Atmospheric, ominous, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown rises from a high stone throne at the end of a long dim hall, eyes open and blazing, cracks running up the stone pillars, dust falling, deep red light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 6,
+      "narration": "She is Jadis, the last queen of Charn. Proudly, she tells them how her world ended. She fought a war against her own sister, and when she was losing, she spoke the Deplorable Word: a secret spell that ended every living thing in Charn except herself. Then she put herself to sleep and waited for someone to ring the bell.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Last Queen of Charn",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_word_spoken",
+          "kind": "illustration",
+          "prompt": "Dark, majestic, non-violent, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands alone on a high palace terrace above a vast dark red city, one hand raised, as a wave of dull grey silence spreads outward across the empty streets under a dim red sun; no people visible below. No text.",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "v011",
+          "kind": "reuse",
+          "of": "img_charn_city",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 7,
+      "narration": "She sees nothing wrong in it. As the narrator puts it, witches like her aren't interested in people unless they can use them.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The Last Queen of Charn",
+      "claim_ids": [
+        "C35"
+      ],
+      "visuals": [
+        {
+          "id": "v012",
+          "kind": "reuse",
+          "of": "img_queen_wakes",
+          "motion": "zoom_to:0.5,0.3,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 8,
+      "narration": "The children grab their rings to escape. But Jadis grabs them. In the quiet wood between the worlds she turns pale and weak, yet she hangs on, and she comes all the way back with them to London.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "A Queen Loose in London",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "v013",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_queen_wood",
+          "kind": "illustration",
+          "prompt": "Tense, eerie, non-graphic, non-graphic. In a quiet green wood of small still pools, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown looks pale, weak and furious, gripping the shoulder of a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, while a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress stares in alarm. Soft green light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 9,
+      "narration": "In our world her magic doesn't work. But she is still about seven feet tall and far stronger than any human. She makes Uncle Andrew her servant, robs a shop, and takes a hansom cab through the streets like a chariot.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "A Queen Loose in London",
+      "claim_ids": [
+        "C06",
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "img_uncle_servant",
+          "kind": "illustration",
+          "prompt": "Comic, tense, non-graphic. In a cluttered Victorian sitting room, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, much taller than everyone, towers over a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat, who bows nervously with his hands clasped, gas lamps glowing. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_london_cab",
+          "kind": "illustration",
+          "prompt": "Lighthearted, chaotic, non-graphic. A runaway horse-drawn hansom cab careers down a wet Edwardian London street around 1900, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown standing tall on top of it like a charioteer, a crowd of astonished onlookers in hats running after, gas lamps. No text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 10,
+      "narration": "When a crowd and a policeman close in, she rips the iron crossbar off a lamp-post and swings it like a weapon. It's the children who get her out, by touching their rings, and they pull her into yet another world.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "A Queen Loose in London",
+      "claim_ids": [
+        "C08",
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamp_bar",
+          "kind": "illustration",
+          "prompt": "Atmospheric, non-graphic. A Victorian iron street lamp on a wet London street at dusk, one of its iron crossbars missing and the metal bent where it was torn away, its gas flame still glowing, puddles reflecting the light. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 11,
+      "narration": "This world is empty and completely dark. Then a voice begins to sing. Stars appear, and then a sun, and the singer is revealed: a great lion, singing a new world into life.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Song She Hated",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "v018",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_first_stars",
+          "kind": "illustration",
+          "prompt": "Wondrous, awe-filled, non-graphic. A vast empty dark landscape under a black sky in which the very first stars are appearing all at once, faint golden light rising at the horizon, a feeling of music in the air. No people. No text.",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "img_lion_sings",
+          "kind": "illustration",
+          "prompt": "Wondrous, golden, non-graphic. a great golden lion with a deep mane and a kind, solemn face stands on a grassy hill at sunrise, mouth open as if singing, ribbons of golden light rising from the newborn grass and trees spreading across the valley below. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 12,
+      "narration": "Everyone hears the song differently. The children love it. Jadis seems to understand it better than anyone there, and she hates it.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Song She Hated",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "img_queen_hates",
+          "kind": "illustration",
+          "prompt": "Tense, dramatic, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands at the edge of a new green valley at sunrise, her face twisted with hatred and fear, one hand gripping a bent iron bar, golden light streaming past her. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 13,
+      "narration": "So she throws the iron bar straight at the lion's head. It bounces off, falls into the soft new ground, and grows. Later, the children find it standing in the grass as a lamp-post, still shining. Jadis runs off into the wild.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Song She Hated",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "img_bar_grows",
+          "kind": "illustration",
+          "prompt": "Magical, wondrous, non-graphic. A small old iron street lamp growing up out of fresh green grass in a new meadow like a young plant, its little flame glowing, tiny shoots of grass around its base, sunrise light. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 14,
+      "narration": "And the lion tells the new creatures something sobering. On the very day their world began, an evil had already entered it, woken and brought there by a son of Adam: Digory.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Song She Hated",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_council",
+          "kind": "illustration",
+          "prompt": "Solemn, wondrous, non-graphic. a great golden lion with a deep mane and a kind, solemn face speaks to a great gathering of animals, deer, beavers, horses, birds and others in a sunlit meadow, while a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands to one side with his head bowed in shame. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 15,
+      "narration": "To protect the young world, Digory is sent far to the west, to a walled garden on a green hill, to bring back an apple. But when he gets there, Jadis has already climbed over the wall, and eaten one herself.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Stolen Apple",
+      "claim_ids": [
+        "C12",
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "v024",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_garden",
+          "kind": "illustration",
+          "prompt": "Wondrous, sacred, quiet, non-graphic. A high green wall with golden gates around a garden on top of a steep green hill, a great tree heavy with shining silver apples visible inside, a blue lake below and snowy mountains beyond, evening light. No people. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_queen_apple",
+          "kind": "illustration",
+          "prompt": "Ominous, still, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands beneath a great tree of shining silver apples inside a walled garden, holding a half-eaten silver apple, her face now deathly white, juice on her fingers, evening light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 16,
+      "narration": "The apples give endless life. After eating, her face is deadly white. Then she turns on Digory. Eat one too, she says, and live forever. When that fails, she offers something worse: take an apple home and save your dying mother. Nobody would ever know. She even suggests he leave Polly behind.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Stolen Apple",
+      "claim_ids": [
+        "C12",
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_temptation",
+          "kind": "illustration",
+          "prompt": "Tense, emotional, non-graphic. In a walled garden at evening, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown leans down close to a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, who stands holding a single silver apple tightly to his chest, his face torn and troubled, her face white and smiling. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 17,
+      "narration": "It may be the cruellest thing she says in the whole book, because it's aimed at the thing he loves most. Digory refuses. And he takes the apple back.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Stolen Apple",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "v028",
+          "kind": "reuse",
+          "of": "img_temptation",
+          "motion": "zoom_to:0.65,0.45,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 18,
+      "narration": "The apple is planted, and grows into a tree that will keep the witch away from the young world for a very long time. The lion explains what she has won: endless days, and they will be misery to her. She has fled, he says, far away into the north.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Stolen Apple",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_tree_planted",
+          "kind": "illustration",
+          "prompt": "Hopeful, wondrous, non-graphic. A young silver-leafed tree with glowing silver apples standing on a riverbank in a new green land at dawn, its sweet light spreading over the meadow. No people. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_north",
+          "kind": "illustration",
+          "prompt": "Cold, lonely, non-graphic. A lone tall figure in a crimson cloak walking away across a bleak northern wilderness of rocks and early snow toward dark mountains, small in the distance, grey sky. No text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 19,
+      "narration": "That was the beginning. When we next meet her, in The Lion, the Witch and the Wardrobe, she is back. An official notice names her Jadis, Queen of Narnia, and she has kept the land in winter for a hundred years.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A Hundred Years of Winter",
+      "claim_ids": [
+        "C15",
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "v031",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_notice",
+          "kind": "illustration",
+          "prompt": "Ominous, wintry, non-graphic. An official-looking scrap of old parchment notice nailed to the door of a small burrow-house in a snowy wood, a wax seal at the bottom, the writing unreadable, snow drifting across it. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 20,
+      "narration": "Notice the change. After the apple her face was deadly white, and many readers connect that with the white queen of this book. Now she rides a sledge and carries a wand, and she calls herself Queen of Narnia, though the creatures there call her something else: the White Witch.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A Hundred Years of Winter",
+      "claim_ids": [
+        "C12",
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "v033",
+          "kind": "reuse",
+          "of": "img_queen_sledge",
+          "motion": "zoom_to:0.5,0.35,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 21,
+      "narration": "Her favourite weapon is the wand. Anyone who crosses her is turned to stone, and the courtyard of her castle is crowded with statues.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A Hundred Years of Winter",
+      "claim_ids": [
+        "C17"
+      ],
+      "visuals": [
+        {
+          "id": "img_statue_court",
+          "kind": "illustration",
+          "prompt": "Eerie, wintry, moonlit, non-graphic. A moonlit courtyard of a pale stone castle covered in snow, filled with grey stone statues of animals, a lion-like great cat, a centaur, dwarves and a giant, all frozen mid-movement, frost on their faces. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 22,
+      "narration": "And she finds a new boy to tempt. When Edmund Pevensie stumbles out of a wardrobe and meets her, she gives him enchanted Turkish Delight, promises to make him a prince, and asks him to bring his brother and sisters to her house.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A Hundred Years of Winter",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "img_edmund_sledge",
+          "kind": "illustration",
+          "prompt": "Uneasy, wintry, non-graphic. a boy of about ten with dark hair and a sulky face, in a grey 1940s school jumper and shorts sits beside a sledge in a snowy wood, eating sweets from a small round box with his eyes half-closed, while a very tall, pale queen with a cold, beautiful face and long black hair under a thin silver crown, wrapped in white furs, watches him with a thin, calculating smile. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 23,
+      "narration": "Same move as before, aimed at what a child wants most. Except this time, the child says yes.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A Hundred Years of Winter",
+      "claim_ids": [
+        "C13",
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "v036",
+          "kind": "reuse",
+          "of": "img_edmund_sledge",
+          "motion": "zoom_to:0.7,0.35,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 24,
+      "narration": "So what is she? According to Mr Beaver, she isn't human at all. On one side, he says, she comes from Adam's first wife, Lilith, who was one of the Jinn. On the other, from the giants. There isn't a drop of human blood in her.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "A Hundred Years of Winter",
+      "claim_ids": [
+        "C18"
+      ],
+      "visuals": [
+        {
+          "id": "img_beaver_house",
+          "kind": "illustration",
+          "prompt": "Cosy, wintry, non-graphic. Inside a snug little house built in a dam on a frozen river, a fire glowing, a pot steaming, two talking beavers in small aprons sitting at a wooden table with serious faces, snow outside the round window. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 25,
+      "narration": "But with the lion on the move, her magic weakens. Father Christmas, kept out for a century, gets back into the land, and the snow begins to melt under her sledge, and soon she has to abandon it and go on foot.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Deep Magic",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "v038",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_thaw",
+          "kind": "illustration",
+          "prompt": "Hopeful, fresh, non-graphic. A snowy forest in the first moment of thaw, water dripping from branches, patches of green grass and crocuses appearing through melting snow, a small stream breaking free of ice, golden sunlight. No people. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_sledge_stuck",
+          "kind": "illustration",
+          "prompt": "Tense, comic, non-graphic. An empty ornate sledge stuck in mud and slush in a thawing forest, its runners sunk in the wet ground, melting snow all around, birds singing in the branches. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 26,
+      "narration": "But she still holds one card: the law. Under the Deep Magic from the Dawn of Time, she says, every traitor belongs to her. Edmund betrayed his family. His life is hers.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Deep Magic",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_parley",
+          "kind": "illustration",
+          "prompt": "Tense, solemn, non-graphic. On a high hilltop, a very tall, pale queen with a cold, beautiful face and long black hair under a thin silver crown, wrapped in white furs, faces a great golden lion with a deep mane and a kind, solemn face across a short stretch of grass, both utterly still, a crowd of animals and figures watching tensely behind each of them, grey sky. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 27,
+      "narration": "The lion agrees privately to take Edmund's place. That night, at the Stone Table, she has him bound and shaved and mocked, and she kills him. She believes she has won everything.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Deep Magic",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_stone_table_night",
+          "kind": "illustration",
+          "prompt": "Sombre, still, non-graphic, non-graphic. A great flat slab of grey stone on low stone supports, carved with strange ancient lines, standing on a lonely hilltop under a cold moon, empty, with dark trees around and a few pale stars. No figures. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 28,
+      "narration": "Many readers see the Stone Table as Lewis's picture of the Crucifixion. Lewis himself rejected the word allegory. He called it a supposal: what might it look like if Christ came to a world like Narnia?",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Deep Magic",
+      "claim_ids": [
+        "C30"
+      ],
+      "visuals": [
+        {
+          "id": "v043",
+          "kind": "reuse",
+          "of": "img_stone_table_night",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 29,
+      "narration": "And here the Witch's knowledge runs out. She knew the Deep Magic. She didn't know a Deeper Magic, from before the Dawn of Time: that if a willing victim who had committed no treachery died in a traitor's place, death itself would start working backward.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Deep Magic",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "img_table_cracked",
+          "kind": "illustration",
+          "prompt": "Wondrous, sunrise, non-graphic. The same great flat slab of grey stone on low supports on a hilltop at sunrise, now cracked clean in two, golden dawn light pouring across it and the grass shining with dew. No figures. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 30,
+      "narration": "The lion comes back to life. He breathes on her statues and they wake. Then he leads them into battle.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Deep Magic",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "img_statues_wake",
+          "kind": "illustration",
+          "prompt": "Joyful, wondrous, non-graphic. a great golden lion with a deep mane and a kind, solemn face breathes on a grey stone statue of a giant in a castle courtyard, and colour flows back into it like flame, while other statues of animals and creatures around them turn back to life, warm golden light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 31,
+      "narration": "In the fight, Edmund breaks her wand. And the lion ends her. The queen who survived the death of a whole world does not survive this.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Deep Magic",
+      "claim_ids": [
+        "C22"
+      ],
+      "visuals": [
+        {
+          "id": "img_wand_broken",
+          "kind": "illustration",
+          "prompt": "Dramatic, non-graphic, non-graphic. A long thin golden wand lying broken in two on trampled grass at the edge of a battlefield, sunlight breaking through clouds, a fallen white fur cloak nearby. No figures. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 32,
+      "narration": "Is that the end of her? Not everyone in the later books believes it. In Prince Caspian, long after her death, a bitter dwarf joins a hag and a werewolf in a plot to call the White Witch back with dark magic. The plot fails, and all three die.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Can a Witch Come Back?",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "id": "v047",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_dark_plot",
+          "kind": "illustration",
+          "prompt": "Ominous, shadowy, non-graphic, non-graphic. Three shadowy figures huddled around a small sputtering fire in a dark stone chamber underground, only their hunched outlines visible, a strange circle drawn on the floor, deep shadows. No faces visible. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 33,
+      "narration": "Then, in The Silver Chair, there's a different witch: a lady in green who rules a kingdom underground, and who killed a prince's mother. An owl guesses she might be of the same crew as the White Witch. That's as far as the books go. They never say the two are connected.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Can a Witch Come Back?",
+      "claim_ids": [
+        "C24"
+      ],
+      "visuals": [
+        {
+          "id": "img_green_lady",
+          "kind": "illustration",
+          "prompt": "Mysterious, dark, non-graphic, non-graphic. A tall, beautiful woman in a long green gown standing in a dim underground hall lit by pale lamps, her face half in shadow, a thin green shimmer around her like the scales of a serpent. Original design. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_owls",
+          "kind": "illustration",
+          "prompt": "Mysterious, nighttime, non-graphic. A gathering of wise old owls perched on the beams of a ruined tower at night under a full moon, their eyes glowing softly, one large white owl in the centre speaking. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 34,
+      "narration": "So where did she come from in Lewis's own imagination? Lewis said the story began with a picture he'd carried in his head since he was about sixteen: a faun with an umbrella and parcels in a snowy wood. Magdalen College in Oxford, where he taught, counts a second early picture among them: a witch on a sledge.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Where She Came From",
+      "claim_ids": [
+        "C25"
+      ],
+      "visuals": [
+        {
+          "id": "v051",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_lewis_desk",
+          "kind": "illustration",
+          "prompt": "Warm, nostalgic, non-graphic. A cluttered Oxford study in the 1940s, a wooden desk by a window with snow falling outside, a pipe on an ashtray, an open notebook and fountain pen, piles of old books, warm lamplight. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 35,
+      "narration": "The Lion, the Witch and the Wardrobe came out in 1950. The Magician's Nephew, which gives her a name and a past, came five years later. Scholar Carina Rumberger-Yanda argues it gave her a history and a motive, making her more than the symbol she had been.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Where She Came From",
+      "claim_ids": [
+        "C26",
+        "C28"
+      ],
+      "visuals": [
+        {
+          "id": "v053",
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "THE WITCH ON THE PAGE",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "events": [
+            {
+              "year": 1950,
+              "label": "WARDROBE",
+              "sub": "the winter queen",
+              "look": "winter"
+            },
+            {
+              "year": 1951,
+              "label": "CASPIAN",
+              "sub": "a plot to recall her",
+              "look": "golden_age"
+            },
+            {
+              "year": 1953,
+              "label": "SILVER CHAIR",
+              "sub": "another witch",
+              "look": "underland"
+            },
+            {
+              "year": 1955,
+              "label": "NEPHEW",
+              "sub": "her origin",
+              "look": "charn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_number": 36,
+      "narration": "She also reads the Lilith line alongside George MacDonald's novel Lilith: both figures white, cold, set against life and growth, and hungry for power. And some writers compare her to Hans Christian Andersen's Snow Queen, another tall white queen of ice who carries a boy away on a sledge.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Where She Came From",
+      "claim_ids": [
+        "C27",
+        "C29"
+      ],
+      "visuals": [
+        {
+          "id": "img_ice_queen",
+          "kind": "illustration",
+          "prompt": "Cold, fairy-tale, non-graphic. An old fairy-tale scene: a tall queen made of glittering frost in a white cloak drives a great white sleigh through a whirling snowstorm at night, a small boy wrapped in furs beside her. Original design, not any existing illustration. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 37,
+      "narration": "Lewis himself put it most simply. In a letter to a young reader in 1961, he summed up The Magician's Nephew as the creation, and how evil entered Narnia. In his story, that evil has a name. Jadis.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Where She Came From",
+      "claim_ids": [
+        "C31"
+      ],
+      "visuals": [
+        {
+          "id": "v055",
+          "kind": "reuse",
+          "of": "img_queen_wakes",
+          "motion": "zoom_to:0.5,0.3,0.7"
+        }
+      ]
+    },
+    {
+      "scene_number": 38,
+      "narration": "Greta Gerwig's Netflix film of The Magician's Nephew opens in theaters on February 12, 2027, and comes to Netflix in April. Trade press reported that Emma Mackey plays Jadis. Whatever the film changes is its own continuity; the books stay the canon here.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Where She Came From",
+      "claim_ids": [
+        "C32",
+        "C33",
+        "C34"
+      ],
+      "visuals": [
+        {
+          "id": "v056",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE FILM",
+          "lines": [],
+          "rows": [
+            [
+              "IN THEATERS",
+              "Feb 12, 2027"
+            ],
+            [
+              "ON NETFLIX",
+              "April 2027"
+            ],
+            [
+              "JADIS",
+              "Emma Mackey (reported)"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_lamp_snow",
+          "note": "Sources: Netflix Tudum and trade press, checked Dec 10, 2026"
+        }
+      ]
+    },
+    {
+      "scene_number": 39,
+      "narration": "A dead world's last queen, a stolen apple, and a hundred-year winter. Narnia's first evil. If you want the whole story of the world she came through, the full Magician's Nephew explainer is on this channel.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Where She Came From",
+      "claim_ids": [
+        "C02",
+        "C14",
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "v057",
+          "kind": "reuse",
+          "of": "img_lamp_snow",
+          "motion": "zoom_out"
+        }
+      ]
+    }
+  ]
+}

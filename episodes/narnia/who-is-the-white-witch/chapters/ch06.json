@@ -1,0 +1,94 @@
+{
+  "chapter_id": "ch06",
+  "summary": "A hundred years of winter: the Queen of Narnia, the sledge, Edmund, the statues, Lilith.",
+  "segments": [
+    {
+      "narration": "That was the beginning. When we next meet her, in The Lion, the Witch and the Wardrobe, she is back. An official notice names her Jadis, Queen of Narnia, and she has kept the land in winter for a hundred years.",
+      "claim_ids": [
+        "C15",
+        "C01"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_notice",
+          "kind": "illustration",
+          "prompt": "Ominous, wintry, non-graphic. An official-looking scrap of old parchment notice nailed to the door of a small burrow-house in a snowy wood, a wax seal at the bottom, the writing unreadable, snow drifting across it. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Notice the change. After the apple her face was deadly white, and many readers connect that with the white queen of this book. Now she rides a sledge and carries a wand, and she calls herself Queen of Narnia, though the creatures there call her something else: the White Witch.",
+      "claim_ids": [
+        "C12",
+        "C16"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_queen_sledge",
+          "motion": "zoom_to:0.5,0.35,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "Her favourite weapon is the wand. Anyone who crosses her is turned to stone, and the courtyard of her castle is crowded with statues.",
+      "claim_ids": [
+        "C17"
+      ],
+      "visuals": [
+        {
+          "id": "img_statue_court",
+          "kind": "illustration",
+          "prompt": "Eerie, wintry, moonlit, non-graphic. A moonlit courtyard of a pale stone castle covered in snow, filled with grey stone statues of animals, a lion-like great cat, a centaur, dwarves and a giant, all frozen mid-movement, frost on their faces. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "And she finds a new boy to tempt. When Edmund Pevensie stumbles out of a wardrobe and meets her, she gives him enchanted Turkish Delight, promises to make him a prince, and asks him to bring his brother and sisters to her house.",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "img_edmund_sledge",
+          "kind": "illustration",
+          "prompt": "Uneasy, wintry, non-graphic. a boy of about ten with dark hair and a sulky face, in a grey 1940s school jumper and shorts sits beside a sledge in a snowy wood, eating sweets from a small round box with his eyes half-closed, while a very tall, pale queen with a cold, beautiful face and long black hair under a thin silver crown, wrapped in white furs, watches him with a thin, calculating smile. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Same move as before, aimed at what a child wants most. Except this time, the child says yes.",
+      "claim_ids": [
+        "C13",
+        "C16"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_edmund_sledge",
+          "motion": "zoom_to:0.7,0.35,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "So what is she? According to Mr Beaver, she isn't human at all. On one side, he says, she comes from Adam's first wife, Lilith, who was one of the Jinn. On the other, from the giants. There isn't a drop of human blood in her.",
+      "claim_ids": [
+        "C18"
+      ],
+      "visuals": [
+        {
+          "id": "img_beaver_house",
+          "kind": "illustration",
+          "prompt": "Cosy, wintry, non-graphic. Inside a snug little house built in a dam on a frozen river, a fire glowing, a pot steaming, two talking beavers in small aprons sitting at a wooden table with serious faces, snow outside the round window. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "notes": "experiments_done = experiments with both arms produced (results read from analytics once 5+ videos have data). Written by the agent.",
+  "experiments_done": [
+    "opening_seconds"
+  ],
+  "experiments_log": [
+    {
+      "key": "opening_seconds",
+      "episode": "magicians-nephew-explained",
+      "arm": "20-25 s cold open",
+      "date": "2026-12-07"
+    },
+    {
+      "key": "opening_seconds",
+      "episode": "who-is-the-white-witch",
+      "arm": "standard 30-40 s story-led hook (control)",
+      "date": "2026-12-10"
+    },
+    {
+      "key": "title_pattern",
+      "episode": "who-is-the-white-witch",
+      "arm": "question title",
+      "date": "2026-12-10"
+    }
+  ]
+}

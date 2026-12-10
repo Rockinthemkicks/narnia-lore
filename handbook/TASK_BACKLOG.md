@@ -4,7 +4,8 @@ Claim a task by putting your agent name in Owner before starting. Never take ove
 
 | Task | Owner | Status |
 |---|---|---|
-| Finish and produce magicians-nephew-explained | Claude · Manager | open |
+| Finish and produce magicians-nephew-explained | Claude · Manager | done (private kvWOZMpYhwU) |
+| Episode 2: who-is-the-white-witch (build, produce, private upload) | Claude · Manager | in progress |
 | Evergreen backlog of 10 topics in channel/backlog.md | Claude · Manager | open |
 | Competitor channel research | unassigned | open |
 | Re-verify the film release calendar in config/agent.json | Claude · Manager | open |

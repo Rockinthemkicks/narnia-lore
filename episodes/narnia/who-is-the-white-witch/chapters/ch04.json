@@ -1,0 +1,71 @@
+{
+  "chapter_id": "ch04",
+  "summary": "The song she hated: creation, the bar thrown, the lamp-post, the evil that entered.",
+  "segments": [
+    {
+      "narration": "This world is empty and completely dark. Then a voice begins to sing. Stars appear, and then a sun, and the singer is revealed: a great lion, singing a new world into life.",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_first_stars",
+          "kind": "illustration",
+          "prompt": "Wondrous, awe-filled, non-graphic. A vast empty dark landscape under a black sky in which the very first stars are appearing all at once, faint golden light rising at the horizon, a feeling of music in the air. No people. No text.",
+          "motion": "zoom_out"
+        },
+        {
+          "id": "img_lion_sings",
+          "kind": "illustration",
+          "prompt": "Wondrous, golden, non-graphic. a great golden lion with a deep mane and a kind, solemn face stands on a grassy hill at sunrise, mouth open as if singing, ribbons of golden light rising from the newborn grass and trees spreading across the valley below. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Everyone hears the song differently. The children love it. Jadis seems to understand it better than anyone there, and she hates it.",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "img_queen_hates",
+          "kind": "illustration",
+          "prompt": "Tense, dramatic, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands at the edge of a new green valley at sunrise, her face twisted with hatred and fear, one hand gripping a bent iron bar, golden light streaming past her. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "So she throws the iron bar straight at the lion's head. It bounces off, falls into the soft new ground, and grows. Later, the children find it standing in the grass as a lamp-post, still shining. Jadis runs off into the wild.",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "img_bar_grows",
+          "kind": "illustration",
+          "prompt": "Magical, wondrous, non-graphic. A small old iron street lamp growing up out of fresh green grass in a new meadow like a young plant, its little flame glowing, tiny shoots of grass around its base, sunrise light. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "And the lion tells the new creatures something sobering. On the very day their world began, an evil had already entered it, woken and brought there by a son of Adam: Digory.",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_council",
+          "kind": "illustration",
+          "prompt": "Solemn, wondrous, non-graphic. a great golden lion with a deep mane and a kind, solemn face speaks to a great gathering of animals, deer, beavers, horses, birds and others in a sunlit meadow, while a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands to one side with his head bowed in shame. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "mode": "gaming-lore",
+  "title": "Who Is the White Witch? Her Full Story, From a Dead World to Narnia's Endless Winter",
+  "franchise": "narnia",
+  "games": ["nephew", "lww", "caspian", "silver-chair", "netflix-nephew"],
+  "continuity": ["books", "netflix"],
+  "documentary_format": "deep dive",
+  "target_minutes": [11, 14],
+  "spoiler_level": "full",
+  "scope": "One character's full story in book canon: The Magician's Nephew and The Lion, the Witch and the Wardrobe in full (spoilers announced in the first seconds), with light references to Prince Caspian and The Silver Chair. Lewis's own words and sourced scholarship for interpretation. Only Netflix's release date and reported casting for the film; no footage, stills or plot speculation.",
+  "thesis": "The queen of the endless winter is the same woman a boy woke in a dead world: Narnia's first evil, and the one it took a sacrifice to undo.",
+  "experiment": "Title: a question ('Who Is the White Witch?') vs episode 1's statement title (playbook experiment 'title_pattern', 2026-12-10). Opening goes back to the standard 30-40 s story-led hook, so episode 1 (20-25 s cold open) and this one give both arms of the opening-length comparison.",
+  "description": "Who is the White Witch? Long before the wardrobe, she was Jadis, the last queen of a dead world called Charn, and a boy rang the bell that woke her. This is her whole story in C.S. Lewis's books: the Deplorable Word, her rampage through Edwardian London, the song she hated, the stolen apple, the hundred-year winter, the Deep Magic and the Stone Table, and whether a witch in Narnia can ever really come back.\n\nFull spoilers for The Magician's Nephew and The Lion, the Witch and the Wardrobe, light ones for Prince Caspian and The Silver Chair. The books are the canon this channel follows; Greta Gerwig's Netflix film (in theaters February 12, 2027) is its own continuity, and nothing here comes from it beyond official announcements and reported casting.",
+  "chapter_looks": {
+    "ch01": "winter",
+    "ch02": "charn",
+    "ch03": "neutral",
+    "ch04": "new_creation",
+    "ch05": "golden_age",
+    "ch06": "winter",
+    "ch07": "winter",
+    "ch08": "underland",
+    "ch09": "neutral"
+  },
+  "score": true,
+  "watch_names": ["Jadis", "Charn", "Digory", "Ketterley", "Lilith", "Jinn", "Nikabrik", "Glimfeather", "Rumberger-Yanda", "Gerwig", "Mackey"],
+  "extra_visuals": [
+    {
+      "id": "thumbnail_bg",
+      "prompt": "Cinematic, chilling, non-graphic. A very tall, pale queen with a cold, beautiful face, long black hair under a thin silver crown, wrapped in white furs, stands on a sledge in a deep snowy forest at dusk, one hand raised holding a long thin golden wand, frost spreading across the snow around her, a single old iron street lamp glowing far behind her through the trees. Large empty dark area on the left for title text. No text."
+    }
+  ],
+  "thumbnail": {
+    "bg": "thumbnail_bg",
+    "lines": ["WHO IS THE", "WHITE WITCH?"],
+    "tag": "BEFORE THE MOVIE · BOOK SPOILERS"
+  }
+}

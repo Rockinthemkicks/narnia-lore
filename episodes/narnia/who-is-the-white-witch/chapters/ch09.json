@@ -1,0 +1,143 @@
+{
+  "chapter_id": "ch09",
+  "summary": "Where she came from: Lewis's picture, Lilith, the Snow Queen, evil entering, the film.",
+  "segments": [
+    {
+      "narration": "So where did she come from in Lewis's own imagination? Lewis said the story began with a picture he'd carried in his head since he was about sixteen: a faun with an umbrella and parcels in a snowy wood. Magdalen College in Oxford, where he taught, counts a second early picture among them: a witch on a sledge.",
+      "claim_ids": [
+        "C25"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_lewis_desk",
+          "kind": "illustration",
+          "prompt": "Warm, nostalgic, non-graphic. A cluttered Oxford study in the 1940s, a wooden desk by a window with snow falling outside, a pipe on an ashtray, an open notebook and fountain pen, piles of old books, warm lamplight. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "The Lion, the Witch and the Wardrobe came out in 1950. The Magician's Nephew, which gives her a name and a past, came five years later. Scholar Carina Rumberger-Yanda argues it gave her a history and a motive, making her more than the symbol she had been.",
+      "claim_ids": [
+        "C26",
+        "C28"
+      ],
+      "visuals": [
+        {
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "THE WITCH ON THE PAGE",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "events": [
+            {
+              "year": 1950,
+              "label": "WARDROBE",
+              "sub": "the winter queen",
+              "look": "winter"
+            },
+            {
+              "year": 1951,
+              "label": "CASPIAN",
+              "sub": "a plot to recall her",
+              "look": "golden_age"
+            },
+            {
+              "year": 1953,
+              "label": "SILVER CHAIR",
+              "sub": "another witch",
+              "look": "underland"
+            },
+            {
+              "year": 1955,
+              "label": "NEPHEW",
+              "sub": "her origin",
+              "look": "charn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "narration": "She also reads the Lilith line alongside George MacDonald's novel Lilith: both figures white, cold, set against life and growth, and hungry for power. And some writers compare her to Hans Christian Andersen's Snow Queen, another tall white queen of ice who carries a boy away on a sledge.",
+      "claim_ids": [
+        "C27",
+        "C29"
+      ],
+      "visuals": [
+        {
+          "id": "img_ice_queen",
+          "kind": "illustration",
+          "prompt": "Cold, fairy-tale, non-graphic. An old fairy-tale scene: a tall queen made of glittering frost in a white cloak drives a great white sleigh through a whirling snowstorm at night, a small boy wrapped in furs beside her. Original design, not any existing illustration. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Lewis himself put it most simply. In a letter to a young reader in 1961, he summed up The Magician's Nephew as the creation, and how evil entered Narnia. In his story, that evil has a name. Jadis.",
+      "claim_ids": [
+        "C31"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_queen_wakes",
+          "motion": "zoom_to:0.5,0.3,0.7"
+        }
+      ]
+    },
+    {
+      "narration": "Greta Gerwig's Netflix film of The Magician's Nephew opens in theaters on February 12, 2027, and comes to Netflix in April. Trade press reported that Emma Mackey plays Jadis. Whatever the film changes is its own continuity; the books stay the canon here.",
+      "claim_ids": [
+        "C32",
+        "C33",
+        "C34"
+      ],
+      "visuals": [
+        {
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE FILM",
+          "lines": [],
+          "rows": [
+            [
+              "IN THEATERS",
+              "Feb 12, 2027"
+            ],
+            [
+              "ON NETFLIX",
+              "April 2027"
+            ],
+            [
+              "JADIS",
+              "Emma Mackey (reported)"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_lamp_snow",
+          "note": "Sources: Netflix Tudum and trade press, checked Dec 10, 2026"
+        }
+      ]
+    },
+    {
+      "narration": "A dead world's last queen, a stolen apple, and a hundred-year winter. Narnia's first evil. If you want the whole story of the world she came through, the full Magician's Nephew explainer is on this channel.",
+      "claim_ids": [
+        "C02",
+        "C14",
+        "C01"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_lamp_snow",
+          "motion": "zoom_out"
+        }
+      ]
+    }
+  ]
+}

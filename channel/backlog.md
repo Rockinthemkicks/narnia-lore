@@ -27,9 +27,29 @@ Ranked ideas (demand · fit · timing · competition):
    news channels and goes stale; do close to release if at all.
 5. The world that died: the full history of Charn and the Deplorable Word — deep cut, pairs with #2.
 
+## Weekly scout, 2026-12-10 (agent)
+
+Phase: **pre-release** (today 2026-12-10; Netflix Tudum, updated Dec 9, gives theaters Feb 12, 2027 and "on Netflix in
+April"; IMAX previews Feb 10 per the film's encyclopedia page and NarniaWeb). YouTube data: one uploaded
+video with 3 views, so no own lessons yet; outside benchmarks only. Signals this week: the October trailer's White Witch
+costume reveal (Emma Mackey, reported) is still a talking point in press and fan sites; NarniaWeb expects a new trailer
+soon; the playbook's top Narnia outlier is a Susan explainer (10.2x on a 64-sub channel); C.S. Lewis biography videos
+run 2.6x; casting-outrage videos (4.6x) are trending and deliberately avoided.
+
+Ranked ideas (demand · fit · timing · competition):
+1. **Who is the White Witch? Her full story from a dead world to the hundred-year winter** — trailer/costume interest,
+   the film's main villain, exact fit, best 2 months out; competition is mostly film-casting reaction, few book-canon
+   deep dives. **Made this week (experiment: question title).**
+2. Why Susan wasn't at the end — strongest outlier in the niche (10.2x); evergreen; spoils The Last Battle, so a
+   careful, sourced interpretation episode. Good for January as a change of pace.
+3. The right order to read Narnia — perennial search that should spike before February.
+4. C.S. Lewis's real inspirations for Narnia (the faun picture, the evacuees, his childhood) — biography videos are
+   outperforming; pairs with the film's publicity.
+5. The Wood between the Worlds and every world we know of — deep cut, pairs with episodes 1-2.
+
 ## Phase 1 — before the film (now to Feb 2027): set up The Magician's Nephew
 1. ~~The Magician's Nephew explained: how Narnia began~~ (done, see below)
-2. Who is the White Witch? Her full story from her dead world to the hundred-year winter
+2. ~~Who is the White Witch? Her full story from her dead world to the hundred-year winter~~ (done, see below)
 3. The world that died: the full history of Charn and the Deplorable Word
 4. The Wood between the Worlds: how the rings work and every world we know of
 5. Why there's a lamp-post in the middle of a forest (and where the wardrobe really came from)

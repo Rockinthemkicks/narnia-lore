@@ -1,0 +1,78 @@
+{
+  "chapter_id": "ch05",
+  "summary": "The stolen apple: the garden, the temptation, the tree, endless days of misery.",
+  "segments": [
+    {
+      "narration": "To protect the young world, Digory is sent far to the west, to a walled garden on a green hill, to bring back an apple. But when he gets there, Jadis has already climbed over the wall, and eaten one herself.",
+      "claim_ids": [
+        "C12",
+        "C13"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_garden",
+          "kind": "illustration",
+          "prompt": "Wondrous, sacred, quiet, non-graphic. A high green wall with golden gates around a garden on top of a steep green hill, a great tree heavy with shining silver apples visible inside, a blue lake below and snowy mountains beyond, evening light. No people. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_queen_apple",
+          "kind": "illustration",
+          "prompt": "Ominous, still, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands beneath a great tree of shining silver apples inside a walled garden, holding a half-eaten silver apple, her face now deathly white, juice on her fingers, evening light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "The apples give endless life. After eating, her face is deadly white. Then she turns on Digory. Eat one too, she says, and live forever. When that fails, she offers something worse: take an apple home and save your dying mother. Nobody would ever know. She even suggests he leave Polly behind.",
+      "claim_ids": [
+        "C12",
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_temptation",
+          "kind": "illustration",
+          "prompt": "Tense, emotional, non-graphic. In a walled garden at evening, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown leans down close to a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, who stands holding a single silver apple tightly to his chest, his face torn and troubled, her face white and smiling. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "It may be the cruellest thing she says in the whole book, because it's aimed at the thing he loves most. Digory refuses. And he takes the apple back.",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_temptation",
+          "motion": "zoom_to:0.65,0.45,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "The apple is planted, and grows into a tree that will keep the witch away from the young world for a very long time. The lion explains what she has won: endless days, and they will be misery to her. She has fled, he says, far away into the north.",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_tree_planted",
+          "kind": "illustration",
+          "prompt": "Hopeful, wondrous, non-graphic. A young silver-leafed tree with glowing silver apples standing on a riverbank in a new green land at dawn, its sweet light spreading over the meadow. No people. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_north",
+          "kind": "illustration",
+          "prompt": "Cold, lonely, non-graphic. A lone tall figure in a crimson cloak walking away across a bleak northern wilderness of rocks and early snow toward dark mountains, small in the distance, grey sky. No text.",
+          "motion": "zoom_out"
+        }
+      ]
+    }
+  ]
+}

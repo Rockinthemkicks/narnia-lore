@@ -1,0 +1,121 @@
+{
+  "status": "Agent outline 2026-12-10 (standing owner authorization)",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Opening",
+      "purpose": "Standard 30-40 s story-led hook (the control arm for the opening experiment), with the spoiler warning.",
+      "target_words": 80,
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "The Last Queen of Charn",
+      "purpose": "Charn: the dead city, the bell, the waking, the Deplorable Word.",
+      "target_words": 224,
+      "claim_ids": [
+        "C02",
+        "C03",
+        "C06",
+        "C04",
+        "C05",
+        "C35"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "A Queen Loose in London",
+      "purpose": "Jadis in London: weak in the Wood, strong in London, the cab, the lamp-post bar.",
+      "target_words": 120,
+      "claim_ids": [
+        "C07",
+        "C06",
+        "C08",
+        "C09"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "The Song She Hated",
+      "purpose": "The song she hated: creation, the bar thrown, the lamp-post, the evil that entered.",
+      "target_words": 129,
+      "claim_ids": [
+        "C09",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "The Stolen Apple",
+      "purpose": "The stolen apple: the garden, the temptation, the tree, endless days of misery.",
+      "target_words": 172,
+      "claim_ids": [
+        "C12",
+        "C13",
+        "C14"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "A Hundred Years of Winter",
+      "purpose": "A hundred years of winter: the Queen of Narnia, the sledge, Edmund, the statues, Lilith.",
+      "target_words": 222,
+      "claim_ids": [
+        "C15",
+        "C01",
+        "C12",
+        "C16",
+        "C17",
+        "C13",
+        "C18"
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "The Deep Magic",
+      "purpose": "The Deep Magic: the thaw, the traitor's claim, the Stone Table, the deeper magic, her end.",
+      "target_words": 233,
+      "claim_ids": [
+        "C19",
+        "C20",
+        "C30",
+        "C21",
+        "C22"
+      ]
+    },
+    {
+      "id": "ch08",
+      "title": "Can a Witch Come Back?",
+      "purpose": "Can a witch come back? Prince Caspian's hag and werewolf; the Silver Chair's green witch.",
+      "target_words": 101,
+      "claim_ids": [
+        "C23",
+        "C24"
+      ]
+    },
+    {
+      "id": "ch09",
+      "title": "Where She Came From",
+      "purpose": "Where she came from: Lewis's picture, Lilith, the Snow Queen, evil entering, the film.",
+      "target_words": 271,
+      "claim_ids": [
+        "C25",
+        "C26",
+        "C28",
+        "C27",
+        "C29",
+        "C31",
+        "C32",
+        "C33",
+        "C34",
+        "C02",
+        "C14",
+        "C01"
+      ]
+    }
+  ]
+}

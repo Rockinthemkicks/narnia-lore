@@ -1,0 +1,96 @@
+{
+  "chapter_id": "ch02",
+  "summary": "Charn: the dead city, the bell, the waking, the Deplorable Word.",
+  "segments": [
+    {
+      "narration": "Her story starts in The Magician's Nephew, in London, around the year 1900. Two children, Digory Kirke and Polly Plummer, are tricked by Digory's Uncle Andrew into trying his magic rings. The rings carry them out of our world and into others.",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_rings_tray",
+          "kind": "illustration",
+          "prompt": "Mysterious, cosy, non-graphic. A small wooden tray on a cluttered Victorian study desk holding pairs of shining yellow and green rings, beside old books, a brass lamp and a dusty wooden box, warm lamplight, dust in the air. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "One of those worlds is Charn. A dead city, silent, under a huge, dim red sun. Inside a palace they find a long hall of figures sitting perfectly still: kings and queens, and down the line their faces grow crueller. The last of them is a woman, taller than any of the others, and beautiful.",
+      "claim_ids": [
+        "C03",
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "img_charn_city",
+          "kind": "illustration",
+          "prompt": "Desolate, eerie, non-graphic. A vast ruined city of dark red stone, towers and bridges silent and empty, under a huge dim red sun low in a dark sky, no living thing anywhere, dust on the wind. No text.",
+          "motion": "pan_right"
+        },
+        {
+          "id": "img_figure_hall",
+          "kind": "illustration",
+          "prompt": "Atmospheric, eerie, non-graphic. A long dim hall lined on both sides with richly robed seated figures of ancient kings and queens frozen perfectly still like waxworks, their faces growing harder and crueller further down the line, red light from tall windows, no one moving. No text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "narration": "In the middle of the hall stands a small golden bell, with a hammer and a rhyme that dares the visitor to strike it. Polly says no. Digory strikes it anyway. The note grows louder and louder, and the last figure opens her eyes.",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "img_bell_strike",
+          "kind": "illustration",
+          "prompt": "Tense, atmospheric, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches strikes a small golden bell hanging from a little golden arch with a tiny golden hammer, while a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress reaches out to stop him, in a vast dim hall lit by red light, dust trembling in the air. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_queen_wakes",
+          "kind": "illustration",
+          "prompt": "Atmospheric, ominous, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown rises from a high stone throne at the end of a long dim hall, eyes open and blazing, cracks running up the stone pillars, dust falling, deep red light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "She is Jadis, the last queen of Charn. Proudly, she tells them how her world ended. She fought a war against her own sister, and when she was losing, she spoke the Deplorable Word: a secret spell that ended every living thing in Charn except herself. Then she put herself to sleep and waited for someone to ring the bell.",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_word_spoken",
+          "kind": "illustration",
+          "prompt": "Dark, majestic, non-violent, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands alone on a high palace terrace above a vast dark red city, one hand raised, as a wave of dull grey silence spreads outward across the empty streets under a dim red sun; no people visible below. No text.",
+          "motion": "zoom_out"
+        },
+        {
+          "kind": "reuse",
+          "of": "img_charn_city",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "She sees nothing wrong in it. As the narrator puts it, witches like her aren't interested in people unless they can use them.",
+      "claim_ids": [
+        "C35"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_queen_wakes",
+          "motion": "zoom_to:0.5,0.3,0.6"
+        }
+      ]
+    }
+  ]
+}

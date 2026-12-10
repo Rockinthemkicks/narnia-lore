@@ -1,0 +1,112 @@
+{
+  "chapter_id": "ch07",
+  "summary": "The Deep Magic: the thaw, the traitor's claim, the Stone Table, the deeper magic, her end.",
+  "segments": [
+    {
+      "narration": "But with the lion on the move, her magic weakens. Father Christmas, kept out for a century, gets back into the land, and the snow begins to melt under her sledge, and soon she has to abandon it and go on foot.",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_thaw",
+          "kind": "illustration",
+          "prompt": "Hopeful, fresh, non-graphic. A snowy forest in the first moment of thaw, water dripping from branches, patches of green grass and crocuses appearing through melting snow, a small stream breaking free of ice, golden sunlight. No people. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_sledge_stuck",
+          "kind": "illustration",
+          "prompt": "Tense, comic, non-graphic. An empty ornate sledge stuck in mud and slush in a thawing forest, its runners sunk in the wet ground, melting snow all around, birds singing in the branches. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "But she still holds one card: the law. Under the Deep Magic from the Dawn of Time, she says, every traitor belongs to her. Edmund betrayed his family. His life is hers.",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_parley",
+          "kind": "illustration",
+          "prompt": "Tense, solemn, non-graphic. On a high hilltop, a very tall, pale queen with a cold, beautiful face and long black hair under a thin silver crown, wrapped in white furs, faces a great golden lion with a deep mane and a kind, solemn face across a short stretch of grass, both utterly still, a crowd of animals and figures watching tensely behind each of them, grey sky. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "The lion agrees privately to take Edmund's place. That night, at the Stone Table, she has him bound and shaved and mocked, and she kills him. She believes she has won everything.",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_stone_table_night",
+          "kind": "illustration",
+          "prompt": "Sombre, still, non-graphic, non-graphic. A great flat slab of grey stone on low stone supports, carved with strange ancient lines, standing on a lonely hilltop under a cold moon, empty, with dark trees around and a few pale stars. No figures. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Many readers see the Stone Table as Lewis's picture of the Crucifixion. Lewis himself rejected the word allegory. He called it a supposal: what might it look like if Christ came to a world like Narnia?",
+      "claim_ids": [
+        "C30"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_stone_table_night",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "And here the Witch's knowledge runs out. She knew the Deep Magic. She didn't know a Deeper Magic, from before the Dawn of Time: that if a willing victim who had committed no treachery died in a traitor's place, death itself would start working backward.",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "img_table_cracked",
+          "kind": "illustration",
+          "prompt": "Wondrous, sunrise, non-graphic. The same great flat slab of grey stone on low supports on a hilltop at sunrise, now cracked clean in two, golden dawn light pouring across it and the grass shining with dew. No figures. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "The lion comes back to life. He breathes on her statues and they wake. Then he leads them into battle.",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "img_statues_wake",
+          "kind": "illustration",
+          "prompt": "Joyful, wondrous, non-graphic. a great golden lion with a deep mane and a kind, solemn face breathes on a grey stone statue of a giant in a castle courtyard, and colour flows back into it like flame, while other statues of animals and creatures around them turn back to life, warm golden light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "In the fight, Edmund breaks her wand. And the lion ends her. The queen who survived the death of a whole world does not survive this.",
+      "claim_ids": [
+        "C22"
+      ],
+      "visuals": [
+        {
+          "id": "img_wand_broken",
+          "kind": "illustration",
+          "prompt": "Dramatic, non-graphic, non-graphic. A long thin golden wand lying broken in two on trampled grass at the edge of a battlefield, sunlight breaking through clouds, a fallen white fur cloak nearby. No figures. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}
