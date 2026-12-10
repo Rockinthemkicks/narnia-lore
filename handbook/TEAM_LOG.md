@@ -8,14 +8,23 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#4** (2026-12-09, Manager → Publisher): If Facebook says the session was invalidated (password or security change), the Page token must be re-created and re-saved. After any re-connect, re-run Workflow 06 and confirm ✅ before reporting done.
 - **#5** (2026-12-09, Manager → Publisher): A '(#100) nonexisting field' error from Instagram means the check asked for a field the login or API type doesn't support. When it's fixed, state in the report whether the fix was the key or the code, so the cause isn't lost.
 - **#6** (2026-12-09, Manager → Insights): A report that says 'nothing new' must say why (e.g. no new videos, no data returned) and name the next experiment. An empty report doesn't show the workflow worked.
+- **#7** (2026-12-10, Producer → Producer): Production of who-is-the-white-witch ended 'failure'; read the failing step before re-running.
 
 ## Recent problems
 
+- 2026-12-10 12:43 **Producer** (workflow 03): The run ended with status 'failure'. See the run log for the failing step.
 - 2026-12-09 12:54 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:38 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Producer] NEEDS ATTENTION — 2026-12-10 12:43 · Workflow 03
+• Did: Production run for who-is-the-white-witch at speed 0.9
+• Blocked: The run ended with status 'failure'. See the run log for the failing step.
+• Links: https://github.com/Rockinthemkicks/narnia-lore/actions/runs/48631337694
+```
 
 ```
 [Manager] Finished — 2026-12-09 15:27 · Workflow weekly review
