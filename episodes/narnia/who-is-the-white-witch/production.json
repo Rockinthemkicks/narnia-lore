@@ -2,10 +2,22 @@
   "mode": "gaming-lore",
   "title": "Who Is the White Witch? Her Full Story, From a Dead World to Narnia's Endless Winter",
   "franchise": "narnia",
-  "games": ["nephew", "lww", "caspian", "silver-chair", "netflix-nephew"],
-  "continuity": ["books", "netflix"],
+  "games": [
+    "nephew",
+    "lww",
+    "caspian",
+    "silver-chair",
+    "netflix-nephew"
+  ],
+  "continuity": [
+    "books",
+    "netflix"
+  ],
   "documentary_format": "deep dive",
-  "target_minutes": [11, 14],
+  "target_minutes": [
+    11,
+    14
+  ],
   "spoiler_level": "full",
   "scope": "One character's full story in book canon: The Magician's Nephew and The Lion, the Witch and the Wardrobe in full (spoilers announced in the first seconds), with light references to Prince Caspian and The Silver Chair. Lewis's own words and sourced scholarship for interpretation. Only Netflix's release date and reported casting for the film; no footage, stills or plot speculation.",
   "thesis": "The queen of the endless winter is the same woman a boy woke in a dead world: Narnia's first evil, and the one it took a sacrifice to undo.",
@@ -23,7 +35,19 @@
     "ch09": "neutral"
   },
   "score": true,
-  "watch_names": ["Jadis", "Charn", "Digory", "Ketterley", "Lilith", "Jinn", "Nikabrik", "Glimfeather", "Rumberger-Yanda", "Gerwig", "Mackey"],
+  "watch_names": [
+    "Jadis",
+    "Charn",
+    "Digory",
+    "Ketterley",
+    "Lilith",
+    "Jinn",
+    "Nikabrik",
+    "Glimfeather",
+    "Rumberger-Yanda",
+    "Gerwig",
+    "Mackey"
+  ],
   "extra_visuals": [
     {
       "id": "thumbnail_bg",
@@ -32,7 +56,11 @@
   ],
   "thumbnail": {
     "bg": "thumbnail_bg",
-    "lines": ["WHO IS THE", "WHITE WITCH?"],
+    "lines": [
+      "WHO IS THE",
+      "WHITE WITCH?"
+    ],
     "tag": "BEFORE THE MOVIE · BOOK SPOILERS"
-  }
+  },
+  "youtube_id": "kX3tYfPCwKQ"
 }
