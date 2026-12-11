@@ -23,6 +23,17 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-11 11:03 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ Beyond the Lamppost (@beyondthelamppostmedia)
+   – facebook: ✅ Page "Beyond the Lamppost"
+   – instagram: ✅ @beyondthelamppostmedia
+   – tiktok: ✅ "Beyond the Lamppost" (display name)
+• Blocked: nothing
+```
+
+```
 [Claude · Manager] Finished — 2026-12-10 13:03 · Workflow 02
 • Did: Weekly scout; built episode 2 who-is-the-white-witch (question-title experiment), free checks and independent fact check passed, approvals recorded; produce run 48633298700 spent $1.73 on 28/39 narration clips
 • Next: Re-run Produce an episode for who-is-the-white-witch once ElevenLabs credits are added
