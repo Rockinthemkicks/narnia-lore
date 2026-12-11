@@ -24,6 +24,19 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Producer] Finished — 2026-12-11 16:12 · Workflow 03
+• Did:
+   – Production run for who-is-the-white-witch at speed 0.9
+   – Uploaded as private
+• Key findings: Spent $0.95 this run; video 11.5 min; QC passed
+• Next: Owner reviews the private upload in YouTube Studio
+• Blocked: nothing
+• Links:
+   – https://studio.youtube.com/video/kX3tYfPCwKQ/edit
+   – https://github.com/Rockinthemkicks/narnia-lore/actions/runs/48893173288
+```
+
+```
 [Producer] NEEDS ATTENTION — 2026-12-11 14:24 · Workflow 03
 • Did: Production run for who-is-the-white-witch at speed 0.9
 • Blocked: The run ended with status 'failure'. See the run log for the failing step.
