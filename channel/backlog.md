@@ -75,3 +75,14 @@ Ranked ideas (demand · fit · timing · competition):
 
 ## Done
 - 2026-12-07: The Magician's Nephew Explained: How Narnia Began (Before the Movie), 13.0 min, $5.26, uploaded private as https://youtu.be/kvWOZMpYhwU (experiment: 20-25 s cold open).
+
+## Research leads from Grok, 2026-12-11 (owner-shared; verify before use)
+
+Grok sampled ~1,500 Narnia YouTube results: English book-lore explainers are still small (a 62-min full story at 87k
+views; "Did Queen Susan go to hell?" at 55k), so book-canon deep dives have room. Topics it found under-covered:
+- **Where the lamppost came from** (The Magician's Nephew): no dedicated explainer found; this is the channel's name.
+- **Charn and the Deplorable Word**: the only dedicated video found is in Spanish (42k views).
+- **Aslan sings Narnia into being**: no English explainer found; pairs with the film's music (reported).
+- **Digory's dying mother and Lewis's own childhood grief**: barely covered; Gerwig mentions it in publicity (reported).
+- **The Problem of Susan**: only small channels (~55k views); matches the 10.2x outlier above.
+Release dates re-checked 2026-12-12 against several outlets: IMAX previews Feb 10, theaters Feb 12, Netflix Apr 2, 2027.
