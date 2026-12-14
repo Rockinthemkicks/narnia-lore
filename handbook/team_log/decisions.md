@@ -16,3 +16,9 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - APPROVED (2026-12-09, owner): Workflow 01 doc: add a step that a 'nothing new' run must state the reason in the report.
 
 ### 2026-12-09 — owner approved all 4 proposals above; Claude implemented them (see workflow docs' Improvement notes).
+
+### 2026-12-14 10:59 — proposed by the Manager (waiting for the owner)
+- PROPOSED: Workflow 03 / code (`handbook.kit run` wrapper or produce workflow): on failure, the report must include the name of the failing step and the cost spent in that run, instead of the generic 'ended with status failure' message.
+- PROPOSED: Workflow 03 doc: add a pre-flight step that checks remaining ElevenLabs credits against the script's character count before the budget gate passes. This is an extra safety check and does not skip any approval step. Add a dated Improvement note.
+- PROPOSED: Workflow 07 doc: add a troubleshooting row for Facebook '(#10) pages_read_user_content / Page Public Content Access' (permission or app-feature needed on the Meta app, not a token problem). Also state that unreadable metrics are reported as 'unknown', never 0.
+- PROPOSED: Workflow 07 / code (`social/insights.py`): when Facebook insights fail, mark the run NEEDS ATTENTION rather than 'Finished', so a blocked data source is not missed in the standup.
