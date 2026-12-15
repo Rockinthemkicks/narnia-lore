@@ -1,12 +1,12 @@
 # Channel playbook (written by the agent)
 
-Updated 2026-12-08. The agent reads this before planning each episode.
+Updated 2026-12-15. The agent reads this before planning each episode.
 
 ## Scorecard
 
 | Video | Age (days) | Views | Avg % viewed | Still watching at 0:30 | CTR | Subs | Top traffic |
 |---|---|---|---|---|---|---|---|
-| The Magician's Nephew Explained: How Narnia Began (Before th | 1 | 3 | – | – | – | – | - |
+| The Magician's Nephew Explained: How Narnia Began (Before th | 8 | 10 | 31.269999999999996% | – | – | 0 | YT_SEARCH |
 
 ## Where viewers leave
 
@@ -18,7 +18,7 @@ The steepest drops in each retention curve, with the line being narrated (times 
 
 ## Next experiment (change one thing per video)
 
-- Opening length: try a 20-25 s cold open (straight into the first story) vs the 35-40 s hook
+- Title: a question ('What happened to...?') vs a statement ('The dark history of...')
 
 ## Trend scout
 
@@ -26,20 +26,20 @@ Recent niche videos beating their channel's usual views (outlier = views ÷ the 
 
 | Outlier | Views/day | Title | Channel (subs) |
 |---|---|---|---|
-| 10.2× | 2,871 | [Susan Pevensie Was Left Out of Narnia's Ending. Lewis Never Closed the](https://youtu.be/kZmJsjTPc2I) | Second Watch (64) |
-| 8.8× | 40,506 | [The ENTIRE Story of Final Fantasy VII Explained](https://youtu.be/kSdssggOhbg) | pixel dood (2,710) |
-| 7.5× | 12,910 | [POV: You Are Every Rank of the Skaven Hierarchy Skavenslave to Horned ](https://youtu.be/VpTEUZFjV54) | Grim DarKade (335) |
-| 4.9× | 1,227 | [REACTING to "Every Warhammer Fantasy Faction Explained" by PancreasNoW](https://youtu.be/edgZ4wECsrs) | J Bro Also Draws (11,800) |
-| 4.6× | 5,905 | [Liam Neeson STUNNED By Netflix's WOKE Aslan — Narnia Fans Are FURIOUS!](https://youtu.be/09qWpSmQ5C0) | CineWire (20,900) |
-| 4.6× | 4,705 | [Novo BOX DE NÁRNIA: Vale R$ 400? Analisei as novas edições de capa dur](https://youtu.be/CpR9phOaAeQ) | Dom Create | design de capas de livros (5,510) |
-| 4.1× | 1,587 | [Bate-papo sobre C. S. Lewis: minha coleção e dicas de por onde começar](https://youtu.be/rP90XJwYKXo) | Sthefane Boecker (3,480) |
-| 3.5× | 6,920 | [Ghalti Se Yeh Bachi Jaadui Duniya Narnia Main Ponch Gai ( The Chronicl](https://youtu.be/-tsRtdEt7X8) | Movie Muhib (1,610) |
-| 3.2× | 97,228 | [The Emperor’s Return To Warhammer: New 40K Lore & “Star Child” Explain](https://youtu.be/pd3oV3rLV80) | Lore Horse (22,600) |
-| 3.2× | 13,110 | [마녀3 떡밥 미쳤다ㄷㄷ🔥 박훈정이 처음 그린 원래 설계도와 폭군 세계관 합류설부터, 넷플릭스 나니아·비키퍼 2·블레이드 러너 ](https://youtu.be/mDgqTVjiaGs) | 울트라무비 (357) |
-| 3.0× | 955 | [Greta Gerwig's Narnia - Over Before it Began](https://youtu.be/SIEDxmWIrmY) | The Hollywood Heckler (82) |
-| 2.6× | 9,898 | [The Fascinating & Untold Stories of C.S. Lewis with Dr. Jerry Root](https://youtu.be/o5ydAJT4nsg) | Cross Examined (981,000) |
-| 2.6× | 3,460 | [The Oxford Life of C.S. Lewis: Student, Soldier, Fellow, Author & Broa](https://youtu.be/eiAJ60S6QSU) | Rob's Oxford (2,230) |
-| 2.6× | 1,770 | ["ODYSSEY"[2nd Video] Movie Explained in Manipuri |Action/Adventure Fan](https://youtu.be/1nwo1SlChhU) | Movie Story Manipur (1,540) |
-| 2.4× | 2,474 | [The Narnia Movies Keep Fighting the Wrong Battle](https://youtu.be/tWg08MPQ1A4) | Chris Kola (3,440) |
+| 9.2× | 30,532 | [The ENTIRE Story of Final Fantasy VII Explained](https://youtu.be/kSdssggOhbg) | pixel dood (3,970) |
+| 8.2× | 1,564 | [My Beautiful Dark Twisted Fantasy Explained 16 Years Later](https://youtu.be/eeuamqX611U) | Pastel Purist  (4,530) |
+| 7.9× | 2,942 | [The Oxford Life of C.S. Lewis: Student, Soldier, Fellow, Author](https://youtu.be/eiAJ60S6QSU) | Rob's Oxford (2,450) |
+| 5.2× | 2,283 | [Novo BOX DE NÁRNIA: Vale R$ 400? Analisei as novas edições de capa dur](https://youtu.be/CpR9phOaAeQ) | Dom Create | design de capas de livros (5,530) |
+| 4.6× | 4,100 | [FF7 Revelation TGA Trailer: Why Kadaj & Zack Aren't Time Travel (Lore ](https://youtu.be/0AFEDKJrYuQ) | Direct Gaming (8,960) |
+| 3.6× | 17,321 | [Mayan Movie Explained | Parakaya Pravesham | Jayasurya | Mayan Chapter](https://youtu.be/cVtnM8898pA) | The Pirate Explains (19,100) |
+| 3.5× | 4,921 | [பஞ்ச பூதங்களின் சக்திக்கு சொந்தக்காரர்கள் ! | Fantasy Series Tamil | @](https://youtu.be/KTXua3clEGY) | JB Dudes Tamil (85,700) |
+| 3.3× | 4,168 | [Did Susan Pevensie Go to Hell? What C.S. Lewis’s Letters Reveal](https://youtu.be/XtDxNTzJWCE) | Second Watch (233) |
+| 2.8× | 7,531 | [Final Fantasy X Explained: Was Tidus Ever Real?](https://youtu.be/c6Gbf-1UCZo) | Stick Games Lore (354) |
+| 2.8× | 1,038 | [The Narnia Movies Keep Fighting the Wrong Battle](https://youtu.be/tWg08MPQ1A4) | Chris Kola (3,500) |
+| 2.1× | 631 | [REACTING to Thanquol Lore by PancreasNoWork | Total War/ Warhammer Fan](https://youtu.be/LXjb7SoVmxY) | J Bro Also Draws (12,400) |
+| 2.0× | 4,064 | [Final Fantasy VII Rebirth: The Ending Finally Makes Sense](https://youtu.be/ozCNxg-JY-o) | Stick Games Lore (354) |
+| 1.8× | 1,974 | [Behemoths - Final Fantasy's King of Beasts | The COMPLETE Evolution Ex](https://youtu.be/htOevNBK5I4) | Fiendpedia (354) |
+| 1.8× | 1,697 | [CHAOS DWARFS EXPLAINED | Fantasy Fireside](https://youtu.be/jBirE37gcVc) | Lorecrimes (31,700) |
+| 1.7× | 17,730 | [What Happened After FF7? Advent Children + Dirge Explained](https://youtu.be/8FnKaog3FEo) | Stick Games Lore (354) |
 
-Recurring words in the outliers: lewis, fantasy, warhammer.
+Recurring words in the outliers: fantasy, final, vii, lewis, ff7.

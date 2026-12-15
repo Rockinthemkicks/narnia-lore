@@ -4,18 +4,18 @@
    "id": "kvWOZMpYhwU",
    "title": "The Magician's Nephew Explained: How Narnia Began (Before the Movie)",
    "published": "2026-12-07",
-   "age_days": 1,
+   "age_days": 8,
    "minutes": 13.03,
    "production": "magicians-nephew-explained",
-   "views": 3,
-   "avg_view_pct": null,
-   "avg_view_min": 0.0,
+   "views": 10,
+   "avg_view_pct": 31.269999999999996,
+   "avg_view_min": 4.07,
    "retention_30s": null,
    "ctr_pct": null,
    "impressions": null,
-   "subs": null,
-   "likes": null,
-   "top_traffic": "-",
+   "subs": 0,
+   "likes": 0,
+   "top_traffic": "YT_SEARCH",
    "features": {
     "words": 1801,
     "opening_words": 50,
@@ -38,7 +38,7 @@
  "lessons": [],
  "enough_data": false,
  "next_experiment": {
-  "key": "opening_seconds",
-  "description": "Opening length: try a 20-25 s cold open (straight into the first story) vs the 35-40 s hook"
+  "key": "title_pattern",
+  "description": "Title: a question ('What happened to...?') vs a statement ('The dark history of...')"
  }
 }
