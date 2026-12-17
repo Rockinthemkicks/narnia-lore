@@ -29,6 +29,19 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Producer] Finished — 2026-12-17 13:16 · Workflow 03
+• Did:
+   – Production run for true-story-magicians-nephew at speed 0.9
+   – Uploaded as private
+• Key findings: Spent $3.98 this run; video 9.1 min; QC passed
+• Next: Owner reviews the private upload in YouTube Studio
+• Blocked: nothing
+• Links:
+   – https://studio.youtube.com/video/peOTSqUqO44/edit
+   – https://github.com/Rockinthemkicks/narnia-lore/actions/runs/50142201440
+```
+
+```
 [Producer] NEEDS ATTENTION — 2026-12-17 12:46 · Workflow 03
 • Did: Production run for true-story-magicians-nephew at speed 0.9
 • Blocked: The run ended with status 'failure'. See the run log for the failing step.
