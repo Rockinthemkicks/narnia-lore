@@ -11,3 +11,9 @@ The last agent to work here leaves notes for the next one: what it did, what's h
 - Produce run 48633298700 stopped at narration 29/39: ElevenLabs "quota_exceeded" (10,000-credit plan, 5 left). Nothing to fix in the repo; the owner needs to add ElevenLabs credits (or wait for the monthly reset). Then dispatch "Produce an episode" again (episode=who-is-the-white-witch, speed 0.9, upload private, RUN); the 28 paid clips restore from the cache.
 - Watch out: `preview` writes out/ paths into assets/provenance.json; reset it to `{"assets": []}` before committing or the storyboard check fails in Actions.
 - Next: finish episode 2; next topic candidates in channel/backlog.md (Susan, reading order).
+
+## 2026-12-17 — Claude · Manager (weekly run)
+- Built and produced episode 3 `true-story-magicians-nephew` (statement-title experiment), private upload peOTSqUqO44. Independent fact check applied.
+- Run 50142109011 failed at "Episode exists" because it was dispatched before the episode commit was pushed ($0 spent); run 50142201440 succeeded ($3.98).
+- Watch out: pytest rewrites `reference/episodes/gaming/vice-city-60s-test/assets/provenance.json`; restore it, or `git pull --rebase` refuses. Chapter cards print the look's label, so use `neutral` for real-life chapters and set `look` per visual.
+- Next: topic candidates in channel/backlog.md (the lamp-post's origin first).

@@ -1,12 +1,14 @@
 # Current state — Beyond the Lamppost (Narnia lore)
 
-Updated 2026-12-10. Agents update this after significant work.
+Updated 2026-12-17. Agents update this after significant work.
 
 - Channel: Beyond the Lamppost (@beyondthelamppostmedia), on a different Google account from the owner's main one.
 - Narrator: ElevenLabs voice H538pP1BbhodCGiYVMKD. Storybook look.
 - Episode 1: magicians-nephew-explained, uploaded private 2026-12-07 (https://youtu.be/kvWOZMpYhwU), $5.26.
-- Episode 2: who-is-the-white-witch, research/outline/script approved 2026-12-10; production stopped at narration 29/39 because the ElevenLabs account ran out of credits (quota 10,000; 5 left). 28 narration clips are paid ($1.73) and cached; re-run the produce workflow once credits are added (about $3 more expected).
-- Spend this month (Dec 2026): $6.99 of $30.
-- Experiments: opening length (ep1 cold open vs ep2 standard hook, both arms made); title pattern (ep2 question title). channel/agent_state.json tracks them.
+- Episode 2: who-is-the-white-witch, uploaded private 2026-12-11 (https://youtu.be/kX3tYfPCwKQ).
+- Episode 3: true-story-magicians-nephew, uploaded private 2026-12-17 (https://youtu.be/peOTSqUqO44), 9.1 min, $3.98, automatic QC passed. The finished pictures were not viewed by the agent (artifact download blocked in its session).
+- Custom thumbnails fail on upload (403, seen on episodes 2 and 3): the channel probably needs phone verification (owner). Until then they are set by hand; the thumbnail is in the run's artifact.
+- Spend this month (Dec 2026): $14.01 of $30 by the budget gate (episode 3 included).
+- Experiments: opening length (ep1 vs ep2) and title pattern (ep2 question vs ep3 statement) both have their two arms; no conclusions until 5+ videos have data. channel/agent_state.json tracks them.
 - Profile image, banner and bios made (TikTok and Instagram planned).
 - Agent Handbook and team log added 2026-12-07.

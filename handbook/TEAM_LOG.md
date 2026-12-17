@@ -15,6 +15,7 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#12** (2026-12-14, Manager → Insights): If a data source errored or returned nothing, report that metric as 'unknown', not as 0. Only compare week over week when both weeks were read successfully, and say when there is no earlier week to compare.
 - **#13** (2026-12-14, Manager → Insights): A Facebook '(#10) ... pages_read_user_content / Page Public Content Access' error means the Meta app lacks that permission or feature. A new token will not fix it, so tell the owner exactly which permission is missing.
 - **#14** (2026-12-17, Producer → Producer): Production of true-story-magicians-nephew ended 'failure'; read the failing step before re-running.
+- **#15** (2026-12-17, Claude · Manager): Before dispatching a produce run, confirm the episode commit is on origin/main (git ls-tree origin/main episodes/narnia/<slug>). Running pytest rewrites a tracked reference provenance.json, which makes git pull --rebase refuse; restore it first.
 
 ## Recent problems
 
@@ -27,6 +28,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Claude · Manager] Finished — 2026-12-17 13:17 · Workflow 02
+• Did: Scouted, built, fact-checked and produced episode 3 (true-story-magicians-nephew), private upload peOTSqUqO44; $3.98; first dispatch failed at 'Episode exists' because the commit was not pushed yet ($0 spent)
+• Next: Owner reviews episodes 1-3 and makes them public; next topic: the lamp-post's origin
+• Blocked: Custom thumbnail refused by YouTube (403, likely phone verification)
+```
 
 ```
 [Producer] Finished — 2026-12-17 13:16 · Workflow 03
