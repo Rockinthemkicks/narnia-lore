@@ -14,9 +14,11 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#11** (2026-12-14, Manager → Producer): Before dispatching a produce run, confirm that ElevenLabs credits cover the full script (about 8,000 characters for 11-13 min). A run that stops mid-narration (28 of 39 clips on 12-10) has already spent money and wastes budget.
 - **#12** (2026-12-14, Manager → Insights): If a data source errored or returned nothing, report that metric as 'unknown', not as 0. Only compare week over week when both weeks were read successfully, and say when there is no earlier week to compare.
 - **#13** (2026-12-14, Manager → Insights): A Facebook '(#10) ... pages_read_user_content / Page Public Content Access' error means the Meta app lacks that permission or feature. A new token will not fix it, so tell the owner exactly which permission is missing.
+- **#14** (2026-12-17, Producer → Producer): Production of true-story-magicians-nephew ended 'failure'; read the failing step before re-running.
 
 ## Recent problems
 
+- 2026-12-17 12:46 **Producer** (workflow 03): The run ended with status 'failure'. See the run log for the failing step.
 - 2026-12-11 14:24 **Producer** (workflow 03): The run ended with status 'failure'. See the run log for the failing step.
 - 2026-12-10 12:56 **Producer** (workflow 03): The run ended with status 'failure'. See the run log for the failing step.
 - 2026-12-10 12:43 **Producer** (workflow 03): The run ended with status 'failure'. See the run log for the failing step.
@@ -25,6 +27,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Producer] NEEDS ATTENTION — 2026-12-17 12:46 · Workflow 03
+• Did: Production run for true-story-magicians-nephew at speed 0.9
+• Blocked: The run ended with status 'failure'. See the run log for the failing step.
+• Links: https://github.com/Rockinthemkicks/narnia-lore/actions/runs/50142109011
+```
 
 ```
 [Publisher] Finished — 2026-12-15 05:05 · Workflow 06
