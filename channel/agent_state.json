@@ -1,7 +1,8 @@
 {
   "notes": "experiments_done = experiments with both arms produced (results read from analytics once 5+ videos have data). Written by the agent.",
   "experiments_done": [
-    "opening_seconds"
+    "opening_seconds",
+    "title_pattern"
   ],
   "experiments_log": [
     {
@@ -21,6 +22,12 @@
       "episode": "who-is-the-white-witch",
       "arm": "question title",
       "date": "2026-12-10"
+    },
+    {
+      "key": "title_pattern",
+      "episode": "true-story-magicians-nephew",
+      "arm": "statement title",
+      "date": "2026-12-17"
     }
   ]
 }

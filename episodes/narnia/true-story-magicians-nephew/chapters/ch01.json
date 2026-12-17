@@ -1,0 +1,46 @@
+{
+  "chapter_id": "ch01",
+  "summary": "Story-led hook, 30-40 s, with the spoiler warning.",
+  "segments": [
+    {
+      "narration": "A boy sits beside his mother's bed. She's dying, and the doctors can't help. But he has brought her an apple from another world. She eats it. And she gets well.",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "img_bedside_apple",
+          "kind": "illustration",
+          "prompt": "Tender, hushed, hopeful, non-graphic. In a dim Edwardian bedroom, a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches sits beside a bed holding out a softly glowing silver apple to a frail, gentle woman resting on white pillows, the apple's light filling the room. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "That's how The Magician's Nephew ends. In real life, there was no apple. C.S. Lewis was nine years old when his own mother died.",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "img_boy_corridor",
+          "kind": "illustration",
+          "prompt": "Quiet, lonely, non-graphic. a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches stands alone, seen from behind, in a long dark upstairs corridor of a large Edwardian house, a thin line of light under a closed bedroom door at the far end. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "This is the true story behind the book. Full spoilers for The Magician's Nephew.",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_bedside_apple",
+          "motion": "zoom_to:0.6,0.5,0.6"
+        }
+      ]
+    }
+  ]
+}

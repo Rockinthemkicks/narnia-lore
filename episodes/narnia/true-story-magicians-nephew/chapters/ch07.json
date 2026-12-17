@@ -1,0 +1,71 @@
+{
+  "chapter_id": "ch07",
+  "summary": "Healing, the tree, the wardrobe, evacuees.",
+  "segments": [
+    {
+      "narration": "So Digory goes home, peels the apple, and feeds it to his mother piece by piece. She falls into a real sleep. Within weeks, she's well.",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_mother_sleeps",
+          "kind": "illustration",
+          "prompt": "Peaceful, hopeful, non-graphic. A gentle woman sleeps with a faint smile in a bright Edwardian bedroom, curtains stirring at an open window, a curl of silver apple peel glowing softly on a plate by the bed. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "He buries the core in the garden, and it grows into a tree. Years later a storm brings that tree down. Digory won't see it burned. He has some of the wood made into a wardrobe.",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "img_tree_storm",
+          "kind": "illustration",
+          "prompt": "Dramatic, windswept, non-graphic. A large old apple tree lies blown down in a back garden between tall London houses the morning after a storm, leaves scattered, a middle-aged man in a tweed coat resting his hand on its trunk, seen from behind. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_book_wardrobe",
+          "kind": "illustration",
+          "prompt": "Mysterious, quiet, non-graphic. A tall, plain wooden wardrobe stands alone in an empty room of an old country house, its door open a crack, a faint cold light and a few snowflakes drifting out. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "It's the wardrobe. The one four children will find, when they're sent away from London in the war. Think about what that means. The doorway into Narnia grew from the apple that saved his mother.",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_book_wardrobe",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "Lewis had his own carved wardrobe, full of stories. And when war came in 1939, he opened his own home near Oxford to evacuated children. Digory, all grown up, is the professor who does the same.",
+      "claim_ids": [
+        "C05",
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_evacuees",
+          "kind": "illustration",
+          "prompt": "Wartime, gentle, non-graphic. Four children in 1940s coats with small suitcases and paper luggage labels walk up the drive of an old English country house, autumn trees, an elderly man with a lantern waiting at the door. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    }
+  ]
+}

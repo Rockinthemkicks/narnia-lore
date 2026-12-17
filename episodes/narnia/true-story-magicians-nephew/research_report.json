@@ -1,0 +1,82 @@
+{
+  "errors": [],
+  "warnings": [
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Book chapter locators were not re-read against a printed copy this run; the owner may spot-check against her own copy."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "The name Flora (C30) comes from the official synopsis as printed by People, SciFiNow and NarniaWeb; Netflix's Tudum page lists the cast without roles. The script says 'the film's published synopsis' and that no explanation was found."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Independent fact check (separate agent, 2026-12-17) applied: wording moved away from the novel in ch. 15 and ch. 12, the 1949-1954 writing history and several attributions tightened. The order of Wynyard closing and the headmaster being certified insane rests on one source."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "C26 (Atlantis) and C27 are interpretation and are worded that way."
+    }
+  ],
+  "passed": true,
+  "structurally_valid": true,
+  "factually_verified": false,
+  "readiness": {
+    "C01": "corroborated",
+    "C02": "corroborated",
+    "C03": "corroborated",
+    "C04": "corroborated",
+    "C05": "corroborated",
+    "C06": "matched",
+    "C07": "matched",
+    "C08": "matched",
+    "C09": "corroborated",
+    "C10": "matched",
+    "C11": "matched",
+    "C12": "matched",
+    "C13": "matched",
+    "C14": "matched",
+    "C15": "matched",
+    "C16": "matched",
+    "C17": "matched",
+    "C18": "matched",
+    "C19": "corroborated",
+    "C20": "corroborated",
+    "C21": "corroborated",
+    "C22": "matched",
+    "C23": "matched",
+    "C24": "matched",
+    "C25": "matched",
+    "C26": "corroborated",
+    "C27": "corroborated",
+    "C28": "matched",
+    "C29": "matched",
+    "C30": "corroborated",
+    "C31": "corroborated"
+  },
+  "readiness_counts": {
+    "verified": 0,
+    "corroborated": 13,
+    "matched": 18,
+    "unsupported": 0,
+    "disputed": 0
+  },
+  "escalate": [],
+  "stats": {
+    "sources": 23,
+    "claims": 31,
+    "confirmed_canon": 9,
+    "interpretation": 4,
+    "fan_theory": 0,
+    "speculation": 0,
+    "real_world_fact": 18
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "status": "Agent outline 2026-12-17 (standing owner authorization)",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Opening",
+      "purpose": "Story-led hook, 30-40 s, with the spoiler warning.",
+      "target_words": 69,
+      "claim_ids": [
+        "C01",
+        "C02"
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "The House in Belfast",
+      "purpose": "Little Lea, Flora, the real wardrobe.",
+      "target_words": 118,
+      "claim_ids": [
+        "C04",
+        "C03",
+        "C05"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "The Summer of 1908",
+      "purpose": "Flora's illness and death, the prayers, the ferry.",
+      "target_words": 153,
+      "claim_ids": [
+        "C06",
+        "C07",
+        "C02",
+        "C08",
+        "C09",
+        "C10",
+        "C11"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "A Boy Who Has Been Crying",
+      "purpose": "Digory's situation and the land of youth.",
+      "target_words": 109,
+      "claim_ids": [
+        "C12",
+        "C13"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "The Lion's Tears",
+      "purpose": "The request, the tears, no promise.",
+      "target_words": 114,
+      "claim_ids": [
+        "C14",
+        "C15"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "Two Apples",
+      "purpose": "The temptation, the refusal, the stolen apple versus the gift.",
+      "target_words": 176,
+      "claim_ids": [
+        "C16",
+        "C24",
+        "C07",
+        "C17",
+        "C18"
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "The Wardrobe",
+      "purpose": "Healing, the tree, the wardrobe, evacuees.",
+      "target_words": 133,
+      "claim_ids": [
+        "C01",
+        "C19",
+        "C05",
+        "C20"
+      ]
+    },
+    {
+      "id": "ch08",
+      "title": "Was Digory Really Lewis?",
+      "purpose": "Writing history, 1955, biographers, Lewis's own caution, Atlantis.",
+      "target_words": 186,
+      "claim_ids": [
+        "C21",
+        "C22",
+        "C11",
+        "C23",
+        "C26",
+        "C25",
+        "C27"
+      ]
+    },
+    {
+      "id": "ch09",
+      "title": "Going Hence",
+      "purpose": "Joy, the calendar and the gravestone, the film, the close.",
+      "target_words": 172,
+      "claim_ids": [
+        "C28",
+        "C29",
+        "C30",
+        "C31",
+        "C02",
+        "C07",
+        "C27"
+      ]
+    }
+  ]
+}

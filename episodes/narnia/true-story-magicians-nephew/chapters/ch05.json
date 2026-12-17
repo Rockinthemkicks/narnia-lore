@@ -1,0 +1,64 @@
+{
+  "chapter_id": "ch05",
+  "summary": "The request, the tears, no promise.",
+  "segments": [
+    {
+      "narration": "When he meets the great lion who has sung Narnia into being, Digory asks for the one thing he wants. Please, can you give me something to make my mother well?",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_asks_lion",
+          "kind": "illustration",
+          "prompt": "Awe-filled, tender, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, small and afraid, stands before a great golden lion with a deep mane and a kind, solemn face in a new green valley at dawn, looking down at the lion's great paws. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Until now he's been staring at the lion's great paws. In despair, he looks up. And the lion's eyes are full of tears.",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_lion_tears",
+          "kind": "illustration",
+          "prompt": "Deeply moving, luminous, non-graphic. Close view of a great golden lion with a deep mane and a kind, solemn face, head bent low, great bright tears shining in his golden eyes, dawn light in his mane. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Grief is great, the lion tells him. In a world this new, nobody else has learned that yet.",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_lion_tears",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "Notice what the lion doesn't do. He doesn't promise a cure. He gives Digory a job: travel to a garden far in the west, and bring back an apple to protect Narnia. Digory goes, with no idea whether his mother will live.",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "img_flying_horse",
+          "kind": "illustration",
+          "prompt": "Sweeping, adventurous, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches and a girl with long dark plaits in a blue pinafore dress ride a chestnut winged horse over snowy mountains toward a distant green valley and a blue lake at sunset. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    }
+  ]
+}

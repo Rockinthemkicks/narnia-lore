@@ -1,0 +1,62 @@
+{
+  "mode": "gaming-lore",
+  "title": "The Heartbreaking True Story Behind C.S. Lewis's The Magician's Nephew",
+  "franchise": "narnia",
+  "games": [
+    "nephew",
+    "lww",
+    "netflix-nephew"
+  ],
+  "continuity": [
+    "books",
+    "netflix"
+  ],
+  "documentary_format": "deep dive",
+  "target_minutes": [
+    9,
+    12
+  ],
+  "spoiler_level": "full",
+  "scope": "The real events behind The Magician's Nephew: the death of Lewis's mother in 1908 and how it echoes in Digory's story (full book spoilers, announced in the opening). Biography and memoir for the facts, scholars for interpretation. Film: release date and the published official synopsis only; no footage, stills or plot speculation.",
+  "thesis": "Lewis lost his mother at nine. Decades later he wrote about a boy who gets to save his.",
+  "experiment": "Title: a statement ('The Heartbreaking True Story Behind...') against episode 2's question title (playbook experiment 'title_pattern', second arm, 2026-12-17). The opening stays the standard 30-40 s story-led hook, as in episode 2, so only the title pattern changes.",
+  "description": "C.S. Lewis was nine years old when his mother died. Decades later, in The Magician's Nephew, he wrote about a boy with a dying mother, a lion with tears in his eyes, and an apple from another world. This is the true story behind the book: the house in Belfast, the real carved wardrobe, the summer of 1908, the temptation in the garden, and the line of Shakespeare that followed the family for fifty-five years.\n\nFull spoilers for The Magician's Nephew. It talks about the illness and death of a parent. The books are the canon this channel follows; Greta Gerwig's Netflix film (in theaters February 12, 2027) is its own continuity, and nothing here comes from it beyond its published synopsis and release date. Readings of the story as autobiography are interpretation, and presented that way.",
+  "chapter_looks": {
+    "ch01": "neutral",
+    "ch02": "neutral",
+    "ch03": "neutral",
+    "ch04": "neutral",
+    "ch05": "new_creation",
+    "ch06": "new_creation",
+    "ch07": "new_creation",
+    "ch08": "neutral",
+    "ch09": "new_creation"
+  },
+  "score": true,
+  "watch_names": [
+    "Digory",
+    "Kirke",
+    "Flora",
+    "Duriez",
+    "Dickieson",
+    "Lancelyn",
+    "Davidman",
+    "Atlantean",
+    "Gerwig",
+    "Mabel"
+  ],
+  "extra_visuals": [
+    {
+      "id": "thumbnail_bg",
+      "prompt": "Cinematic, deeply emotional, hopeful, non-graphic. On the right, a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches in close view holds a brightly glowing silver apple in both hands, tears in his eyes, its light on his face; behind him, out of focus, a dim Edwardian bedroom with a bed. Large empty dark area on the left for title text. No text."
+    }
+  ],
+  "thumbnail": {
+    "bg": "thumbnail_bg",
+    "lines": [
+      "HE COULDN'T",
+      "SAVE HER"
+    ],
+    "tag": "THE TRUE STORY · BOOK SPOILERS"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "chapter_id": "ch03",
+  "summary": "Flora's illness and death, the prayers, the ferry.",
+  "segments": [
+    {
+      "narration": "Then, early in 1908, Flora fell ill. It was cancer. That February, surgeons operated on her at home.",
+      "claim_ids": [
+        "C06"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_doctor_bag",
+          "kind": "illustration",
+          "prompt": "Sombre, still, non-graphic. A black leather doctor's bag and a pair of gloves on a hall table of an Edwardian house, a staircase rising into shadow behind, grey winter light through coloured glass in the front door. No people. No text.",
+          "motion": "zoom_in",
+          "look": "winter"
+        }
+      ]
+    },
+    {
+      "narration": "Jack remembered voices, and people coming and going all over the house. He'd been taught that prayers made in faith would be answered. So he tried, by sheer willpower, to believe hard enough that she'd get well.",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "img_boy_prays",
+          "kind": "illustration",
+          "prompt": "Tender, sad, non-graphic. a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches kneels beside his bed at night with folded hands and tightly closed eyes, moonlight from a window across the floor, adult shadows passing in the lit gap of the door. No text.",
+          "motion": "zoom_in",
+          "look": "winter"
+        },
+        {
+          "id": "img_window_night",
+          "kind": "illustration",
+          "prompt": "Lonely, quiet, non-graphic. The outside of a large Edwardian house at night, one upstairs window glowing, bare trees in the wind, a pale moon. No text.",
+          "motion": "zoom_in",
+          "look": "winter"
+        }
+      ]
+    },
+    {
+      "narration": "She died on the twenty-third of August. It was his father's birthday.",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "img_stopped_room",
+          "kind": "illustration",
+          "prompt": "Still, sorrowful, non-graphic. An empty Edwardian drawing room in grey summer light, curtains half drawn, a small wrapped birthday present unopened on a table beside a vase of white flowers. No people. No text.",
+          "motion": "zoom_in",
+          "look": "winter"
+        }
+      ]
+    },
+    {
+      "narration": "Even then, Jack went on hoping for a miracle. He stopped when they took him in to see her.",
+      "claim_ids": [
+        "C08"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_boy_corridor",
+          "motion": "zoom_to:0.5,0.4,0.6",
+          "look": "winter"
+        }
+      ]
+    },
+    {
+      "narration": "About four weeks later, he and his brother were put on a night ferry to England, and to boarding school. He hated it. The school closed in 1910. Its headmaster was later certified insane.",
+      "claim_ids": [
+        "C09",
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "img_night_ferry",
+          "kind": "illustration",
+          "prompt": "Melancholy, windswept, non-graphic. Two Edwardian schoolboys in dark overcoats and caps, seen from behind, stand at the rail of a steam ferry at night with their trunks beside them, the lights of a harbour shrinking behind. No text.",
+          "motion": "pan_left",
+          "look": "winter"
+        }
+      ]
+    },
+    {
+      "narration": "Almost fifty years on, Lewis described what he'd lost. With his mother's death, he said, all settled happiness went out of his life. It was as if a continent had sunk, like Atlantis.",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_atlantis",
+          "kind": "illustration",
+          "prompt": "Dreamlike, vast, melancholy, non-graphic. A sunlit green continent with white towers sinking slowly beneath a calm grey-blue sea, only a few small islands left above the water, soft light through clouds. No text.",
+          "motion": "zoom_out",
+          "look": "winter"
+        }
+      ]
+    }
+  ]
+}

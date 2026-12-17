@@ -1,0 +1,469 @@
+{
+  "visuals": [
+    {
+      "visual_id": "img_bedside_apple",
+      "scene": 1,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Tender, hushed, hopeful, non-graphic. In a dim Edwardian bedroom, a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches sits beside a bed holding out a softly glowing silver apple to a frail, gentle woman resting on white pillows, the apple's light filling the room. No text."
+    },
+    {
+      "visual_id": "img_boy_corridor",
+      "scene": 2,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Quiet, lonely, non-graphic. a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches stands alone, seen from behind, in a long dark upstairs corridor of a large Edwardian house, a thin line of light under a closed bedroom door at the far end. No text."
+    },
+    {
+      "visual_id": "v003",
+      "scene": 3,
+      "chapter": "ch01",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v004",
+      "scene": 4,
+      "chapter": "ch02",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_house",
+      "scene": 4,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Nostalgic, warm, non-graphic. A large new red-brick Edwardian house with tall chimneys and gables on the green edge of a northern city, hills beyond, a horse cart with furniture at the gate, late spring light. No text."
+    },
+    {
+      "visual_id": "img_attic_books",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Cosy, golden, non-graphic. a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches sits cross-legged on the floor of a sunlit attic, surrounded by tall stacks of old books, dust floating in a shaft of light. No text."
+    },
+    {
+      "visual_id": "img_flora_desk",
+      "scene": 6,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Warm, dignified, non-graphic. A kind-faced Edwardian woman with softly pinned-up hair, in a high-collared cream blouse, writes at a desk by a window, geometric drawings and open books around her, morning light. Original invented face. No text."
+    },
+    {
+      "visual_id": "img_real_wardrobe",
+      "scene": 7,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Magical, cosy, non-graphic. A large dark oak wardrobe with hand-carved panels, its door ajar, three children in Edwardian clothes sitting close together on its floor among hanging coats, one of them telling a story with his hands, a single candle-lantern outside. No text."
+    },
+    {
+      "visual_id": "v009",
+      "scene": 8,
+      "chapter": "ch02",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v010",
+      "scene": 9,
+      "chapter": "ch03",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_doctor_bag",
+      "scene": 9,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Sombre, still, non-graphic. A black leather doctor's bag and a pair of gloves on a hall table of an Edwardian house, a staircase rising into shadow behind, grey winter light through coloured glass in the front door. No people. No text."
+    },
+    {
+      "visual_id": "img_boy_prays",
+      "scene": 10,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Tender, sad, non-graphic. a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches kneels beside his bed at night with folded hands and tightly closed eyes, moonlight from a window across the floor, adult shadows passing in the lit gap of the door. No text."
+    },
+    {
+      "visual_id": "img_window_night",
+      "scene": 10,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Lonely, quiet, non-graphic. The outside of a large Edwardian house at night, one upstairs window glowing, bare trees in the wind, a pale moon. No text."
+    },
+    {
+      "visual_id": "img_stopped_room",
+      "scene": 11,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Still, sorrowful, non-graphic. An empty Edwardian drawing room in grey summer light, curtains half drawn, a small wrapped birthday present unopened on a table beside a vase of white flowers. No people. No text."
+    },
+    {
+      "visual_id": "v015",
+      "scene": 12,
+      "chapter": "ch03",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_night_ferry",
+      "scene": 13,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Melancholy, windswept, non-graphic. Two Edwardian schoolboys in dark overcoats and caps, seen from behind, stand at the rail of a steam ferry at night with their trunks beside them, the lights of a harbour shrinking behind. No text."
+    },
+    {
+      "visual_id": "img_atlantis",
+      "scene": 14,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Dreamlike, vast, melancholy, non-graphic. A sunlit green continent with white towers sinking slowly beneath a calm grey-blue sea, only a few small islands left above the water, soft light through clouds. No text."
+    },
+    {
+      "visual_id": "v018",
+      "scene": 15,
+      "chapter": "ch04",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_digory_garden",
+      "scene": 15,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Wistful, quiet, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, his face smudged from crying, looks over a garden wall between tall London row houses on a damp grey summer day, meeting the curious eyes of a girl with long dark plaits in a blue Edwardian pinafore dress. No text."
+    },
+    {
+      "visual_id": "img_sickroom_door",
+      "scene": 16,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Hushed, tense, non-graphic. A narrow staircase in a tall London row house around 1900, a tray with a glass of water and a bowl of grapes outside a closed bedroom door, gaslight low. No people. No text."
+    },
+    {
+      "visual_id": "img_overhears",
+      "scene": 17,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Tense, intimate, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands very still in a dim hallway listening by a half-open door, warm lamplight falling across half his face, two Edwardian ladies talking in silhouette beyond. No text."
+    },
+    {
+      "visual_id": "img_land_youth",
+      "scene": 18,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Wondrous, yearning, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches looks up, and above him, like a daydream in golden mist, floats a far-off green land with shining orchards and silver fruit. No text."
+    },
+    {
+      "visual_id": "v023",
+      "scene": 18,
+      "chapter": "ch04",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v024",
+      "scene": 19,
+      "chapter": "ch05",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_asks_lion",
+      "scene": 19,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Awe-filled, tender, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, small and afraid, stands before a great golden lion with a deep mane and a kind, solemn face in a new green valley at dawn, looking down at the lion's great paws. No text."
+    },
+    {
+      "visual_id": "img_lion_tears",
+      "scene": 20,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Deeply moving, luminous, non-graphic. Close view of a great golden lion with a deep mane and a kind, solemn face, head bent low, great bright tears shining in his golden eyes, dawn light in his mane. No text."
+    },
+    {
+      "visual_id": "v027",
+      "scene": 21,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_flying_horse",
+      "scene": 22,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Sweeping, adventurous, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches and a girl with long dark plaits in a blue pinafore dress ride a chestnut winged horse over snowy mountains toward a distant green valley and a blue lake at sunset. No text."
+    },
+    {
+      "visual_id": "v029",
+      "scene": 23,
+      "chapter": "ch06",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_witch_tempts",
+      "scene": 23,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Tense, emotional, non-graphic. In a walled garden of silver-fruited trees at evening, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown bends close to a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, pointing toward a shining silver apple, her smile cold. No text."
+    },
+    {
+      "visual_id": "img_apple_hand",
+      "scene": 24,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Intimate, conflicted, non-graphic. A child's open hand holding a glowing silver apple, long evening shadows across the grass, a garden wall behind. No text."
+    },
+    {
+      "visual_id": "img_flight_back",
+      "scene": 25,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Sorrowful, beautiful, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches rides a chestnut winged horse at twilight with his head bowed, clutching a small glowing bundle to his chest, dark mountains and the first stars behind. No text."
+    },
+    {
+      "visual_id": "img_tree_night",
+      "scene": 26,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Solemn, luminous, non-graphic. A young silver-leafed tree heavy with glowing apples stands on a riverbank at dusk, a great golden lion and a small boy in silhouette beneath it. No text."
+    },
+    {
+      "visual_id": "img_gift_apple",
+      "scene": 27,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Joyful, radiant, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches reaches up to pick a shining silver apple from a young silver-leafed tree while a great golden lion with a deep mane and a kind, solemn face watches, a crowd of happy animals around them, golden light. No text."
+    },
+    {
+      "visual_id": "v035",
+      "scene": 28,
+      "chapter": "ch07",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_mother_sleeps",
+      "scene": 28,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Peaceful, hopeful, non-graphic. A gentle woman sleeps with a faint smile in a bright Edwardian bedroom, curtains stirring at an open window, a curl of silver apple peel glowing softly on a plate by the bed. No text."
+    },
+    {
+      "visual_id": "img_tree_storm",
+      "scene": 29,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Dramatic, windswept, non-graphic. A large old apple tree lies blown down in a back garden between tall London houses the morning after a storm, leaves scattered, a middle-aged man in a tweed coat resting his hand on its trunk, seen from behind. No text."
+    },
+    {
+      "visual_id": "img_book_wardrobe",
+      "scene": 29,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Mysterious, quiet, non-graphic. A tall, plain wooden wardrobe stands alone in an empty room of an old country house, its door open a crack, a faint cold light and a few snowflakes drifting out. No text."
+    },
+    {
+      "visual_id": "v039",
+      "scene": 30,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_evacuees",
+      "scene": 31,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Wartime, gentle, non-graphic. Four children in 1940s coats with small suitcases and paper luggage labels walk up the drive of an old English country house, autumn trees, an elderly man with a lantern waiting at the door. No text."
+    },
+    {
+      "visual_id": "v041",
+      "scene": 32,
+      "chapter": "ch08",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_writer_desk",
+      "scene": 32,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Warm, thoughtful, non-graphic. A wooden desk in a 1950s Oxford study at night, a dip pen and ink, handwritten pages with crossings-out, a steaming cup of tea, rain on the window, warm lamplight. No people. No text."
+    },
+    {
+      "visual_id": "v043",
+      "scene": 33,
+      "chapter": "ch08",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_atlantis_dust",
+      "scene": 34,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Mysterious, glinting, non-graphic. An ancient small carved box open on a cluttered Victorian desk, fine shimmering dust inside it, two yellow rings and two green rings beside it, lamplight. No text."
+    },
+    {
+      "visual_id": "v045",
+      "scene": 34,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_two_boys",
+      "scene": 35,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Poetic, bittersweet, non-graphic. Two boys stand on either side of a tall old mirror: on one side a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches in a grey rainy room, on the other a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches in golden light holding a silver apple, their hands almost touching the glass. No text."
+    },
+    {
+      "visual_id": "v047",
+      "scene": 36,
+      "chapter": "ch09",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_grief_notebook",
+      "scene": 36,
+      "chapter": "ch09",
+      "kind": "illustration",
+      "prompt": "Sombre, intimate, non-graphic. Plain notebooks on a kitchen table in a quiet old English house at dawn, two chairs, only one cup of tea, pale light through a window. No people. No text."
+    },
+    {
+      "visual_id": "img_calendar",
+      "scene": 37,
+      "chapter": "ch09",
+      "kind": "illustration",
+      "prompt": "Quiet, poignant, non-graphic. An old Edwardian tear-off wall calendar hanging on faded wallpaper beside a window, its writing too soft and faded to read, a single leaf lifting in the breeze, late summer light. No text."
+    },
+    {
+      "visual_id": "img_churchyard",
+      "scene": 38,
+      "chapter": "ch09",
+      "kind": "illustration",
+      "prompt": "Peaceful, autumnal, non-graphic. A flat, weathered grave slab without readable writing in a quiet English village churchyard, fallen leaves, tall trees, soft low sunlight, a small stone church behind. No people. No text."
+    },
+    {
+      "visual_id": "v051",
+      "scene": 39,
+      "chapter": "ch09",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "v052",
+      "scene": 40,
+      "chapter": "ch09",
+      "kind": "reuse"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "passed": true,
+  "open_slots": {},
+  "variety": {
+    "chapters": {
+      "ch01": {
+        "new_pictures": 2,
+        "repeats": 1,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 0
+      },
+      "ch02": {
+        "new_pictures": 4,
+        "repeats": 0,
+        "reframes": 1,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch03": {
+        "new_pictures": 6,
+        "repeats": 1,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      },
+      "ch04": {
+        "new_pictures": 4,
+        "repeats": 1,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      },
+      "ch05": {
+        "new_pictures": 3,
+        "repeats": 0,
+        "reframes": 1,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 0
+      },
+      "ch06": {
+        "new_pictures": 5,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch07": {
+        "new_pictures": 4,
+        "repeats": 0,
+        "reframes": 1,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch08": {
+        "new_pictures": 3,
+        "repeats": 1,
+        "reframes": 0,
+        "graphics": 1,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch09": {
+        "new_pictures": 3,
+        "repeats": 1,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 3
+      }
+    },
+    "totals": {
+      "new_pictures": 34,
+      "repeats": 5,
+      "reframes": 3,
+      "graphics": 1,
+      "cards": 1,
+      "footage": 0,
+      "footage_slots": 0,
+      "generic_pictures": 11
+    },
+    "most_shown": {
+      "img_bedside_apple": 3,
+      "img_boy_corridor": 2,
+      "img_atlantis": 2,
+      "img_overhears": 2,
+      "img_house": 1,
+      "img_attic_books": 1,
+      "img_flora_desk": 1,
+      "img_real_wardrobe": 1
+    },
+    "warnings": []
+  }
+}

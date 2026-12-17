@@ -47,6 +47,24 @@ Ranked ideas (demand · fit · timing · competition):
    outperforming; pairs with the film's publicity.
 5. The Wood between the Worlds and every world we know of — deep cut, pairs with episodes 1-2.
 
+## Weekly scout, 2026-12-17 (agent)
+
+Phase: **pre-release**, 8 weeks out (Netflix Tudum, 15 Dec 2026: theaters Feb 12, 2027, Netflix in April; IMAX previews
+Feb 10 and Netflix Apr 2 per NarniaWeb and People). A second trailer came out on 15 Dec, so interest is peaking; most
+trade headlines are about the lion's voice (a casting argument this channel deliberately avoids). The published official
+synopsis calls Digory's dying mother "Flora", the name of Lewis's own mother (the book says Mabel).
+YouTube: one video with data (10 views, 31% average viewed), far too little for lessons, so outside benchmarks only: a C.S. Lewis
+biography video is the top Narnia-related outlier (7.9x, 2.9k views/day), then a Susan explainer built on Lewis's letters (3.3x).
+Not checked this week: TikTok/X trends and live Reddit threads (no direct access; web search and NarniaWeb comments used).
+
+Ranked ideas (demand · fit · timing · competition):
+1. **The true story behind The Magician's Nephew (Lewis's mother and Digory's)** — biography outlier + new synopsis +
+   under-covered (Grok lead); exact fit. **Made this week (experiment: statement title).**
+2. Where the lamp-post came from — the channel's name, in the new trailer's creation scene, no dedicated explainer found.
+3. Why Susan wasn't at the end — 3.3x now, 10.2x last week; spoils The Last Battle, needs care.
+4. The right order to read Narnia — perennial; best in late January, just before the film.
+5. Charn and the Deplorable Word — only a Spanish video found; overlaps episode 2, so leave a gap.
+
 ## Phase 1 — before the film (now to Feb 2027): set up The Magician's Nephew
 1. ~~The Magician's Nephew explained: how Narnia began~~ (done, see below)
 2. ~~Who is the White Witch? Her full story from her dead world to the hundred-year winter~~ (done, see below)

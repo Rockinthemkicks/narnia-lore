@@ -1,0 +1,83 @@
+{
+  "chapter_id": "ch02",
+  "summary": "Little Lea, Flora, the real wardrobe.",
+  "segments": [
+    {
+      "narration": "Belfast, 1905. A family called Lewis moves into a big new house on the edge of the city. The younger son is six, and he insists that everyone call him Jack.",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_house",
+          "kind": "illustration",
+          "prompt": "Nostalgic, warm, non-graphic. A large new red-brick Edwardian house with tall chimneys and gables on the green edge of a northern city, hills beyond, a horse cart with furniture at the gate, late spring light. No text.",
+          "motion": "pan_right",
+          "look": "golden_age"
+        }
+      ]
+    },
+    {
+      "narration": "He remembered empty, sunlit rooms, indoor silences, and attics he explored alone.",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "img_attic_books",
+          "kind": "illustration",
+          "prompt": "Cosy, golden, non-graphic. a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches sits cross-legged on the floor of a sunlit attic, surrounded by tall stacks of old books, dust floating in a shaft of light. No text.",
+          "motion": "zoom_in",
+          "look": "golden_age"
+        }
+      ]
+    },
+    {
+      "narration": "His mother, Flora, was remarkable. She had taken first-class honours in logic and geometry, at a time when few women had the chance to study them at all.",
+      "claim_ids": [
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "img_flora_desk",
+          "kind": "illustration",
+          "prompt": "Warm, dignified, non-graphic. A kind-faced Edwardian woman with softly pinned-up hair, in a high-collared cream blouse, writes at a desk by a window, geometric drawings and open books around her, morning light. Original invented face. No text.",
+          "motion": "zoom_in",
+          "look": "golden_age"
+        }
+      ]
+    },
+    {
+      "narration": "And in that house stood a great oak wardrobe, carved by Jack's grandfather. His brother and his cousin would climb inside and sit in silence, while Jack told them stories of adventure.",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_real_wardrobe",
+          "kind": "illustration",
+          "prompt": "Magical, cosy, non-graphic. A large dark oak wardrobe with hand-carved panels, its door ajar, three children in Edwardian clothes sitting close together on its floor among hanging coats, one of them telling a story with his hands, a single candle-lantern outside. No text.",
+          "motion": "zoom_in",
+          "look": "golden_age"
+        }
+      ]
+    },
+    {
+      "narration": "You can still see that wardrobe. It's in a museum at Wheaton College, in Illinois.",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_real_wardrobe",
+          "motion": "zoom_to:0.5,0.4,0.6",
+          "look": "golden_age"
+        }
+      ]
+    }
+  ]
+}

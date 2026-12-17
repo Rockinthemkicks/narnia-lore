@@ -1,0 +1,98 @@
+{
+  "chapter_id": "ch09",
+  "summary": "Joy, the calendar and the gravestone, the film, the close.",
+  "segments": [
+    {
+      "narration": "Five years after the book came out, Lewis lost his wife, Joy, to cancer too. He wrote about it, very openly, in A Grief Observed. It was first published under another name.",
+      "claim_ids": [
+        "C28"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_grief_notebook",
+          "kind": "illustration",
+          "prompt": "Sombre, intimate, non-graphic. Plain notebooks on a kitchen table in a quiet old English house at dawn, two chairs, only one cup of tea, pale light through a window. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "And there's one last thing. The family kept a calendar with a line of Shakespeare for each day. On the day Flora died, it was from King Lear: men must endure their going hence.",
+      "claim_ids": [
+        "C29"
+      ],
+      "visuals": [
+        {
+          "id": "img_calendar",
+          "kind": "illustration",
+          "prompt": "Quiet, poignant, non-graphic. An old Edwardian tear-off wall calendar hanging on faded wallpaper beside a window, its writing too soft and faded to read, a single leaf lifting in the breeze, late summer light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Fifty-five years later, when Lewis died, his brother Warren had those same words put on his gravestone.",
+      "claim_ids": [
+        "C29"
+      ],
+      "visuals": [
+        {
+          "id": "img_churchyard",
+          "kind": "illustration",
+          "prompt": "Peaceful, autumnal, non-graphic. A flat, weathered grave slab without readable writing in a quiet English village churchyard, fallen leaves, tall trees, soft low sunlight, a small stone church behind. No people. No text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "The story is about to be told again. Greta Gerwig's Netflix film opens in theaters on February twelfth, 2027. In the book, Digory's mother is called Mabel. In the film's published synopsis, she has a different name: Flora. We haven't found an official explanation. But it's the name of Lewis's own mother.",
+      "claim_ids": [
+        "C30",
+        "C31",
+        "C02"
+      ],
+      "visuals": [
+        {
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "DIGORY'S MOTHER",
+          "lines": [],
+          "rows": [
+            [
+              "IN THE BOOK",
+              "Mabel"
+            ],
+            [
+              "IN THE FILM'S SYNOPSIS",
+              "Flora"
+            ],
+            [
+              "LEWIS'S MOTHER",
+              "Flora"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_mother_sleeps",
+          "note": "Film synopsis as published by People, Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "narration": "A boy once prayed for a miracle, and it didn't come. When he grew up, he wrote one for somebody else. If this story has ever meant something to you, tell us about it in the comments.",
+      "claim_ids": [
+        "C07",
+        "C27"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_bedside_apple",
+          "motion": "zoom_out"
+        }
+      ]
+    }
+  ]
+}

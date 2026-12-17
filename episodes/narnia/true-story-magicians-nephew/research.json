@@ -1,0 +1,1012 @@
+{
+  "topic": "The true story behind The Magician's Nephew: C.S. Lewis, the death of his mother, and the boy who got to save his",
+  "scope": "Book canon: The Magician's Nephew (full spoilers, announced in the opening) and the wardrobe link to The Lion, the Witch and the Wardrobe. Real-world facts from biography and Lewis's memoir. Film: release date and the published official synopsis only.",
+  "research_status": "Agent research 2026-12-17 (standing owner authorization)",
+  "thesis": "Lewis lost his mother at nine. Decades later he wrote about a boy who gets to bring his mother an apple, and refused to make it easy.",
+  "sources": [
+    {
+      "id": "S01",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 1",
+      "locator": "The Magician's Nephew, ch. 1 (The Wrong Door)",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the chapter summaries cited with each claim."
+    },
+    {
+      "id": "S02",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 7",
+      "locator": "The Magician's Nephew, ch. 7 (What Happened at the Front Door)",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the chapter summaries cited with each claim."
+    },
+    {
+      "id": "S03",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 11-12",
+      "locator": "The Magician's Nephew, ch. 11 (Digory and His Uncle Are Both in Trouble) and ch. 12 (Strawberry's Adventure)",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the chapter summaries cited with each claim."
+    },
+    {
+      "id": "S04",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 13-14",
+      "locator": "The Magician's Nephew, ch. 13 (An Unexpected Meeting) and ch. 14 (The Planting of the Tree)",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the chapter summaries cited with each claim."
+    },
+    {
+      "id": "S05",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Magician's Nephew (The Bodley Head, 1955), ch. 15",
+      "locator": "The Magician's Nephew, ch. 15 (The End of This Story and the Beginning of All the Others)",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the chapter summaries cited with each claim."
+    },
+    {
+      "id": "S06",
+      "type": "primary_game",
+      "family": "game",
+      "title": "C.S. Lewis, The Lion, the Witch and the Wardrobe (Geoffrey Bles, 1950), ch. 1",
+      "locator": "The Lion, the Witch and the Wardrobe, ch. 1 (Lucy Looks into a Wardrobe)",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "notes": "Chapter locator from the agent's knowledge of the text; not re-read against a printed copy in this run. Plot points cross-checked against the chapter summaries cited with each claim."
+    },
+    {
+      "id": "S07",
+      "type": "secondary",
+      "family": "press",
+      "title": "Colin Duriez, C.S. Lewis: A Biography of Friendship (Lion Books, 2013), excerpt, pp. 10-12, 24-28",
+      "url": "https://www.kregel.com/books/pdfs/excerpts/9780745955872.pdf",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Published biography, publisher's excerpt. Flora's honours, the February 1908 operation at home, her death on Albert's birthday, the prayers, the hoped-for miracle, the night ferry about four weeks later, the Shakespeare calendar, the carved wardrobe and the direct link to Digory's story."
+    },
+    {
+      "id": "S08",
+      "type": "secondary",
+      "family": "press",
+      "title": "PBS, The Question of God: C.S. Lewis, Surprised by Joy (programme transcript quoting the memoir)",
+      "url": "https://www.pbs.org/wgbh/questionofgod/transcript/surprised.html",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Quotes Lewis on the house during the illness, his prayers and the loss of settled happiness."
+    },
+    {
+      "id": "S09",
+      "type": "secondary",
+      "family": "press",
+      "title": "Christian History Institute, 'Friends and brothers' (issue 140)",
+      "url": "https://christianhistoryinstitute.org/magazine/article/friends-and-brothers-ch140",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Flora died in 1908 at 46; the King Lear line from the family calendar on the gravestone; Little Lea, 1905; the headmaster later certified insane, school closed 1910."
+    },
+    {
+      "id": "S10",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "C.S. Lewis Foundation: The Life of C.S. Lewis Timeline",
+      "url": "https://www.cslewis.org/resource/chronocsl/",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Little Lea 1905; Flora died of cancer 23 August 1908, her husband's birthday; Wynyard in September 1908; Joy died 13 July 1960."
+    },
+    {
+      "id": "S11",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: The Magician's Nephew",
+      "url": "https://en.wikipedia.org/wiki/The_Magician%27s_Nephew",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Plot, writing history (begun 1949, finished early 1954, published 1955), Green's lamp-post question, Lewis/Digory parallels citing Downing and others; Capron as a model for Uncle Andrew."
+    },
+    {
+      "id": "S12",
+      "type": "secondary",
+      "family": "press",
+      "title": "LitCharts: The Magician's Nephew, chapter summaries (ch. 7, 11, 12, 13, 14)",
+      "url": "https://litcharts.com/lit/the-magician-s-nephew/chapter-12",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Read ch. 7, 11, 12, 13 and 14 pages: the 'land of youth' remark, Digory's request, the lion's tears, the temptation, the two apples."
+    },
+    {
+      "id": "S13",
+      "type": "secondary",
+      "family": "press",
+      "title": "LitCharts: The Magician's Nephew, ch. 15 summary",
+      "url": "https://www.litcharts.com/lit/the-magician-s-nephew/chapter-15",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. The apple at the bedside, the recovery, the core, the tree, the wardrobe."
+    },
+    {
+      "id": "S14",
+      "type": "secondary",
+      "family": "press",
+      "title": "Brenton Dickieson, A Pilgrim in Narnia: The Haunting Death: Lewis, Buechner, and Me on the Loss of a Parent",
+      "url": "https://apilgriminnarnia.com/2011/10/11/the-haunting-death-lewis-buechner-and-me-on-the-loss-of-a-parent/",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Scholar's essay. Compares Digory's temptation with Lewis's own loss; a related post (2016) quotes the Atlantis image from Surprised by Joy, p. 7."
+    },
+    {
+      "id": "S15",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: Surprised by Joy",
+      "url": "https://en.wikipedia.org/wiki/Surprised_by_Joy",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Memoir published 1955 by Geoffrey Bles; covers early childhood to 1931."
+    },
+    {
+      "id": "S16",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Marion E. Wade Center, Wheaton College: featured museum artifacts (the Lewis family wardrobe)",
+      "url": "https://www.wheaton.edu/academics/academic-centers/wadecenter/plan-your-visit/museum/featured-museum-artifacts/",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. The wardrobe stood at Little Lea, then The Kilns; cousin Claire Lewis Clapperton's 1979 letter about the stories told inside it; now at the Wade Center."
+    },
+    {
+      "id": "S17",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: The Personal Heresy",
+      "url": "https://en.wikipedia.org/wiki/The_Personal_Heresy",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. 1939 book by E.M.W. Tillyard and Lewis; Lewis argues poetry is about something out there, not mainly the poet's personality."
+    },
+    {
+      "id": "S18",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: C.S. Lewis",
+      "url": "https://en.wikipedia.org/wiki/C._S._Lewis",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Evacuees at The Kilns from 1939; Joy Davidman died 13 July 1960; A Grief Observed first appeared under the name N.W. Clerk."
+    },
+    {
+      "id": "S19",
+      "type": "secondary",
+      "family": "press",
+      "title": "Christian History Institute, 'Jack's journey' (issue 140)",
+      "url": "https://christianhistoryinstitute.org/magazine/article/jacks-journey-ch140",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Little Lea 1905; Flora dies of cancer 1908; evacuee children at The Kilns from 1939."
+    },
+    {
+      "id": "S20",
+      "type": "official",
+      "family": "official",
+      "title": "Netflix Tudum: Narnia: The Magician's Nephew trailer, release date, cast (15 Dec 2026)",
+      "url": "https://www.netflix.com/tudum/articles/narnia-release-date",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. In theaters Feb. 12, 2027; on Netflix in April; Carey Mulligan in the cast list (no roles given)."
+    },
+    {
+      "id": "S21",
+      "type": "secondary",
+      "family": "press",
+      "title": "People (via Yahoo Entertainment), 15 Dec 2026: new trailer, quoting the film's official synopsis",
+      "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/meryl-streep-roars-life-aslan-144825152.html",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Official synopsis: Digory's mother, Flora (Carey Mulligan), lies gravely ill. Theaters Feb. 12, Netflix April 2. Same wording at SciFiNow and NarniaWeb (15 Dec 2026)."
+    },
+    {
+      "id": "S22",
+      "type": "secondary",
+      "family": "encyclopedia",
+      "title": "Wikipedia: Digory Kirke",
+      "url": "https://en.wikipedia.org/wiki/Digory_Kirke",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Digory's story across the books; Mrs Lefay's box of Atlantean dust, used by Uncle Andrew for the rings."
+    },
+    {
+      "id": "S23",
+      "type": "secondary",
+      "family": "press",
+      "title": "Brenton Dickieson, A Pilgrim in Narnia: A Timeline for the Creation of Narnia (2018)",
+      "url": "https://apilgriminnarnia.com/2018/09/13/a-timeline-for-the-creation-of-narnia/",
+      "accessed": "2026-12-17",
+      "verified": false,
+      "read_by_assistant": "2026-12-17",
+      "notes": "Read by Claude 2026-12-17. Read by the independent fact-check agent: work in 1951, story in place by May 1952, typescript to the publisher March 1954."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "In The Magician's Nephew a boy, Digory, brings home an apple from another world to his dying mother; she eats it and recovers.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S05",
+        "S13",
+        "S11"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "he peels and slices the apple by her bed; she eats it, sleeps naturally, and within weeks is fully healed",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "the apple restores her health",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C02",
+      "text": "C.S. Lewis's mother, Flora, died of cancer at home in Belfast on 23 August 1908, when he was nine; it was also his father's birthday.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S07",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "died Sunday 23 August 1908, on Albert's forty-fifth birthday; Lewis born 29 November 1898",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "died of cancer on August 23, her husband's birthday",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "text": "Flora Hamilton Lewis was an exceptional student, with first-class honours in subjects including logic and geometry, unusual for a woman of her time.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S07",
+        "S18"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "First Class honours in algebra, geometry and logic; unusual for a woman of her time",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S18",
+          "status": "matched",
+          "passage": "first female mathematics graduate to study at Queen's College Belfast",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "text": "In 1905 the family moved to Little Lea, a new house Lewis's father had built on the edge of Belfast; Lewis remembered empty sunlit rooms, indoor silences and attics explored alone.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S10",
+        "S08",
+        "S09"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "moved to their new home, Little Lea, on the outskirts of Belfast, 1905",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "a product of empty sunlit rooms, indoor silences, attics explored in solitude",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "Albert built the house; moved there in 1905",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "text": "A large oak wardrobe carved by Lewis's grandfather stood in the family home; his brother and cousin sat inside it while he told them adventure stories. It is now at the Wade Center at Wheaton College, Illinois.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S07",
+        "S16"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "large oak wardrobe carved by their grandfather while Jack told them stories",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S16",
+          "status": "matched",
+          "passage": "stood at Little Lea; cousin Claire's letter about the tales of adventure; now in the museum",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "text": "In February 1908 Flora had a major cancer operation, carried out at home.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S07"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "in February she had major cancer surgery at home",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "text": "Lewis remembered voices and comings and goings all over the house, and prayed for her recovery, trying to make himself believe it would work.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S08",
+        "S07"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "voices and comings and goings all over the house; set myself to produce by will power a firm belief",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "Jack had prayed for her recovery",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "text": "Even after she died he hoped for a miracle, until he was taken to see her body.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S07"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "hoped for a miracle even after her death; the sight of her corpse ended that hope",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "text": "About four weeks after her death Lewis was sent by night ferry with his brother to Wynyard, a boarding school in England.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S07",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "about four weeks later, a night ferry from Belfast to Fleetwood, bound for Wynyard School",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "In September enrolled at Wynyard School, Watford",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "Lewis hated Wynyard; its headmaster was later certified insane and the school closed in 1910.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S09"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "Jack later called it Belsen; headmaster later certified insane; closed in 1910",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "In Surprised by Joy Lewis wrote that with his mother's death all settled happiness disappeared from his life, and compared it to a continent sinking like Atlantis.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S09",
+        "S08"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "the great continent had sunk like Atlantis; all settled happiness",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S08",
+          "status": "matched",
+          "passage": "With my mother's death all settled happiness ... disappeared from my life",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "When we meet Digory he has been crying: his father is in India, his mother is gravely ill, and they live in London with his aunt and uncle.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S01",
+        "S11"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "Digory separated from his father, who is in India; his mother is dying",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C13",
+      "text": "Digory overhears his aunt say it would take fruit from the land of youth to help his mother, and, knowing other worlds are real, he starts to hope.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S02",
+        "S12"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "fruit from the land of youth; he wonders whether such a land exists with fruit to cure his mother",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C14",
+      "text": "Digory asks the lion for something to make his mother well; when he looks up, the lion's own eyes are full of tears, and the lion says he knows grief.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S03",
+        "S12"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "asks for magic fruit to restore his mother; shocked to see Aslan's own eyes full of tears; says he understands grief",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C15",
+      "text": "The lion does not promise a cure; he sends Digory to a far-off garden to fetch an apple that will protect Narnia.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S03",
+        "S12"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "must travel west, pluck an apple from the central tree, and bring it back",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C16",
+      "text": "In the garden the Witch tells Digory one bite would cure his mother and no one need know; he refuses, after she suggests leaving Polly behind.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S04",
+        "S12"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "one bite would cure his mother; she need never know; Polly could be left behind; Digory sees she doesn't care and refuses",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C17",
+      "text": "The lion says a stolen apple would have healed Digory's mother, but it would not have brought either of them joy.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S04",
+        "S12"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "if he had taken one home it would have harmed both him and his mother, even though she would have been healed",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C18",
+      "text": "The lion then gives Digory an apple from the new tree; it will not give endless life, but it will heal.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S04",
+        "S12"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S12",
+          "status": "matched",
+          "passage": "lets him pick another apple; it won't grant endless life but will heal her",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C19",
+      "text": "Digory plants the core; the tree that grows is later blown down in a storm, and he has its timber made into a wardrobe, the one in The Lion, the Witch and the Wardrobe.",
+      "status": "confirmed_canon",
+      "source_ids": [
+        "S05",
+        "S06",
+        "S13",
+        "S11"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew",
+        "lww"
+      ],
+      "evidence": [
+        {
+          "source_id": "S13",
+          "status": "matched",
+          "passage": "a storm blows it down and its timber is made into the wardrobe",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "has its wood made into the wardrobe",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C20",
+      "text": "The grown Digory is the professor whose country house takes in four children sent away from London during the war; Lewis's own home, The Kilns, took in evacuee children from 1939.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S11",
+        "S19",
+        "S18"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "Digory becomes a professor who takes in evacuated children during World War II",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S19",
+          "status": "matched",
+          "passage": "in 1939 took in wartime evacuee children at The Kilns",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S18",
+          "status": "matched",
+          "passage": "took child evacuees from London into The Kilns",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "Lewis began the book in 1949, after his friend Roger Lancelyn Green asked how a lamp-post came to stand in Narnia; he put it aside more than once, and the finished book went to his publisher in 1954 (sources differ on when the writing itself was done).",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S11",
+        "S23"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "Green asked how a lamp-post came to stand in the woodland; stopped, resumed, stopped again; finished early 1954",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S23",
+          "status": "matched",
+          "passage": "typescript to the publisher in March 1954; story largely in place by May 1952",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "The Magician's Nephew and Lewis's memoir Surprised by Joy were both published in 1955.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S11",
+        "S15"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "published in 1955 by The Bodley Head",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S15",
+          "status": "matched",
+          "passage": "published 1955 by Geoffrey Bles",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "Biographer Colin Duriez writes that Lewis's memories of his mother's last months are captured in Digory's story.",
+      "status": "interpretation",
+      "source_ids": [
+        "S07"
+      ],
+      "spoiler": "none",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "memories of this dark period are eloquently captured in Digory's story",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C24",
+      "text": "Scholar Brenton Dickieson suggests the Witch's offer may have been the ultimate temptation for a boy who had lost his mother.",
+      "status": "interpretation",
+      "source_ids": [
+        "S14"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "may have been the ultimate mental temptation for the orphaned Lewis",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C25",
+      "text": "Lewis himself warned against reading books as portraits of their authors: in The Personal Heresy (1939) he argued that poetry is about something out there, not the poet's personality.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S17"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S17",
+          "status": "matched",
+          "passage": "poetry is about something out there; published 27 April 1939",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "Uncle Andrew's magic rings are made from dust said to come from Atlantis, the same image Lewis used for his lost childhood happiness; the link is an observation, not something Lewis is known to have explained.",
+      "status": "interpretation",
+      "source_ids": [
+        "S01",
+        "S09",
+        "S22"
+      ],
+      "spoiler": "minor",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "the great continent had sunk like Atlantis",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S22",
+          "status": "matched",
+          "passage": "a box of Atlantean dust that Andrew later uses to make the magic rings",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C27",
+      "text": "The healing of Digory's mother can be read as the ending Lewis could not have in life.",
+      "status": "interpretation",
+      "source_ids": [
+        "S11",
+        "S14"
+      ],
+      "spoiler": "major",
+      "games": [
+        "nephew"
+      ],
+      "evidence": [
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "Lewis and Digory both faced their mothers' deaths in childhood",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S14",
+          "status": "matched",
+          "passage": "the author compares Digory's dying mother with Lewis's own loss",
+          "accessed": "2026-12-17"
+        }
+      ],
+      "continuity": "books"
+    },
+    {
+      "id": "C28",
+      "text": "Lewis's wife, Joy Davidman, died of cancer in July 1960, five years after the book came out; he wrote about it in A Grief Observed, first published under another name.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S18",
+        "S10"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S18",
+          "status": "matched",
+          "passage": "died on 13 July 1960 of cancer; first published under the pseudonym N.W. Clerk",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S10",
+          "status": "matched",
+          "passage": "Joy died on July 13",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "text": "A Shakespeare calendar in the family home showed, for the day Flora died, a line from King Lear: men must endure their going hence. Lewis's brother Warren had it put on the gravestone the brothers share near Oxford.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S07",
+        "S09"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S07",
+          "status": "matched",
+          "passage": "Albert's Shakespearean calendar bore the inscription; Warnie later had these words put on Jack's gravestone",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S09",
+          "status": "matched",
+          "passage": "from a family calendar; the brothers share a grave in Headington",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "text": "The film's official synopsis, as published by the press, names Digory's mother Flora, played by Carey Mulligan; in the book her name is Mabel. No official explanation for the change was found.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S21",
+        "S11"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S21",
+          "status": "matched",
+          "passage": "his mother, Flora (Carey Mulligan), lies gravely ill",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S11",
+          "status": "matched",
+          "passage": "Digory's mother, Mabel Kirke, is dying",
+          "accessed": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "text": "Greta Gerwig's Netflix film Narnia: The Magician's Nephew opens in theaters on 12 February 2027 and comes to Netflix in April.",
+      "status": "real_world_fact",
+      "source_ids": [
+        "S20",
+        "S21"
+      ],
+      "spoiler": "none",
+      "games": [],
+      "evidence": [
+        {
+          "source_id": "S20",
+          "status": "matched",
+          "passage": "in theaters Feb. 12, 2027; on Netflix in April",
+          "accessed": "2026-12-17"
+        },
+        {
+          "source_id": "S21",
+          "status": "matched",
+          "passage": "theaters Feb. 12; Netflix April 2",
+          "accessed": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Book chapter locators were not re-read against a printed copy this run; the owner may spot-check against her own copy.",
+    "The name Flora (C30) comes from the official synopsis as printed by People, SciFiNow and NarniaWeb; Netflix's Tudum page lists the cast without roles. The script says 'the film's published synopsis' and that no explanation was found.",
+    "Independent fact check (separate agent, 2026-12-17) applied: wording moved away from the novel in ch. 15 and ch. 12, the 1949-1954 writing history and several attributions tightened. The order of Wynyard closing and the headmaster being certified insane rests on one source.",
+    "C26 (Atlantis) and C27 are interpretation and are worded that way."
+  ]
+}

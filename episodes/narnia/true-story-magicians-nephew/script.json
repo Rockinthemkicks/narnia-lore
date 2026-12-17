@@ -1,0 +1,851 @@
+{
+  "title": "The Heartbreaking True Story Behind C.S. Lewis's The Magician's Nephew",
+  "mode": "gaming-lore",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "narration": "A boy sits beside his mother's bed. She's dying, and the doctors can't help. But he has brought her an apple from another world. She eats it. And she gets well.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Opening",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "img_bedside_apple",
+          "kind": "illustration",
+          "prompt": "Tender, hushed, hopeful, non-graphic. In a dim Edwardian bedroom, a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches sits beside a bed holding out a softly glowing silver apple to a frail, gentle woman resting on white pillows, the apple's light filling the room. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 2,
+      "narration": "That's how The Magician's Nephew ends. In real life, there was no apple. C.S. Lewis was nine years old when his own mother died.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Opening",
+      "claim_ids": [
+        "C01",
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "img_boy_corridor",
+          "kind": "illustration",
+          "prompt": "Quiet, lonely, non-graphic. a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches stands alone, seen from behind, in a long dark upstairs corridor of a large Edwardian house, a thin line of light under a closed bedroom door at the far end. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 3,
+      "narration": "This is the true story behind the book. Full spoilers for The Magician's Nephew.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Opening",
+      "claim_ids": [],
+      "visuals": [
+        {
+          "id": "v003",
+          "kind": "reuse",
+          "of": "img_bedside_apple",
+          "motion": "zoom_to:0.6,0.5,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 4,
+      "narration": "Belfast, 1905. A family called Lewis moves into a big new house on the edge of the city. The younger son is six, and he insists that everyone call him Jack.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The House in Belfast",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "v004",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_house",
+          "kind": "illustration",
+          "prompt": "Nostalgic, warm, non-graphic. A large new red-brick Edwardian house with tall chimneys and gables on the green edge of a northern city, hills beyond, a horse cart with furniture at the gate, late spring light. No text.",
+          "motion": "pan_right",
+          "look": "golden_age"
+        }
+      ]
+    },
+    {
+      "scene_number": 5,
+      "narration": "He remembered empty, sunlit rooms, indoor silences, and attics he explored alone.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The House in Belfast",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "img_attic_books",
+          "kind": "illustration",
+          "prompt": "Cosy, golden, non-graphic. a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches sits cross-legged on the floor of a sunlit attic, surrounded by tall stacks of old books, dust floating in a shaft of light. No text.",
+          "motion": "zoom_in",
+          "look": "golden_age"
+        }
+      ]
+    },
+    {
+      "scene_number": 6,
+      "narration": "His mother, Flora, was remarkable. She had taken first-class honours in logic and geometry, at a time when few women had the chance to study them at all.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The House in Belfast",
+      "claim_ids": [
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "img_flora_desk",
+          "kind": "illustration",
+          "prompt": "Warm, dignified, non-graphic. A kind-faced Edwardian woman with softly pinned-up hair, in a high-collared cream blouse, writes at a desk by a window, geometric drawings and open books around her, morning light. Original invented face. No text.",
+          "motion": "zoom_in",
+          "look": "golden_age"
+        }
+      ]
+    },
+    {
+      "scene_number": 7,
+      "narration": "And in that house stood a great oak wardrobe, carved by Jack's grandfather. His brother and his cousin would climb inside and sit in silence, while Jack told them stories of adventure.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The House in Belfast",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_real_wardrobe",
+          "kind": "illustration",
+          "prompt": "Magical, cosy, non-graphic. A large dark oak wardrobe with hand-carved panels, its door ajar, three children in Edwardian clothes sitting close together on its floor among hanging coats, one of them telling a story with his hands, a single candle-lantern outside. No text.",
+          "motion": "zoom_in",
+          "look": "golden_age"
+        }
+      ]
+    },
+    {
+      "scene_number": 8,
+      "narration": "You can still see that wardrobe. It's in a museum at Wheaton College, in Illinois.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "The House in Belfast",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "v009",
+          "kind": "reuse",
+          "of": "img_real_wardrobe",
+          "motion": "zoom_to:0.5,0.4,0.6",
+          "look": "golden_age"
+        }
+      ]
+    },
+    {
+      "scene_number": 9,
+      "narration": "Then, early in 1908, Flora fell ill. It was cancer. That February, surgeons operated on her at home.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Summer of 1908",
+      "claim_ids": [
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "v010",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_doctor_bag",
+          "kind": "illustration",
+          "prompt": "Sombre, still, non-graphic. A black leather doctor's bag and a pair of gloves on a hall table of an Edwardian house, a staircase rising into shadow behind, grey winter light through coloured glass in the front door. No people. No text.",
+          "motion": "zoom_in",
+          "look": "winter"
+        }
+      ]
+    },
+    {
+      "scene_number": 10,
+      "narration": "Jack remembered voices, and people coming and going all over the house. He'd been taught that prayers made in faith would be answered. So he tried, by sheer willpower, to believe hard enough that she'd get well.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Summer of 1908",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "img_boy_prays",
+          "kind": "illustration",
+          "prompt": "Tender, sad, non-graphic. a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches kneels beside his bed at night with folded hands and tightly closed eyes, moonlight from a window across the floor, adult shadows passing in the lit gap of the door. No text.",
+          "motion": "zoom_in",
+          "look": "winter"
+        },
+        {
+          "id": "img_window_night",
+          "kind": "illustration",
+          "prompt": "Lonely, quiet, non-graphic. The outside of a large Edwardian house at night, one upstairs window glowing, bare trees in the wind, a pale moon. No text.",
+          "motion": "zoom_in",
+          "look": "winter"
+        }
+      ]
+    },
+    {
+      "scene_number": 11,
+      "narration": "She died on the twenty-third of August. It was his father's birthday.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Summer of 1908",
+      "claim_ids": [
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "img_stopped_room",
+          "kind": "illustration",
+          "prompt": "Still, sorrowful, non-graphic. An empty Edwardian drawing room in grey summer light, curtains half drawn, a small wrapped birthday present unopened on a table beside a vase of white flowers. No people. No text.",
+          "motion": "zoom_in",
+          "look": "winter"
+        }
+      ]
+    },
+    {
+      "scene_number": 12,
+      "narration": "Even then, Jack went on hoping for a miracle. He stopped when they took him in to see her.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Summer of 1908",
+      "claim_ids": [
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "v015",
+          "kind": "reuse",
+          "of": "img_boy_corridor",
+          "motion": "zoom_to:0.5,0.4,0.6",
+          "look": "winter"
+        }
+      ]
+    },
+    {
+      "scene_number": 13,
+      "narration": "About four weeks later, he and his brother were put on a night ferry to England, and to boarding school. He hated it. The school closed in 1910. Its headmaster was later certified insane.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Summer of 1908",
+      "claim_ids": [
+        "C09",
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "img_night_ferry",
+          "kind": "illustration",
+          "prompt": "Melancholy, windswept, non-graphic. Two Edwardian schoolboys in dark overcoats and caps, seen from behind, stand at the rail of a steam ferry at night with their trunks beside them, the lights of a harbour shrinking behind. No text.",
+          "motion": "pan_left",
+          "look": "winter"
+        }
+      ]
+    },
+    {
+      "scene_number": 14,
+      "narration": "Almost fifty years on, Lewis described what he'd lost. With his mother's death, he said, all settled happiness went out of his life. It was as if a continent had sunk, like Atlantis.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "The Summer of 1908",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_atlantis",
+          "kind": "illustration",
+          "prompt": "Dreamlike, vast, melancholy, non-graphic. A sunlit green continent with white towers sinking slowly beneath a calm grey-blue sea, only a few small islands left above the water, soft light through clouds. No text.",
+          "motion": "zoom_out",
+          "look": "winter"
+        }
+      ]
+    },
+    {
+      "scene_number": 15,
+      "narration": "Now open The Magician's Nephew. When we first meet Digory Kirke, he's been crying. His father is far away in India. He's had to move to London, to live with an aunt and uncle. And his mother is dying.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "A Boy Who Has Been Crying",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "v018",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_digory_garden",
+          "kind": "illustration",
+          "prompt": "Wistful, quiet, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, his face smudged from crying, looks over a garden wall between tall London row houses on a damp grey summer day, meeting the curious eyes of a girl with long dark plaits in a blue Edwardian pinafore dress. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 16,
+      "narration": "Everything magical in the book happens while that's going on upstairs.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "A Boy Who Has Been Crying",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_sickroom_door",
+          "kind": "illustration",
+          "prompt": "Hushed, tense, non-graphic. A narrow staircase in a tall London row house around 1900, a tray with a glass of water and a bowl of grapes outside a closed bedroom door, gaslight low. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 17,
+      "narration": "Partway through, Digory overhears his aunt talking to a visitor. It would take fruit from the land of youth, she says, to help her now.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "A Boy Who Has Been Crying",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_overhears",
+          "kind": "illustration",
+          "prompt": "Tense, intimate, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands very still in a dim hallway listening by a half-open door, warm lamplight falling across half his face, two Edwardian ladies talking in silhouette beyond. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 18,
+      "narration": "She means there's no hope. But Digory has just come back from another world. He knows there are others. So for the first time, he thinks: what if there really is such a place?",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "A Boy Who Has Been Crying",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_land_youth",
+          "kind": "illustration",
+          "prompt": "Wondrous, yearning, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches looks up, and above him, like a daydream in golden mist, floats a far-off green land with shining orchards and silver fruit. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v023",
+          "kind": "reuse",
+          "of": "img_overhears",
+          "motion": "zoom_to:0.4,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 19,
+      "narration": "When he meets the great lion who has sung Narnia into being, Digory asks for the one thing he wants. Please, can you give me something to make my mother well?",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Lion's Tears",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "v024",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_asks_lion",
+          "kind": "illustration",
+          "prompt": "Awe-filled, tender, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, small and afraid, stands before a great golden lion with a deep mane and a kind, solemn face in a new green valley at dawn, looking down at the lion's great paws. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 20,
+      "narration": "Until now he's been staring at the lion's great paws. In despair, he looks up. And the lion's eyes are full of tears.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Lion's Tears",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_lion_tears",
+          "kind": "illustration",
+          "prompt": "Deeply moving, luminous, non-graphic. Close view of a great golden lion with a deep mane and a kind, solemn face, head bent low, great bright tears shining in his golden eyes, dawn light in his mane. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 21,
+      "narration": "Grief is great, the lion tells him. In a world this new, nobody else has learned that yet.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Lion's Tears",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "v027",
+          "kind": "reuse",
+          "of": "img_lion_tears",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 22,
+      "narration": "Notice what the lion doesn't do. He doesn't promise a cure. He gives Digory a job: travel to a garden far in the west, and bring back an apple to protect Narnia. Digory goes, with no idea whether his mother will live.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "The Lion's Tears",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "img_flying_horse",
+          "kind": "illustration",
+          "prompt": "Sweeping, adventurous, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches and a girl with long dark plaits in a blue pinafore dress ride a chestnut winged horse over snowy mountains toward a distant green valley and a blue lake at sunset. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 23,
+      "narration": "In the garden, the Witch is waiting. She knows exactly where to press. Take an apple home, she says. One bite, and your mother is well. No one ever has to know.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Two Apples",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "v029",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_witch_tempts",
+          "kind": "illustration",
+          "prompt": "Tense, emotional, non-graphic. In a walled garden of silver-fruited trees at evening, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown bends close to a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, pointing toward a shining silver apple, her smile cold. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 24,
+      "narration": "It's everything he's hoped for. Scholar Brenton Dickieson suggests this may have been the ultimate temptation for Lewis himself. As a boy, he had prayed for his mother to live, and she died.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Two Apples",
+      "claim_ids": [
+        "C24",
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "img_apple_hand",
+          "kind": "illustration",
+          "prompt": "Intimate, conflicted, non-graphic. A child's open hand holding a glowing silver apple, long evening shadows across the grass, a garden wall behind. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 25,
+      "narration": "Then the Witch makes a mistake. She tells Digory he could leave his friend Polly behind. And he hears how hollow all her kindness is. He says no, and he flies back with the apple he was sent for, not even certain he's done the right thing.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Two Apples",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "img_flight_back",
+          "kind": "illustration",
+          "prompt": "Sorrowful, beautiful, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches rides a chestnut winged horse at twilight with his head bowed, clutching a small glowing bundle to his chest, dark mountains and the first stars behind. No text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "scene_number": 26,
+      "narration": "What the lion tells him next may be the hardest idea in the book. A stolen apple would have worked. His mother would have been healed. But it wouldn't have brought joy to either of them.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Two Apples",
+      "claim_ids": [
+        "C17"
+      ],
+      "visuals": [
+        {
+          "id": "img_tree_night",
+          "kind": "illustration",
+          "prompt": "Solemn, luminous, non-graphic. A young silver-leafed tree heavy with glowing apples stands on a riverbank at dusk, a great golden lion and a small boy in silhouette beneath it. No text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 27,
+      "narration": "And only then comes the gift. Pick an apple, the lion says, from the new tree. It won't make her live forever. But it will make her well.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Two Apples",
+      "claim_ids": [
+        "C18"
+      ],
+      "visuals": [
+        {
+          "id": "img_gift_apple",
+          "kind": "illustration",
+          "prompt": "Joyful, radiant, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches reaches up to pick a shining silver apple from a young silver-leafed tree while a great golden lion with a deep mane and a kind, solemn face watches, a crowd of happy animals around them, golden light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 28,
+      "narration": "So Digory goes home, peels the apple, and feeds it to his mother piece by piece. She falls into a real sleep. Within weeks, she's well.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Wardrobe",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "v035",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_mother_sleeps",
+          "kind": "illustration",
+          "prompt": "Peaceful, hopeful, non-graphic. A gentle woman sleeps with a faint smile in a bright Edwardian bedroom, curtains stirring at an open window, a curl of silver apple peel glowing softly on a plate by the bed. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 29,
+      "narration": "He buries the core in the garden, and it grows into a tree. Years later a storm brings that tree down. Digory won't see it burned. He has some of the wood made into a wardrobe.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Wardrobe",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "img_tree_storm",
+          "kind": "illustration",
+          "prompt": "Dramatic, windswept, non-graphic. A large old apple tree lies blown down in a back garden between tall London houses the morning after a storm, leaves scattered, a middle-aged man in a tweed coat resting his hand on its trunk, seen from behind. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "img_book_wardrobe",
+          "kind": "illustration",
+          "prompt": "Mysterious, quiet, non-graphic. A tall, plain wooden wardrobe stands alone in an empty room of an old country house, its door open a crack, a faint cold light and a few snowflakes drifting out. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 30,
+      "narration": "It's the wardrobe. The one four children will find, when they're sent away from London in the war. Think about what that means. The doorway into Narnia grew from the apple that saved his mother.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Wardrobe",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "v039",
+          "kind": "reuse",
+          "of": "img_book_wardrobe",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 31,
+      "narration": "Lewis had his own carved wardrobe, full of stories. And when war came in 1939, he opened his own home near Oxford to evacuated children. Digory, all grown up, is the professor who does the same.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "The Wardrobe",
+      "claim_ids": [
+        "C05",
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_evacuees",
+          "kind": "illustration",
+          "prompt": "Wartime, gentle, non-graphic. Four children in 1940s coats with small suitcases and paper luggage labels walk up the drive of an old English country house, autumn trees, an elderly man with a lantern waiting at the door. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 32,
+      "narration": "So was Lewis writing about himself? The book began with something much smaller. A friend, Roger Lancelyn Green, asked how a lamp-post came to be standing in the middle of Narnia. Lewis made a start around 1949, and got stuck more than once. The finished book didn't go to his publisher until 1954.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Was Digory Really Lewis?",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "v041",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_writer_desk",
+          "kind": "illustration",
+          "prompt": "Warm, thoughtful, non-graphic. A wooden desk in a 1950s Oxford study at night, a dip pen and ink, handwritten pages with crossings-out, a steaming cup of tea, rain on the window, warm lamplight. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 33,
+      "narration": "Now look at the date it came out. 1955. That same year, he published his memoir, Surprised by Joy, where he finally told the story of his mother's death.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Was Digory Really Lewis?",
+      "claim_ids": [
+        "C22",
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "v043",
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "TWO BOOKS, ONE YEAR",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "events": [
+            {
+              "year": 1908,
+              "label": "FLORA",
+              "sub": "Lewis loses his mother",
+              "look": "winter"
+            },
+            {
+              "year": 1949,
+              "label": "BEGUN",
+              "sub": "the lamp-post question",
+              "look": "neutral"
+            },
+            {
+              "year": 1954,
+              "label": "FINISHED",
+              "sub": "sent to the publisher",
+              "look": "neutral"
+            },
+            {
+              "year": 1955,
+              "label": "BOTH BOOKS",
+              "sub": "the novel and the memoir",
+              "look": "new_creation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene_number": 34,
+      "narration": "Biographer Colin Duriez says Lewis's memories of that dark time are captured in Digory's story. And there may be a smaller echo. In his memoir, lost happiness is Atlantis. In the novel, the magic rings are made from Atlantean dust. That could be chance. Lewis never seems to have explained it.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Was Digory Really Lewis?",
+      "claim_ids": [
+        "C23",
+        "C26",
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_atlantis_dust",
+          "kind": "illustration",
+          "prompt": "Mysterious, glinting, non-graphic. An ancient small carved box open on a cluttered Victorian desk, fine shimmering dust inside it, two yellow rings and two green rings beside it, lamplight. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "id": "v045",
+          "kind": "reuse",
+          "of": "img_atlantis",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 35,
+      "narration": "In fairness, Lewis would want us to be careful. In The Personal Heresy, a 1939 debate in print with the scholar E.M.W. Tillyard, he argued against reading poems as portraits of the poet. Digory isn't Jack Lewis in disguise. But it's easy to feel that he gave Digory the ending he never had.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "Was Digory Really Lewis?",
+      "claim_ids": [
+        "C25",
+        "C27"
+      ],
+      "visuals": [
+        {
+          "id": "img_two_boys",
+          "kind": "illustration",
+          "prompt": "Poetic, bittersweet, non-graphic. Two boys stand on either side of a tall old mirror: on one side a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches in a grey rainy room, on the other a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches in golden light holding a silver apple, their hands almost touching the glass. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 36,
+      "narration": "Five years after the book came out, Lewis lost his wife, Joy, to cancer too. He wrote about it, very openly, in A Grief Observed. It was first published under another name.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Going Hence",
+      "claim_ids": [
+        "C28"
+      ],
+      "visuals": [
+        {
+          "id": "v047",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_grief_notebook",
+          "kind": "illustration",
+          "prompt": "Sombre, intimate, non-graphic. Plain notebooks on a kitchen table in a quiet old English house at dawn, two chairs, only one cup of tea, pale light through a window. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 37,
+      "narration": "And there's one last thing. The family kept a calendar with a line of Shakespeare for each day. On the day Flora died, it was from King Lear: men must endure their going hence.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Going Hence",
+      "claim_ids": [
+        "C29"
+      ],
+      "visuals": [
+        {
+          "id": "img_calendar",
+          "kind": "illustration",
+          "prompt": "Quiet, poignant, non-graphic. An old Edwardian tear-off wall calendar hanging on faded wallpaper beside a window, its writing too soft and faded to read, a single leaf lifting in the breeze, late summer light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 38,
+      "narration": "Fifty-five years later, when Lewis died, his brother Warren had those same words put on his gravestone.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Going Hence",
+      "claim_ids": [
+        "C29"
+      ],
+      "visuals": [
+        {
+          "id": "img_churchyard",
+          "kind": "illustration",
+          "prompt": "Peaceful, autumnal, non-graphic. A flat, weathered grave slab without readable writing in a quiet English village churchyard, fallen leaves, tall trees, soft low sunlight, a small stone church behind. No people. No text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 39,
+      "narration": "The story is about to be told again. Greta Gerwig's Netflix film opens in theaters on February twelfth, 2027. In the book, Digory's mother is called Mabel. In the film's published synopsis, she has a different name: Flora. We haven't found an official explanation. But it's the name of Lewis's own mother.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Going Hence",
+      "claim_ids": [
+        "C30",
+        "C31",
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "v051",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "DIGORY'S MOTHER",
+          "lines": [],
+          "rows": [
+            [
+              "IN THE BOOK",
+              "Mabel"
+            ],
+            [
+              "IN THE FILM'S SYNOPSIS",
+              "Flora"
+            ],
+            [
+              "LEWIS'S MOTHER",
+              "Flora"
+            ]
+          ],
+          "motion": "none",
+          "bg_of": "img_mother_sleeps",
+          "note": "Film synopsis as published by People, Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "scene_number": 40,
+      "narration": "A boy once prayed for a miracle, and it didn't come. When he grew up, he wrote one for somebody else. If this story has ever meant something to you, tell us about it in the comments.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "Going Hence",
+      "claim_ids": [
+        "C07",
+        "C27"
+      ],
+      "visuals": [
+        {
+          "id": "v052",
+          "kind": "reuse",
+          "of": "img_bedside_apple",
+          "motion": "zoom_out"
+        }
+      ]
+    }
+  ]
+}

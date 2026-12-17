@@ -1,0 +1,103 @@
+{
+  "chapter_id": "ch08",
+  "summary": "Writing history, 1955, biographers, Lewis's own caution, Atlantis.",
+  "segments": [
+    {
+      "narration": "So was Lewis writing about himself? The book began with something much smaller. A friend, Roger Lancelyn Green, asked how a lamp-post came to be standing in the middle of Narnia. Lewis made a start around 1949, and got stuck more than once. The finished book didn't go to his publisher until 1954.",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_writer_desk",
+          "kind": "illustration",
+          "prompt": "Warm, thoughtful, non-graphic. A wooden desk in a 1950s Oxford study at night, a dip pen and ink, handwritten pages with crossings-out, a steaming cup of tea, rain on the window, warm lamplight. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Now look at the date it came out. 1955. That same year, he published his memoir, Surprised by Joy, where he finally told the story of his mother's death.",
+      "claim_ids": [
+        "C22",
+        "C11"
+      ],
+      "visuals": [
+        {
+          "kind": "text_card",
+          "style": "timeline",
+          "heading": "TWO BOOKS, ONE YEAR",
+          "lines": [],
+          "rows": [],
+          "motion": "none",
+          "reveal": true,
+          "events": [
+            {
+              "year": 1908,
+              "label": "FLORA",
+              "sub": "Lewis loses his mother",
+              "look": "winter"
+            },
+            {
+              "year": 1949,
+              "label": "BEGUN",
+              "sub": "the lamp-post question",
+              "look": "neutral"
+            },
+            {
+              "year": 1954,
+              "label": "FINISHED",
+              "sub": "sent to the publisher",
+              "look": "neutral"
+            },
+            {
+              "year": 1955,
+              "label": "BOTH BOOKS",
+              "sub": "the novel and the memoir",
+              "look": "new_creation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "narration": "Biographer Colin Duriez says Lewis's memories of that dark time are captured in Digory's story. And there may be a smaller echo. In his memoir, lost happiness is Atlantis. In the novel, the magic rings are made from Atlantean dust. That could be chance. Lewis never seems to have explained it.",
+      "claim_ids": [
+        "C23",
+        "C26",
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "img_atlantis_dust",
+          "kind": "illustration",
+          "prompt": "Mysterious, glinting, non-graphic. An ancient small carved box open on a cluttered Victorian desk, fine shimmering dust inside it, two yellow rings and two green rings beside it, lamplight. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "kind": "reuse",
+          "of": "img_atlantis",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "In fairness, Lewis would want us to be careful. In The Personal Heresy, a 1939 debate in print with the scholar E.M.W. Tillyard, he argued against reading poems as portraits of the poet. Digory isn't Jack Lewis in disguise. But it's easy to feel that he gave Digory the ending he never had.",
+      "claim_ids": [
+        "C25",
+        "C27"
+      ],
+      "visuals": [
+        {
+          "id": "img_two_boys",
+          "kind": "illustration",
+          "prompt": "Poetic, bittersweet, non-graphic. Two boys stand on either side of a tall old mirror: on one side a small boy of nine with short dark hair, in a dark Edwardian jacket and knee breeches in a grey rainy room, on the other a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches in golden light holding a silver apple, their hands almost touching the glass. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

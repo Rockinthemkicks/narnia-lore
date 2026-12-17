@@ -1,0 +1,80 @@
+{
+  "chapter_id": "ch06",
+  "summary": "The temptation, the refusal, the stolen apple versus the gift.",
+  "segments": [
+    {
+      "narration": "In the garden, the Witch is waiting. She knows exactly where to press. Take an apple home, she says. One bite, and your mother is well. No one ever has to know.",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_witch_tempts",
+          "kind": "illustration",
+          "prompt": "Tense, emotional, non-graphic. In a walled garden of silver-fruited trees at evening, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown bends close to a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, pointing toward a shining silver apple, her smile cold. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "It's everything he's hoped for. Scholar Brenton Dickieson suggests this may have been the ultimate temptation for Lewis himself. As a boy, he had prayed for his mother to live, and she died.",
+      "claim_ids": [
+        "C24",
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "img_apple_hand",
+          "kind": "illustration",
+          "prompt": "Intimate, conflicted, non-graphic. A child's open hand holding a glowing silver apple, long evening shadows across the grass, a garden wall behind. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Then the Witch makes a mistake. She tells Digory he could leave his friend Polly behind. And he hears how hollow all her kindness is. He says no, and he flies back with the apple he was sent for, not even certain he's done the right thing.",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "img_flight_back",
+          "kind": "illustration",
+          "prompt": "Sorrowful, beautiful, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches rides a chestnut winged horse at twilight with his head bowed, clutching a small glowing bundle to his chest, dark mountains and the first stars behind. No text.",
+          "motion": "pan_left"
+        }
+      ]
+    },
+    {
+      "narration": "What the lion tells him next may be the hardest idea in the book. A stolen apple would have worked. His mother would have been healed. But it wouldn't have brought joy to either of them.",
+      "claim_ids": [
+        "C17"
+      ],
+      "visuals": [
+        {
+          "id": "img_tree_night",
+          "kind": "illustration",
+          "prompt": "Solemn, luminous, non-graphic. A young silver-leafed tree heavy with glowing apples stands on a riverbank at dusk, a great golden lion and a small boy in silhouette beneath it. No text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "And only then comes the gift. Pick an apple, the lion says, from the new tree. It won't make her live forever. But it will make her well.",
+      "claim_ids": [
+        "C18"
+      ],
+      "visuals": [
+        {
+          "id": "img_gift_apple",
+          "kind": "illustration",
+          "prompt": "Joyful, radiant, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches reaches up to pick a shining silver apple from a young silver-leafed tree while a great golden lion with a deep mane and a kind, solemn face watches, a crowd of happy animals around them, golden light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "chapter_id": "ch04",
+  "summary": "Digory's situation and the land of youth.",
+  "segments": [
+    {
+      "narration": "Now open The Magician's Nephew. When we first meet Digory Kirke, he's been crying. His father is far away in India. He's had to move to London, to live with an aunt and uncle. And his mother is dying.",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_digory_garden",
+          "kind": "illustration",
+          "prompt": "Wistful, quiet, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches, his face smudged from crying, looks over a garden wall between tall London row houses on a damp grey summer day, meeting the curious eyes of a girl with long dark plaits in a blue Edwardian pinafore dress. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Everything magical in the book happens while that's going on upstairs.",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_sickroom_door",
+          "kind": "illustration",
+          "prompt": "Hushed, tense, non-graphic. A narrow staircase in a tall London row house around 1900, a tray with a glass of water and a bowl of grapes outside a closed bedroom door, gaslight low. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Partway through, Digory overhears his aunt talking to a visitor. It would take fruit from the land of youth, she says, to help her now.",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_overhears",
+          "kind": "illustration",
+          "prompt": "Tense, intimate, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches stands very still in a dim hallway listening by a half-open door, warm lamplight falling across half his face, two Edwardian ladies talking in silhouette beyond. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "She means there's no hope. But Digory has just come back from another world. He knows there are others. So for the first time, he thinks: what if there really is such a place?",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_land_youth",
+          "kind": "illustration",
+          "prompt": "Wondrous, yearning, non-graphic. a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches looks up, and above him, like a daydream in golden mist, floats a far-off green land with shining orchards and silver fruit. No text.",
+          "motion": "zoom_in"
+        },
+        {
+          "kind": "reuse",
+          "of": "img_overhears",
+          "motion": "zoom_to:0.4,0.4,0.6"
+        }
+      ]
+    }
+  ]
+}
