@@ -7,7 +7,7 @@ Updated 2026-12-17. Agents update this after significant work.
 - Episode 1: magicians-nephew-explained, uploaded private 2026-12-07 (https://youtu.be/kvWOZMpYhwU), $5.26.
 - Episode 2: who-is-the-white-witch, uploaded private 2026-12-11 (https://youtu.be/kX3tYfPCwKQ).
 - Episode 3: true-story-magicians-nephew, uploaded private 2026-12-17 (https://youtu.be/peOTSqUqO44), 9.1 min, $3.98, automatic QC passed. The finished pictures were not viewed by the agent (artifact download blocked in its session).
-- Custom thumbnails fail on upload (403, seen on episodes 2 and 3): the channel probably needs phone verification (owner). Until then they are set by hand; the thumbnail is in the run's artifact.
+- Custom thumbnails fail on upload (403): the channel isn't phone-verified, and the owner's number has already verified two accounts this year. From episode 4, each video carries a "key frame" illustration (opening, middle, end) for her to pick in Studio (docs/NARNIA_LORE.md, decision 2026-12-18).
 - Spend this month (Dec 2026): $14.01 of $30 by the budget gate (episode 3 included).
 - Experiments: opening length (ep1 vs ep2) and title pattern (ep2 question vs ep3 statement) both have their two arms; no conclusions until 5+ videos have data. channel/agent_state.json tracks them.
 - Profile image, banner and bios made (TikTok and Instagram planned).

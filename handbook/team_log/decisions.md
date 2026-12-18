@@ -17,6 +17,9 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 
 ### 2026-12-09 — owner approved all 4 proposals above; Claude implemented them (see workflow docs' Improvement notes).
 
+### 2026-12-18 — approved by the owner
+- APPROVED (2026-12-18, owner): The channel can't be phone-verified for now (her number has already verified two accounts this year), so custom thumbnails are off. Each episode puts a strong, uncluttered full-frame "key frame" illustration in the opening and reuses it mid-video and near the end, so one of YouTube's auto-picked stills works as a thumbnail (rules in docs/NARNIA_LORE.md). Reports stop asking her to set thumbnails by hand.
+
 ### 2026-12-14 10:59 — proposed by the Manager (waiting for the owner)
 - PROPOSED: Workflow 03 / code (`handbook.kit run` wrapper or produce workflow): on failure, the report must include the name of the failing step and the cost spent in that run, instead of the generic 'ended with status failure' message.
 - PROPOSED: Workflow 03 doc: add a pre-flight step that checks remaining ElevenLabs credits against the script's character count before the budget gate passes. This is an extra safety check and does not skip any approval step. Add a dated Improvement note.

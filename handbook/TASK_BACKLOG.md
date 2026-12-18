@@ -7,7 +7,8 @@ Claim a task by putting your agent name in Owner before starting. Never take ove
 | Finish and produce magicians-nephew-explained | Claude · Manager | done (private kvWOZMpYhwU) |
 | Episode 2: who-is-the-white-witch (build, produce, private upload) | Claude · Manager | done (private kX3tYfPCwKQ) |
 | Episode 3: true-story-magicians-nephew (build, produce, private upload) | Claude · Manager | done (private peOTSqUqO44) |
-| Verify the YouTube channel by phone so custom thumbnails upload | owner | open |
+| Verify the YouTube channel by phone so custom thumbnails upload | owner | waiting (her number is at its 2-accounts-a-year limit; needs another number or time) |
+| Key-frame illustration in every episode in place of custom thumbnails (decision 2026-12-18) | Claude · Manager | standing rule from episode 4 |
 | Add ElevenLabs credits (quota 10,000/month is about one episode) | owner | done (episode 2 finished 2026-12-11) |
 | Evergreen backlog of 10 topics in channel/backlog.md | Claude · Manager | open |
 | Competitor channel research | unassigned | open |

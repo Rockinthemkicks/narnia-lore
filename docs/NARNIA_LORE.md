@@ -56,6 +56,14 @@ winter), `golden_age` (kings and queens, festivals, the sea), `southern_desert` 
 - Maps and timelines are drawn locally (motion graphics), not generated.
 - Thumbnails: one bold figure or place + 2-3 words; the tag carries the hook ("BEFORE THE MOVIE",
   "BOOK VS FILM", "SPOILERS").
+- Until the channel is phone-verified, YouTube refuses custom thumbnails, and the owner can only pick one of
+  YouTube's own stills from the video (owner decision 2026-12-18). So every episode gets a "key frame": one strong,
+  uncluttered, full-frame illustration (one bold figure or place, clear silhouette, high contrast, no on-image
+  text) as a script visual in the opening chapter, shown for at least 5 s. Reuse it (kind "reuse", free) about
+  halfway and near the end so more of YouTube's sampled frames land on it. Set production.json "thumbnail.bg" to
+  that same visual's id instead of a separate "thumbnail_bg", so the custom thumbnail still uploads once
+  verification works. Don't ask the owner to add thumbnails by hand; in the report, say which scene holds the key
+  frame so she can choose it in Studio.
 
 ## Format notes
 

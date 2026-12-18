@@ -17,3 +17,6 @@ The last agent to work here leaves notes for the next one: what it did, what's h
 - Run 50142109011 failed at "Episode exists" because it was dispatched before the episode commit was pushed ($0 spent); run 50142201440 succeeded ($3.98).
 - Watch out: pytest rewrites `reference/episodes/gaming/vice-city-60s-test/assets/provenance.json`; restore it, or `git pull --rebase` refuses. Chapter cards print the look's label, so use `neutral` for real-life chapters and set `look` per visual.
 - Next: topic candidates in channel/backlog.md (the lamp-post's origin first).
+
+## 2026-12-18 — Claude · Manager (owner reply)
+- The owner can't phone-verify the channel (her number is at YouTube's limit of two accounts a year). From episode 4, follow the key-frame rule in docs/NARNIA_LORE.md and don't ask her to set thumbnails by hand; name the key-frame scene in the report instead.
