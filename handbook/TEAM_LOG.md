@@ -30,6 +30,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Insights] Finished — 2026-12-20 22:35 · Workflow 07
+• Did: read this week's Instagram/Facebook numbers (since 2026-12-14)
+• Key findings:
+   – Instagram @beyondthelamppostmedia: 0 posts this week, 0 followers (+0 vs last week)
+   – Facebook Beyond the Lamppost: 0 posts this week, 0 followers
+• Next: the weekly manager review turns these into lessons for the next videos
+• Blocked: nothing
+```
+
+```
 [Claude · Manager] Finished — 2026-12-17 13:17 · Workflow 02
 • Did: Scouted, built, fact-checked and produced episode 3 (true-story-magicians-nephew), private upload peOTSqUqO44; $3.98; first dispatch failed at 'Episode exists' because the commit was not pushed yet ($0 spent)
 • Next: Owner reviews episodes 1-3 and makes them public; next topic: the lamp-post's origin
