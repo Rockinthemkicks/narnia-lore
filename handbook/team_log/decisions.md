@@ -25,3 +25,9 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - PROPOSED: Workflow 03 doc: add a pre-flight step that checks remaining ElevenLabs credits against the script's character count before the budget gate passes. This is an extra safety check and does not skip any approval step. Add a dated Improvement note.
 - PROPOSED: Workflow 07 doc: add a troubleshooting row for Facebook '(#10) pages_read_user_content / Page Public Content Access' (permission or app-feature needed on the Meta app, not a token problem). Also state that unreadable metrics are reported as 'unknown', never 0.
 - PROPOSED: Workflow 07 / code (`social/insights.py`): when Facebook insights fail, mark the run NEEDS ATTENTION rather than 'Finished', so a blocked data source is not missed in the standup.
+
+### 2026-12-21 02:39 — proposed by the Manager (waiting for the owner)
+- PROPOSED: Handbook 'The team' section: add Publisher (Workflows 05 and 06, code in social/), which files reports but is not listed, so it can be counted in the weekly check for agents with 0 reports.
+- PROPOSED: Workflow 03 doc: add 'thumbnail result (uploaded or refused, with reason)' to the report step, and a dated Improvement note.
+- PROPOSED: Workflow 07 doc / code (social/insights.py): the report lists each source as 'read OK' or 'failed: reason'. A follower count is shown as 'unknown' unless the API returned the number explicitly, so a real 0 can be told from a failed read. The pending 'NEEDS ATTENTION on Facebook failure' change can be done together with this.
+- PROPOSED: Still waiting for your OK from last week (not repeated here): the failing-step and cost message in failure reports, the ElevenLabs credit pre-flight in Workflow 03, and the Workflow 07 Facebook #10 troubleshooting row with the 'unknown, never 0' rule.

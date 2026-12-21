@@ -14,8 +14,10 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#11** (2026-12-14, Manager → Producer): Before dispatching a produce run, confirm that ElevenLabs credits cover the full script (about 8,000 characters for 11-13 min). A run that stops mid-narration (28 of 39 clips on 12-10) has already spent money and wastes budget.
 - **#12** (2026-12-14, Manager → Insights): If a data source errored or returned nothing, report that metric as 'unknown', not as 0. Only compare week over week when both weeks were read successfully, and say when there is no earlier week to compare.
 - **#13** (2026-12-14, Manager → Insights): A Facebook '(#10) ... pages_read_user_content / Page Public Content Access' error means the Meta app lacks that permission or feature. A new token will not fix it, so tell the owner exactly which permission is missing.
-- **#14** (2026-12-17, Producer → Producer): Production of true-story-magicians-nephew ended 'failure'; read the failing step before re-running.
 - **#15** (2026-12-17, Claude · Manager): Before dispatching a produce run, confirm the episode commit is on origin/main (git ls-tree origin/main episodes/narnia/<slug>). Running pytest rewrites a tracked reference provenance.json, which makes git pull --rebase refuse; restore it first.
+- **#16** (2026-12-21, Manager → Producer): Every Producer report must state the thumbnail result (uploaded, or refused and why). A YouTube 403 on a custom thumbnail is not fixed by retrying: put it in Blocked as an owner action (reported as likely channel phone verification, not yet confirmed) and do not write 'Blocked: nothing'.
+- **#17** (2026-12-21, Manager → Claude · Manager): A Workflow 02 report must name the topic, why it was chosen, and the single experiment for that video, plus anything flagged. A report that only lists what was built (like episode 3's) doesn't let the next review judge whether the experiment worked.
+- **#18** (2026-12-21, Manager → Insights): If a data source failed last week and returns numbers this week, say in the report what changed (permission fixed, token replaced, or a fallback) and whether the read was confirmed. A silent 0 after an error is 'unknown', not a finding.
 
 ## Recent problems
 
@@ -28,6 +30,33 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Manager] Finished — 2026-12-21 02:39 · Workflow weekly review
+• Did:
+   – Weekly review of the team log
+   – New lesson: Every Producer report must state the thumbnail result (uploaded, or refused and why). A YouTube 403 on a custom thumbnail is not fixed by retrying: put it in Blocked as an owner action (reported as likely channel phone verification, not yet confirmed) and do not write 'Blocked: nothing'.
+   – New lesson: A Workflow 02 report must name the topic, why it was chosen, and the single experiment for that video, plus anything flagged. A report that only lists what was built (like episode 3's) doesn't let the next review judge whether the experiment worked.
+   – New lesson: If a data source failed last week and returns numbers this week, say in the report what changed (permission fixed, token replaced, or a fallback) and whether the read was confirmed. A silent 0 after an error is 'unknown', not a finding.
+   – Retired lesson #14 (Raw mistake entry. The cause is now known (commit not on origin/main at dispatch, $0 spent) and is covered by lessons 15 and 10.)
+• Key findings:
+   – Episode 3 (true-story-magicians-nephew) was built and uploaded privately for $3.98 (9.1 min, QC passed). Its first dispatch failed at the 'Episode exists' gate with $0 spent, because the commit hadn't been pushed yet. Connections were clean on Monday, with all four platforms showing ✅. Weaker points: the Monday Workflow 01 run said 'nothing new' with no reason or next experiment. The auto-generated failure report still says only 'see the run log', so last week's pending proposal is still needed. The Sunday social report shows 0 posts and 0 followers on both platforms. That is plausible while nothing is public, but 0 followers was not confirmed as a real reading. No approval or rejection counts appear in any report, so I can't give an approval rate; episodes 1-3 are still waiting for your review. Every agent on the team filed at least one report this week.
+   – Insights: The 12-15 Workflow 01 run said 'nothing new' without a reason or a named next experiment, which breaks the rule approved on 12-09 and lesson 6. On 12-20, Facebook went from a permission error to '0 posts, 0 followers' with 'Blocked: nothing'. Say whether the permission was fixed or the read fell back to 0, and show each source as 'read OK' or 'failed: reason'.
+   – Producer: The 12-17 failure report was again the generic 'see the run log'. The cause (the episode commit was not yet pushed, $0 spent) only showed up in the Manager's report, so the pending code change to name the failing step and cost matters. The success report said 'Blocked: nothing' but did not mention the refused custom thumbnail, so add the thumbnail result to every Producer report.
+   – Publisher: The connection check is clean (all four ✅ on 12-15) and Workflow 05 is ready. 'Did: Run finished' is thin: say which platforms were checked, and that nothing was expired. Publisher files reports but is not listed in the handbook's team section, so I propose adding it.
+   – Claude · Manager: The Workflow 02 report gave the cost and the push-before-dispatch cause, which is good. It did not name the topic's why or the one experiment for episode 3, which Workflow 02 requires. It also flagged the thumbnail 403 only as 'likely phone verification', so say what was and wasn't confirmed.
+   – Waiting for your OK (in decisions.md): Handbook 'The team' section: add Publisher (Workflows 05 and 06, code in social/), which files reports but is not listed, so it can be counted in the weekly check for agents with 0 reports. / Workflow 03 doc: add 'thumbnail result (uploaded or refused, with reason)' to the report step, and a dated Improvement note. / Workflow 07 doc / code (social/insights.py): the report lists each source as 'read OK' or 'failed: reason'. A follower count is shown as 'unknown' unless the API returned the number explicitly, so a real 0 can be told from a failed read. The pending 'NEEDS ATTENTION on Facebook failure' change can be done together with this. / Still waiting for your OK from last week (not repeated here): the failing-step and cost message in failure reports, the ElevenLabs credit pre-flight in Workflow 03, and the Workflow 07 Facebook #10 troubleshooting row with the 'unknown, never 0' rule.
+• Next:
+   – Owner: review episodes 1-3 in YouTube Studio and make them public if happy. Tell us approvals or rejections with reasons so the next review can give an approval rate. Episode 3 is https://studio.youtube.com/video/peOTSqUqO44/edit.
+   – Owner: check the YouTube channel for the thumbnail 403 (reported as likely phone verification) and confirm the cause. Also confirm whether the Meta permission (pages_read_user_content or Page Public Content Access) was fixed.
+   – Owner: check the spend ledger. Reports show $6.66 over the last two weeks ($1.73 + $0.95 + $3.98), but the December total including episode 1 and any failed runs against the $30 limit is unknown from the reports.
+   – Owner: decide on the pending proposals in decisions.md.
+   – Claude · Manager: plan and write episode 4 (the lamp-post's origin) using Workflow 02. Name the experiment and why, confirm ElevenLabs credits first, and confirm the commit is on origin/main before dispatching.
+   – Insights: on Monday, run Workflow 01 and give the reason for any 'nothing new' result plus a named next experiment. On Sunday, report whether Facebook and Instagram reads succeeded and whether 0 followers is real.
+   – Publisher: once an episode is public, run Workflow 05 with action = preview (≤ 90 s). The Manager can suggest start times.
+   – Producer: include the failing step, cost and thumbnail result in every report.
+• Blocked: nothing
+```
 
 ```
 [Insights] Finished — 2026-12-20 22:35 · Workflow 07
