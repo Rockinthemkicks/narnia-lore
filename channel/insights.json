@@ -1,15 +1,49 @@
 {
  "videos": [
   {
+   "id": "kX3tYfPCwKQ",
+   "title": "Who Is the White Witch? Her Full Story, From a Dead World to Narnia's Endless Winter",
+   "published": "2026-12-15",
+   "age_days": 6,
+   "minutes": 11.5,
+   "production": "who-is-the-white-witch",
+   "views": 23,
+   "avg_view_pct": 20.34,
+   "avg_view_min": 2.33,
+   "retention_30s": null,
+   "ctr_pct": null,
+   "impressions": null,
+   "subs": 0,
+   "likes": 0,
+   "top_traffic": "SUBSCRIBER",
+   "features": {
+    "words": 1552,
+    "opening_words": 80,
+    "chapters": 9,
+    "graphics_share": 0.04,
+    "new_pictures": 39,
+    "looks": [
+     "charn",
+     "golden_age",
+     "neutral",
+     "new_creation",
+     "underland",
+     "winter"
+    ],
+    "kind": "roundup"
+   },
+   "drop_offs": []
+  },
+  {
    "id": "kvWOZMpYhwU",
    "title": "The Magician's Nephew Explained: How Narnia Began (Before the Movie)",
    "published": "2026-12-07",
-   "age_days": 8,
+   "age_days": 14,
    "minutes": 13.03,
    "production": "magicians-nephew-explained",
-   "views": 10,
-   "avg_view_pct": 31.269999999999996,
-   "avg_view_min": 4.07,
+   "views": 14,
+   "avg_view_pct": 43.71,
+   "avg_view_min": 5.68,
    "retention_30s": null,
    "ctr_pct": null,
    "impressions": null,
@@ -38,7 +72,7 @@
  "lessons": [],
  "enough_data": false,
  "next_experiment": {
-  "key": "title_pattern",
-  "description": "Title: a question ('What happened to...?') vs a statement ('The dark history of...')"
+  "key": "length_minutes",
+  "description": "Length: 8-10 min vs 12-13 min for the same kind of topic"
  }
 }
