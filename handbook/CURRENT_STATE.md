@@ -13,3 +13,4 @@ Updated 2026-12-22. Agents update this after significant work.
 - Profile image, banner and bios made (TikTok and Instagram planned).
 - Agent Handbook and team log added 2026-12-07.
 - 2026-12-22: The produce workflow waits up to 2 minutes for a late episode push, and stops before spending if the episode already has a youtube_id.
+- 2026-12-23: The produce workflow checks ElevenLabs credits before any paid step.

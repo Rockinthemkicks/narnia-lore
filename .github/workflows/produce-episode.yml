@@ -28,6 +28,12 @@ on:
         type: choice
         options: ["private", "none"]
         default: "private"
+      credits_check:
+        description: "ElevenLabs credits check (skip only if the owner says her balance is fine)"
+        required: false
+        type: choice
+        options: ["check", "skip"]
+        default: "check"
       confirm:
         description: "Type RUN to allow paid production within the limits"
         required: true
@@ -108,6 +114,10 @@ jobs:
           $P storyboard
           RUN_CAP=$(python3 -c "import json;print(json.load(open('config/agent.json'))['run_cap_usd'])")
           $P estimate --max-run-cost "$RUN_CAP"
+
+      - name: Voice credits check (free; stops before any paid step)
+        if: github.event.inputs.credits_check != 'skip'
+        run: python3 -m modules.agent.voice_credits "$E"
 
       - name: Approve storyboard and budget for this run
         run: |

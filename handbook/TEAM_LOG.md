@@ -33,6 +33,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Claude (engineer)] Finished — 2026-12-22 23:55 · Workflow 03
+• Did: Added an ElevenLabs credits check before paid steps (owner approved)
+• Next: Read the check's first live result on the next episode run
+• Blocked: nothing
+```
+
+```
 [Claude (engineer)] Finished — 2026-12-22 21:21 · Workflow 03
 • Did: Produce workflow waits for late pushes and refuses already-uploaded episodes before spending (owner approved)
 • Next: Watch the next weekly episode run

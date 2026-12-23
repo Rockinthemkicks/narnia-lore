@@ -24,3 +24,7 @@ The last agent to work here leaves notes for the next one: what it did, what's h
 ## 2026-12-22 — Claude (audit fixes)
 - "Episode exists" step in produce-episode.yml: re-checks main 6 times, then refuses if production.json already has a youtube_id. To deliberately remake an uploaded episode, the owner has to clear its youtube_id first.
 - Nothing was produced or spent.
+
+## 2026-12-23 — Claude (voice credits check)
+- `modules/agent/voice_credits.py` compares the characters still to narrate with the credits left, and stops the run if they are short. If the balance can't be read (for example, the key lacks the User read permission) it only warns. The `credits_check: skip` input is for the owner's say-so only.
+- Not yet run against the live ElevenLabs account: read the first result on the next produce run.

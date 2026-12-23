@@ -35,3 +35,6 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 ### 2026-12-22 — approved by the owner (health audit)
 - APPROVED: The produce workflow waits up to 2 minutes for a late episode push, and refuses an episode that already has a youtube_id before any paid step.
 - APPROVED: Secret redaction is back in handbook/kit.py: keys are stripped from reports, lessons and Telegram messages. It had been dropped by accident in the Dec 9 kit update. Keep it when syncing the kit between repos.
+
+### 2026-12-22 — approved by the owner (voice credits check)
+- APPROVED: Check ElevenLabs credits against the script before any paid step (the Dec 14 Workflow 03 proposal).
