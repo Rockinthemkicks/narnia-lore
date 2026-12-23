@@ -1,6 +1,6 @@
 # Current state — Beyond the Lamppost (Narnia lore)
 
-Updated 2026-12-17. Agents update this after significant work.
+Updated 2026-12-22. Agents update this after significant work.
 
 - Channel: Beyond the Lamppost (@beyondthelamppostmedia), on a different Google account from the owner's main one.
 - Narrator: ElevenLabs voice H538pP1BbhodCGiYVMKD. Storybook look.
@@ -12,3 +12,4 @@ Updated 2026-12-17. Agents update this after significant work.
 - Experiments: opening length (ep1 vs ep2) and title pattern (ep2 question vs ep3 statement) both have their two arms; no conclusions until 5+ videos have data. channel/agent_state.json tracks them.
 - Profile image, banner and bios made (TikTok and Instagram planned).
 - Agent Handbook and team log added 2026-12-07.
+- 2026-12-22: The produce workflow waits up to 2 minutes for a late episode push, and stops before spending if the episode already has a youtube_id.

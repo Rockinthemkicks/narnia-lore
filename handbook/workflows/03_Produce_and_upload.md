@@ -20,3 +20,4 @@ QC passed, within limits, report has cost and link.
 
 ## Improvement notes
 - 2026-12-07: Workflow doc created with the Agent Handbook.
+- 2026-12-22: Waits for a late episode push; refuses an already-uploaded episode before any paid step. (owner approved 2026-12-22)

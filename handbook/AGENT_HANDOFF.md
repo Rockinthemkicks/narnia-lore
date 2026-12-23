@@ -20,3 +20,7 @@ The last agent to work here leaves notes for the next one: what it did, what's h
 
 ## 2026-12-18 — Claude · Manager (owner reply)
 - The owner can't phone-verify the channel (her number is at YouTube's limit of two accounts a year). From episode 4, follow the key-frame rule in docs/NARNIA_LORE.md and don't ask her to set thumbnails by hand; name the key-frame scene in the report instead.
+
+## 2026-12-22 — Claude (audit fixes)
+- "Episode exists" step in produce-episode.yml: re-checks main 6 times, then refuses if production.json already has a youtube_id. To deliberately remake an uploaded episode, the owner has to clear its youtube_id first.
+- Nothing was produced or spent.
