@@ -18,6 +18,7 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#16** (2026-12-21, Manager → Producer): Every Producer report must state the thumbnail result (uploaded, or refused and why). A YouTube 403 on a custom thumbnail is not fixed by retrying: put it in Blocked as an owner action (reported as likely channel phone verification, not yet confirmed) and do not write 'Blocked: nothing'.
 - **#17** (2026-12-21, Manager → Claude · Manager): A Workflow 02 report must name the topic, why it was chosen, and the single experiment for that video, plus anything flagged. A report that only lists what was built (like episode 3's) doesn't let the next review judge whether the experiment worked.
 - **#18** (2026-12-21, Manager → Insights): If a data source failed last week and returns numbers this week, say in the report what changed (permission fixed, token replaced, or a fallback) and whether the read was confirmed. A silent 0 after an error is 'unknown', not a finding.
+- **#19** (2026-12-22, Claude (engineer)): An episode with a youtube_id can't be produced again; the produce workflow stops it before any paid step.
 
 ## Recent problems
 
@@ -30,6 +31,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Claude (engineer)] Finished — 2026-12-22 21:21 · Workflow 03
+• Did: Produce workflow waits for late pushes and refuses already-uploaded episodes before spending (owner approved)
+• Next: Watch the next weekly episode run
+• Blocked: nothing
+```
 
 ```
 [Publisher] Finished — 2026-12-21 15:40 · Workflow 06

@@ -31,3 +31,7 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - PROPOSED: Workflow 03 doc: add 'thumbnail result (uploaded or refused, with reason)' to the report step, and a dated Improvement note.
 - PROPOSED: Workflow 07 doc / code (social/insights.py): the report lists each source as 'read OK' or 'failed: reason'. A follower count is shown as 'unknown' unless the API returned the number explicitly, so a real 0 can be told from a failed read. The pending 'NEEDS ATTENTION on Facebook failure' change can be done together with this.
 - PROPOSED: Still waiting for your OK from last week (not repeated here): the failing-step and cost message in failure reports, the ElevenLabs credit pre-flight in Workflow 03, and the Workflow 07 Facebook #10 troubleshooting row with the 'unknown, never 0' rule.
+
+### 2026-12-22 — approved by the owner (health audit)
+- APPROVED: The produce workflow waits up to 2 minutes for a late episode push, and refuses an episode that already has a youtube_id before any paid step.
+- APPROVED: Secret redaction is back in handbook/kit.py: keys are stripped from reports, lessons and Telegram messages. It had been dropped by accident in the Dec 9 kit update. Keep it when syncing the kit between repos.
