@@ -28,3 +28,9 @@ The last agent to work here leaves notes for the next one: what it did, what's h
 ## 2026-12-23 — Claude (voice credits check)
 - `modules/agent/voice_credits.py` compares the characters still to narrate with the credits left, and stops the run if they are short. If the balance can't be read (for example, the key lacks the User read permission) it only warns. The `credits_check: skip` input is for the owner's say-so only.
 - Not yet run against the live ElevenLabs account: read the first result on the next produce run.
+
+## 2026-12-24 — Claude · Manager (weekly run)
+- Built and produced episode 4 `where-the-lamp-post-came-from` (length experiment, 8-10 min arm): run 51656720491, $3.48, 8.4 min, QC passed, private upload Ar8JKWU01FI. Independent fact check applied before approval.
+- Chapters were written by hand in chapters/*.json; `write` (no --dry-run, no key in the session) only assembles them, at $0. `write --dry-run` needs fixtures/llm.json, so don't use it for hand-written chapters.
+- Voice credits check: ElevenLabs balance unreadable (401, key lacks User read). Warn-only; the owner can add that permission if she wants the check to bite.
+- Next: the 12-13 min arm on the next explainer (candidates: reading order in late January, or the creation song). See channel/backlog.md.

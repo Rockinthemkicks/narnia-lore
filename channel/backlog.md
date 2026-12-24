@@ -115,6 +115,7 @@ Ranked ideas (demand · fit · timing · competition):
 - 2026-12-07: The Magician's Nephew Explained: How Narnia Began (Before the Movie), 13.0 min, $5.26, uploaded private as https://youtu.be/kvWOZMpYhwU (experiment: 20-25 s cold open).
 - 2026-12-11: Who Is the White Witch? Her Full Story, uploaded private as https://youtu.be/kX3tYfPCwKQ (experiment: question title).
 - 2026-12-17: The Heartbreaking True Story Behind C.S. Lewis's The Magician's Nephew, 9.1 min, $3.98, uploaded private as https://youtu.be/peOTSqUqO44 (experiment: statement title).
+- 2026-12-24: Where Narnia's Lamp-Post Really Came From (Before the Movie), 8.4 min, $3.48, uploaded private as https://youtu.be/Ar8JKWU01FI (experiment: 8-10 min length arm).
 
 ## Research leads from Grok, 2026-12-11 (owner-shared; verify before use)
 

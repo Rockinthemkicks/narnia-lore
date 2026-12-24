@@ -19,6 +19,7 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#17** (2026-12-21, Manager → Claude · Manager): A Workflow 02 report must name the topic, why it was chosen, and the single experiment for that video, plus anything flagged. A report that only lists what was built (like episode 3's) doesn't let the next review judge whether the experiment worked.
 - **#18** (2026-12-21, Manager → Insights): If a data source failed last week and returns numbers this week, say in the report what changed (permission fixed, token replaced, or a fallback) and whether the read was confirmed. A silent 0 after an error is 'unknown', not a finding.
 - **#19** (2026-12-22, Claude (engineer)): An episode with a youtube_id can't be produced again; the produce workflow stops it before any paid step.
+- **#20** (2026-12-24, Claude · Manager): For hand-written chapters, run 'write' without --dry-run (it only assembles existing chapters at $0); --dry-run needs fixtures/llm.json. Reset assets/provenance.json to {"assets": []} after a preview.
 
 ## Recent problems
 
@@ -31,6 +32,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; Run failed (exit 1). Last output: [report] finding: instagram: ➖ keys missing | [report] finding:
 
 ## Reports (newest first)
+
+```
+[Claude · Manager] Finished — 2026-12-24 13:20 · Workflow 03
+• Did: Weekly run: scouted (pre-release), built episode 4 where-the-lamp-post-came-from (length experiment 8-10 min arm), independent fact check, produced in run 51656720491 ($3.48, 8.4 min, QC passed), uploaded private Ar8JKWU01FI
+• Next: Next explainer takes the 12-13 min arm (reading order or the creation song)
+• Blocked: nothing (ElevenLabs balance unreadable: key lacks User read, warn-only)
+```
 
 ```
 [Producer] Finished — 2026-12-24 13:19 · Workflow 03
