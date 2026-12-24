@@ -33,6 +33,19 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Producer] Finished — 2026-12-24 13:19 · Workflow 03
+• Did:
+   – Production run for where-the-lamp-post-came-from at speed 0.9
+   – Uploaded as private
+• Key findings: Spent $3.48 this run; video 8.4 min; QC passed
+• Next: Owner reviews the private upload in YouTube Studio
+• Blocked: nothing
+• Links:
+   – https://studio.youtube.com/video/Ar8JKWU01FI/edit
+   – https://github.com/Rockinthemkicks/narnia-lore/actions/runs/51656720491
+```
+
+```
 [Claude (engineer)] Finished — 2026-12-22 23:55 · Workflow 03
 • Did: Added an ElevenLabs credits check before paid steps (owner approved)
 • Next: Read the check's first live result on the next episode run
