@@ -1,0 +1,81 @@
+{
+  "chapter_id": "ch08",
+  "summary": "Interpretation, labelled; the Malvern and Oxford traditions.",
+  "segments": [
+    {
+      "narration": "As far as we could find, Lewis never said what the lamp-post means. So what follows is interpretation.",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_lamp_dusk",
+          "kind": "illustration",
+          "prompt": "Contemplative, wintry, non-graphic. An old iron lamp-post glowing at the border where a snowy forest meets the edge of a darker wood at dusk, half its light falling on snow and half on shadow, no people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "One reading goes like this. Jadis brings a weapon from an industrial city and throws it at the one who is creating. It can't hurt him. Instead it becomes a light, burning in the forest, and a signpost on the border between two worlds.",
+      "claim_ids": [
+        "C19",
+        "C12",
+        "C16"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_bar_grass",
+          "motion": "zoom_to:0.5,0.5,0.7"
+        }
+      ]
+    },
+    {
+      "narration": "Some readers see in that the old idea of evil being turned to good. Others think Lewis was simply tying up a loose end from the first book. The books don't settle it.",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_lamp_dusk",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "narration": "And the real lamp-post behind it? Lewis went to school in Malvern, in England, from 1911, and the town's old gas lamps are often said to have inspired it. But that claim comes from local tradition, not from Lewis.",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_malvern_lamps",
+          "kind": "illustration",
+          "prompt": "Nostalgic, misty, non-graphic. An old cast-iron gas lamp on a quiet hillside path above a small English spa town of Victorian houses, green hills rising behind, morning mist, no people. No text.",
+          "motion": "pan_right",
+          "look": "neutral"
+        }
+      ]
+    },
+    {
+      "narration": "In Oxford, a doorway in a narrow lane, with a lion's head and two golden fauns, gets the same kind of story. Guidebooks admit it may or may not be true. Neither tale has any evidence from Lewis himself.",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "img_oxford_door",
+          "kind": "illustration",
+          "prompt": "Atmospheric, historic, non-graphic. A narrow old stone lane in an English university city at dusk, a heavy wooden door with a carved lion's-head door knocker framed by two small gilded carved faun figures, a lantern glowing nearby, no people. No text.",
+          "motion": "zoom_in",
+          "look": "neutral"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "chapter_id": "ch06",
+  "summary": "Uncle Andrew's greed, the toffee tree, the gold and silver trees.",
+  "segments": [
+    {
+      "narration": "Uncle Andrew looks at the little lamp-post and thinks only of money. Bury some old scrap iron here, he reckons, and up will come trains and battleships. He pictures a health resort.",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_uncle_scheme",
+          "kind": "illustration",
+          "prompt": "Comic, greedy, non-graphic. a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat crouches beside a small glowing lamp-post growing in a sunlit meadow, rubbing his hands together, eyes gleaming, while in a dreamy cloud above him float little images of steam trains, battleships and a grand hotel. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Polly feels wonder. He feels greed. Same world, same song, and two completely different reactions.",
+      "claim_ids": [
+        "C11",
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_polly_wonder",
+          "kind": "illustration",
+          "prompt": "Gentle, luminous, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress stands in a sunlit new meadow, face lit with wonder, watching flowers and young trees open around her, golden light on her face. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "And he isn't wrong about the soil. When the children plant a toffee, by morning it's grown into a toffee tree.",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "img_toffee_tree",
+          "kind": "illustration",
+          "prompt": "Whimsical, sunny, non-graphic. A small sapling with papery pale leaves and little brown date-like fruits growing in a fresh meadow at dawn, a crumpled paper sweet bag lying in the grass beside it. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Coins that fall from Uncle Andrew's pockets sprout into a golden tree and a silver tree, and gold from the golden tree makes the crowns of the very first king and queen.",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "img_gold_silver_trees",
+          "kind": "illustration",
+          "prompt": "Rich, magical, non-graphic. Two young trees side by side in a new meadow, one with leaves of shining gold, one with leaves of bright silver, glittering in the sun, a few small coins half-buried in the grass at their roots. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "But only one of the things that grew there started out as a weapon. And that one is still shining at the end of the book.",
+      "claim_ids": [
+        "C16",
+        "C09"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_lamp_snow",
+          "motion": "zoom_to:0.5,0.45,0.75"
+        }
+      ]
+    }
+  ]
+}

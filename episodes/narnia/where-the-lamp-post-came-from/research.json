@@ -1,0 +1,933 @@
+{
+ "topic": "Where Narnia's lamp-post came from: the book canon, the publication gap, readings, and the real-world claims",
+ "scope": "Book canon (The Lion, the Witch and the Wardrobe chs. 1, 2, 4, 6, 17; The Magician's Nephew chs. 8, 9, 12-15; The Last Battle ch. 2). Real-world: publication history, Lewis's own account of the first picture, the Malvern and Oxford local traditions (reported as unconfirmed). Film: release dates and Netflix's own description of the trailer only; no footage, stills or plot speculation.",
+ "research_status": "Agent research 2026-12-24 (standing owner authorization)",
+ "thesis": "The lamp-post Lucy finds was never explained in 1950. Five years later Lewis revealed it was a weapon, thrown at the one who sang the world into being, and it grew into a light anyway.",
+ "sources": [
+  {
+   "id": "S01",
+   "type": "primary_game",
+   "family": "game",
+   "title": "C.S. Lewis, The Lion, the Witch and the Wardrobe, ch. 1 (Lucy Looks into a Wardrobe)",
+   "locator": "The Lion, the Witch and the Wardrobe, ch. 1 (Lucy Looks into a Wardrobe)",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Chapter placement checked 2026-12-24 against a plain-text copy of the novel read through WebFetch (fact check only, nothing copied).",
+   "excerpt": "wondering why there was a lamp-post in the middle of a wood"
+  },
+  {
+   "id": "S02",
+   "type": "primary_game",
+   "family": "game",
+   "title": "C.S. Lewis, The Lion, the Witch and the Wardrobe, ch. 2 (What Lucy Found There)",
+   "locator": "The Lion, the Witch and the Wardrobe, ch. 2 (What Lucy Found There)",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Chapter placement checked 2026-12-24 against a plain-text copy of the novel read through WebFetch (fact check only, nothing copied).",
+   "excerpt": "all that lies between the lamp-post and the great castle of Cair Paravel on the eastern sea"
+  },
+  {
+   "id": "S03",
+   "type": "primary_game",
+   "family": "game",
+   "title": "C.S. Lewis, The Lion, the Witch and the Wardrobe, ch. 4 and ch. 6",
+   "locator": "The Lion, the Witch and the Wardrobe, ch. 4 and ch. 6",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Chapter placement checked 2026-12-24 against a plain-text copy of the novel read through WebFetch (fact check only, nothing copied).",
+   "excerpt": "aiming for the lamp-post"
+  },
+  {
+   "id": "S04",
+   "type": "primary_game",
+   "family": "game",
+   "title": "C.S. Lewis, The Lion, the Witch and the Wardrobe, ch. 17 (The Hunting of the White Stag)",
+   "locator": "The Lion, the Witch and the Wardrobe, ch. 17 (The Hunting of the White Stag)",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Chapter placement checked 2026-12-24 against a plain-text copy of the novel read through WebFetch (fact check only, nothing copied).",
+   "excerpt": "it runs in my mind that I have seen the like before; as it were in a dream; just Peter, Susan, Edmund and Lucy in their old clothes; the same day and the same hour of the day"
+  },
+  {
+   "id": "S05",
+   "type": "primary_game",
+   "family": "game",
+   "title": "C.S. Lewis, The Magician's Nephew, ch. 8 (The Fight at the Lamp-Post)",
+   "locator": "The Magician's Nephew, ch. 8 (The Fight at the Lamp-Post)",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Chapter locator from the agent's knowledge of the text, cross-checked against the chapter summaries cited with each claim; not re-read against a printed copy."
+  },
+  {
+   "id": "S06",
+   "type": "primary_game",
+   "family": "game",
+   "title": "C.S. Lewis, The Magician's Nephew, ch. 9 (The Founding of Narnia)",
+   "locator": "The Magician's Nephew, ch. 9 (The Founding of Narnia)",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Chapter locator from the agent's knowledge of the text, cross-checked against the chapter summaries cited with each claim; not re-read against a printed copy."
+  },
+  {
+   "id": "S07",
+   "type": "primary_game",
+   "family": "game",
+   "title": "C.S. Lewis, The Magician's Nephew, ch. 12-14 (Strawberry's Adventure; An Unexpected Meeting; The Planting of the Tree)",
+   "locator": "The Magician's Nephew, ch. 12-14 (Strawberry's Adventure; An Unexpected Meeting; The Planting of the Tree)",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Chapter locator from the agent's knowledge of the text, cross-checked against the chapter summaries cited with each claim; not re-read against a printed copy."
+  },
+  {
+   "id": "S08",
+   "type": "primary_game",
+   "family": "game",
+   "title": "C.S. Lewis, The Magician's Nephew, ch. 15 (The End of This Story and the Beginning of All the Others)",
+   "locator": "The Magician's Nephew, ch. 15 (The End of This Story and the Beginning of All the Others)",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Chapter locator from the agent's knowledge of the text, cross-checked against the chapter summaries cited with each claim; not re-read against a printed copy.",
+   "excerpt": "The lamp-post which the Witch had planted (without knowing it) shone day and night in the Narnian forest"
+  },
+  {
+   "id": "S09",
+   "type": "primary_game",
+   "family": "game",
+   "title": "C.S. Lewis, The Last Battle, ch. 2 (The Rashness of the King)",
+   "locator": "The Last Battle, ch. 2 (The Rashness of the King)",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Chapter locator from the agent's knowledge of the text, cross-checked against the chapter summaries cited with each claim; not re-read against a printed copy."
+  },
+  {
+   "id": "S10",
+   "type": "secondary",
+   "family": "encyclopedia",
+   "title": "The Magician's Nephew (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/The_Magician%27s_Nephew",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Publication 2 May 1955, The Bodley Head; writing history 1949-1954; lamp-post brought from London in 1900; apple tree to wardrobe; Krieg reading-order letter."
+  },
+  {
+   "id": "S11",
+   "type": "secondary",
+   "family": "press",
+   "title": "LitCharts, The Magician's Nephew: chapter 9 summary",
+   "url": "https://www.litcharts.com/lit/the-magician-s-nephew/chapter-9",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S12",
+   "type": "secondary",
+   "family": "press",
+   "title": "LitCharts, The Magician's Nephew: chapter 15 summary",
+   "url": "https://www.litcharts.com/lit/the-magician-s-nephew/chapter-15",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S13",
+   "type": "secondary",
+   "family": "press",
+   "title": "LitCharts, The Magician's Nephew: chapter 14 summary",
+   "url": "https://www.litcharts.com/lit/the-magician-s-nephew/chapter-14",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S14",
+   "type": "secondary",
+   "family": "press",
+   "title": "LitCharts, The Magician's Nephew: chapter 12 summary",
+   "url": "https://www.litcharts.com/lit/the-magician-s-nephew/chapter-12",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S15",
+   "type": "secondary",
+   "family": "press",
+   "title": "GradeSaver, The Magician's Nephew: summary of chapters 9-10",
+   "url": "https://www.gradesaver.com/the-magicians-nephew/study-guide/summary-chapters-9-10",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S16",
+   "type": "community",
+   "family": "community",
+   "title": "americanliterature.com, The Magician's Nephew ch. 8 summary page",
+   "url": "https://americanliterature.com/author/cs-lewis/book/the-magicians-nephew/chapter-8-the-fight-at-the-lamp-post",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S17",
+   "type": "secondary",
+   "family": "press",
+   "title": "LitCharts, The Lion, the Witch and the Wardrobe: chapter 17 summary",
+   "url": "https://www.litcharts.com/lit/the-lion-the-witch-and-the-wardrobe/chapter-17-the-hunting-of-the-white-stag",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S18",
+   "type": "secondary",
+   "family": "press",
+   "title": "The Gospel Coalition, '9 Things You Should Know About The Chronicles of Narnia' (quotes Lewis, 'It All Began with a Picture')",
+   "url": "https://www.thegospelcoalition.org/article/9-things-you-should-know-about-the-chronicles-of-narnia/",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S19",
+   "type": "secondary",
+   "family": "encyclopedia",
+   "title": "The Chronicles of Narnia (Wikiwand / Wikipedia)",
+   "url": "https://www.wikiwand.com/en/articles/Narnia",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Quotes 'It All Began with a Picture'; LWW published by Geoffrey Bles on 16 October 1950."
+  },
+  {
+   "id": "S20",
+   "type": "secondary",
+   "family": "official",
+   "title": "C.S. Lewis Words and Worlds (Magdalen College, Oxford): Narnia",
+   "url": "https://cslewiswordsandworlds.magd.ox.ac.uk/narnia/",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S21",
+   "type": "secondary",
+   "family": "press",
+   "title": "C.S. Lewis Foundation, The Life of C.S. Lewis Timeline",
+   "url": "https://www.cslewis.org/resource/chronocsl/",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S22",
+   "type": "secondary",
+   "family": "press",
+   "title": "Visit the Malverns, 'The Malverns, the Gas Lamps and C. S. Lewis'",
+   "url": "https://www.visitthemalverns.org/blog/the-malverns-the-lampposts-and-c-s-lewis/",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Tourism page; presents the link as possible ('may have'), cites no historical source. Used only to report that the local tradition exists."
+  },
+  {
+   "id": "S23",
+   "type": "secondary",
+   "family": "press",
+   "title": "Lonely Planet, St Mary's Passage, Oxford",
+   "url": "https://www.lonelyplanet.com/england/oxford/attractions/st-mary-s-passage/a/poi-sig/1539625/358941",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Calls the Narnia link something that 'may or may not be true'. Used only to report that the tradition exists."
+  },
+  {
+   "id": "S24",
+   "type": "secondary",
+   "family": "press",
+   "title": "Shmoop, The Lion, the Witch and the Wardrobe: the lamppost (symbol)",
+   "url": "https://www.shmoop.com/lamppost-symbol.html",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S25",
+   "type": "community",
+   "family": "community",
+   "title": "NarniaWeb community forum, 'The Lamp Post (LWW & MN)'",
+   "url": "https://community.narniaweb.com/community/the-man-behind-the-wardrobe/the-lamp-post-lww-mn/",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S26",
+   "type": "official",
+   "family": "official",
+   "title": "Netflix Tudum, 'Greta Gerwig's Narnia: The Magician's Nephew' (release date, trailer), 15 Dec 2026",
+   "url": "https://www.netflix.com/tudum/articles/narnia-release-date",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S27",
+   "type": "secondary",
+   "family": "press",
+   "title": "SYFY Wire (Josh Weiss), second trailer shows the lamp-post's origin, 15 Dec 2026",
+   "url": "https://www.syfy.com/syfy-wire/second-trailer-greta-gerwig-narnia-movie-magicians-nephew-shows-lamppost-origin",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S28",
+   "type": "secondary",
+   "family": "press",
+   "title": "NarniaFans, 'Gaslighting the Lamp-Post' (quotes The Magician's Nephew ch. 15)",
+   "url": "https://narniafans.com/2025/08/gaslighting-the-lamp-post-what-the-timeline-change-could-mean-for-the-lamp-post-and-what-it-represents",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S29",
+   "type": "secondary",
+   "family": "press",
+   "title": "NarniaReflection blog, The Last Battle chapter 2",
+   "url": "https://narniareflection.blogspot.com/2014/10/the-last-battle-chapter-2-rashness-of.html",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S30",
+   "type": "secondary",
+   "family": "press",
+   "title": "LitCharts, The Magician's Nephew: chapter 13 summary",
+   "url": "https://www.litcharts.com/lit/the-magician-s-nephew/chapter-13",
+   "accessed": "2026-12-24",
+   "verified": false
+  },
+  {
+   "id": "S31",
+   "type": "primary_game",
+   "family": "game",
+   "title": "C.S. Lewis, The Magician's Nephew, ch. 1-7",
+   "locator": "The Magician's Nephew, ch. 1-7 (The Wrong Door to What Happened at the Front Door)",
+   "accessed": "2026-12-24",
+   "verified": false,
+   "notes": "Chapter range from the agent's knowledge of the text; plot cross-checked against the summary cited."
+  }
+ ],
+ "claims": [
+  {
+   "id": "C01",
+   "text": "In The Lion, the Witch and the Wardrobe, Lucy steps through a wardrobe into a snowy wood at night and sees a lit lamp-post, and wonders why there is a lamp-post in the middle of a wood.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S01",
+    "S24"
+   ],
+   "spoiler": "none",
+   "games": [
+    "lww"
+   ],
+   "evidence": [
+    {
+     "source_id": "S01",
+     "status": "matched",
+     "passage": "lamp-post lit at night in a snowy wood; Lucy wonders why it is in the middle of a wood (ch. 1)",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S24",
+     "status": "matched",
+     "passage": "the lamppost shows the children the way into Narnia",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C02",
+   "text": "The Faun Lucy meets describes the country as everything between the lamp-post and the great castle on the eastern sea.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S02"
+   ],
+   "spoiler": "none",
+   "games": [
+    "lww"
+   ],
+   "evidence": [
+    {
+     "source_id": "S02",
+     "status": "matched",
+     "passage": "all that lies between the lamp-post and the castle on the eastern sea (ch. 2)",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C03",
+   "text": "The lamp-post exposes Edmund's lie: after the Witch shows him the lamp-post, he later lets slip that they should aim for it, and Peter realises he has been there before.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S03",
+    "S24"
+   ],
+   "spoiler": "minor",
+   "games": [
+    "lww"
+   ],
+   "evidence": [
+    {
+     "source_id": "S03",
+     "status": "matched",
+     "passage": "Queen points out the same lamp-post (ch. 4); Edmund says aiming for the lamp-post, Peter: so you really were here (ch. 6)",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S24",
+     "status": "matched",
+     "passage": "Edmund's knowledge of the way to it reveals he had been there before",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C04",
+   "text": "At the end of the book, the four grown kings and queens hunting a White Stag find the lamp-post, half remember it as if in a dream, push on through coats, and tumble out of the wardrobe as children in their old clothes, at the same hour they left.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S04",
+    "S17"
+   ],
+   "spoiler": "major",
+   "games": [
+    "lww"
+   ],
+   "evidence": [
+    {
+     "source_id": "S04",
+     "status": "matched",
+     "passage": "pillar of iron with a lantern; seen the like before, as in a dream; through coats; old clothes; same day and hour (ch. 17)",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S17",
+     "status": "matched",
+     "passage": "they come upon the lamp-post, wonder if it's an iron tree, push through coats, tumble out in the same hour",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C05",
+   "text": "Lewis said the story began with a picture of a faun carrying an umbrella and parcels in a snowy wood, a picture that had been in his mind since he was about sixteen (essay 'It All Began with a Picture').",
+   "status": "real_world_fact",
+   "source_ids": [
+    "S18",
+    "S19",
+    "S20"
+   ],
+   "spoiler": "none",
+   "games": [],
+   "evidence": [
+    {
+     "source_id": "S18",
+     "status": "matched",
+     "passage": "a picture of a Faun carrying an umbrella and parcels in a snowy wood; since I was about sixteen",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S19",
+     "status": "matched",
+     "passage": "same quotation from It All Began with a Picture",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S20",
+     "status": "matched",
+     "passage": "mental pictures he had first seen in his teens of a faun in a snowy wood with an umbrella",
+     "accessed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "text": "The Lion, the Witch and the Wardrobe was published on 16 October 1950; it gives no explanation of where the lamp-post came from.",
+   "status": "real_world_fact",
+   "source_ids": [
+    "S19",
+    "S10",
+    "S24"
+   ],
+   "spoiler": "none",
+   "games": [],
+   "evidence": [
+    {
+     "source_id": "S19",
+     "status": "matched",
+     "passage": "published by Geoffrey Bles on 16 October 1950",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S10",
+     "status": "matched",
+     "passage": "The Magician's Nephew explains the lamp-post's origin",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S24",
+     "status": "matched",
+     "passage": "the prequel explains how the lamppost got there",
+     "accessed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "text": "Lewis began The Magician's Nephew in 1949, stalled more than once, finished it in early 1954, and it was published on 2 May 1955 as the sixth book, though its story comes first in the series' own timeline.",
+   "status": "real_world_fact",
+   "source_ids": [
+    "S10",
+    "S19"
+   ],
+   "spoiler": "none",
+   "games": [],
+   "evidence": [
+    {
+     "source_id": "S10",
+     "status": "matched",
+     "passage": "begun summer 1949; stopped; resumed 1953; finished early 1954; published 2 May 1955, The Bodley Head, sixth published; Lewis's letter to Laurence Krieg leaned toward reading in chronological order, which HarperCollins adopted (the story's chronology puts it first)",
+     "accessed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "text": "In The Magician's Nephew the lamp-post comes from London around 1900.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S05",
+    "S10"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew"
+   ],
+   "evidence": [
+    {
+     "source_id": "S10",
+     "status": "matched",
+     "passage": "the lamp-post is brought from London in 1900",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S05",
+     "status": "matched",
+     "passage": "London street (ch. 8)",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C09",
+   "text": "Jadis, loose in a London street with a crowd and police around her, wrenches the iron cross-bar off a lamp-post and uses it as a weapon.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S05",
+    "S16",
+    "S15"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew"
+   ],
+   "evidence": [
+    {
+     "source_id": "S16",
+     "status": "matched",
+     "passage": "Jadis tears an iron crossbar off the post, swings it at police and bystanders",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S15",
+     "status": "matched",
+     "passage": "the lamp-post bar which she brought from London",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C10",
+   "text": "Digory grabs Jadis with a magic ring and everyone touching is pulled along: Polly, Uncle Andrew, the cabman Frank and his horse Strawberry; they end up in a dark, empty place where a voice begins to sing.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S05",
+    "S16"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew"
+   ],
+   "evidence": [
+    {
+     "source_id": "S16",
+     "status": "matched",
+     "passage": "Digory grabs her ankle; chain of contact pulls Digory, Polly, Jadis, Uncle Andrew, Frank and Strawberry; darkness; a voice begins to sing",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C11",
+   "text": "The Lion's song makes the world: stars, then the sun, grass and trees, and Polly notices that what appears matches the notes of the song.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S06",
+    "S11",
+    "S15"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew"
+   ],
+   "evidence": [
+    {
+     "source_id": "S11",
+     "status": "matched",
+     "passage": "the song draws up grass and trees; Polly notices living things appear in step with the notes",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S15",
+     "status": "matched",
+     "passage": "low notes make fir trees, lighter notes primroses",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C12",
+   "text": "Jadis throws the iron bar at the Lion; it strikes him between the eyes, does him no harm, and falls into the grass.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S06",
+    "S11",
+    "S15"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew"
+   ],
+   "evidence": [
+    {
+     "source_id": "S11",
+     "status": "matched",
+     "passage": "throws an iron bar at the Lion; hits him between the eyes; unharmed",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S15",
+     "status": "matched",
+     "passage": "doesn't hurt him, falls to the ground",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C13",
+   "text": "The bar takes root and grows into a small lamp-post, growing like a tree.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S06",
+    "S11",
+    "S15"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew"
+   ],
+   "evidence": [
+    {
+     "source_id": "S11",
+     "status": "matched",
+     "passage": "the bar grows into a little lamp-post growing just like a tree",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S15",
+     "status": "matched",
+     "passage": "begins to grow into a new lamp-post",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C14",
+   "text": "Uncle Andrew sees only commercial possibilities: burying scrap iron to grow trains or battleships, and the place as a health resort.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S06",
+    "S11",
+    "S15"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew"
+   ],
+   "evidence": [
+    {
+     "source_id": "S11",
+     "status": "matched",
+     "passage": "commercial possibilities; burying scrap iron to grow trains or battleships; health resort",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S15",
+     "status": "matched",
+     "passage": "thinks of starting a sanitarium; profit from the land",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C15",
+   "text": "Other things grow in that new soil: a toffee the children plant becomes a toffee tree, and coins from Uncle Andrew's pocket become a gold and a silver tree; gold from the golden tree makes the first king's and queen's crowns.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S07",
+    "S13",
+    "S14",
+    "S30"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew"
+   ],
+   "evidence": [
+    {
+     "source_id": "S14",
+     "status": "matched",
+     "passage": "children plant the last toffee expecting a toffee tree (ch. 12)",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S13",
+     "status": "matched",
+     "passage": "Golden and Silver Trees sprang up from coins from Uncle Andrew's pocket; crowns for Frank and Helen made from them",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S30",
+     "status": "matched",
+     "passage": "next morning a toffee-tree has grown where they planted the candy (ch. 13)",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C16",
+   "text": "At the end of The Magician's Nephew, the lamp-post the Witch had planted without knowing it still shines day and night in the forest.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S08",
+    "S12",
+    "S28"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew"
+   ],
+   "evidence": [
+    {
+     "source_id": "S12",
+     "status": "matched",
+     "passage": "the Witch's unwittingly planted lamp-post shines in the forest",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S28",
+     "status": "matched",
+     "passage": "quotes the line: the lamp-post the Witch had planted, without knowing it, shone day and night",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C17",
+   "text": "The apple core Digory plants in London grows into a tree; years later it blows down and he has its wood made into the wardrobe of The Lion, the Witch and the Wardrobe.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S08",
+    "S10",
+    "S12"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew"
+   ],
+   "evidence": [
+    {
+     "source_id": "S10",
+     "status": "matched",
+     "passage": "tree blown down in a storm; Digory has its wood made into a wardrobe",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S12",
+     "status": "matched",
+     "passage": "Digory later has the tree's timber made into a wardrobe",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C18",
+   "text": "Lantern Waste, the forest around the lamp-post, is still named in the last book, where its talking trees are being cut down and a dryad brings the news.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S09",
+    "S29"
+   ],
+   "spoiler": "minor",
+   "games": [
+    "last-battle"
+   ],
+   "evidence": [
+    {
+     "source_id": "S29",
+     "status": "matched",
+     "passage": "ch. 2 mentions Lantern Waste, where Talking Trees are being cut down; a dryad brings the news",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C19",
+   "text": "One reading: a weapon thrown at the creator becomes a light in the forest and a guide between worlds; readers have compared it to evil turned to good, while others say Lewis was simply tying up a loose end from the first book.",
+   "status": "interpretation",
+   "source_ids": [
+    "S24",
+    "S25"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew",
+    "lww"
+   ],
+   "evidence": [
+    {
+     "source_id": "S24",
+     "status": "matched",
+     "passage": "guide/beacon; border between worlds",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S25",
+     "status": "matched",
+     "passage": "evil turned to good, like the cross; skeptics: tying up loose ends",
+     "accessed": "2026-12-24"
+    }
+   ],
+   "continuity": "books"
+  },
+  {
+   "id": "C20",
+   "text": "Lewis went to school in Malvern (Cherbourg House from 1911, Malvern College 1913-1914); Malvern's gas lamps are locally said to have inspired the lamp-post, but the tourism page presents it as possible and cites no evidence.",
+   "status": "real_world_fact",
+   "source_ids": [
+    "S21",
+    "S22"
+   ],
+   "spoiler": "none",
+   "games": [],
+   "evidence": [
+    {
+     "source_id": "S21",
+     "status": "matched",
+     "passage": "Cherbourg 1911 to June 1913; Malvern College September 1913 to June 1914",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S22",
+     "status": "matched",
+     "passage": "Malvern's lamps may have inspired the Narnia lamp-post; local tales; no source",
+     "accessed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "C21",
+   "text": "In Oxford, a doorway in St Mary's Passage with a lion's head and two golden fauns is often said to have inspired Narnia; guidebooks call it a story that may or may not be true.",
+   "status": "real_world_fact",
+   "source_ids": [
+    "S23"
+   ],
+   "spoiler": "none",
+   "games": [],
+   "evidence": [
+    {
+     "source_id": "S23",
+     "status": "matched",
+     "passage": "often said to have inspired elements of Narnia; may or may not be true",
+     "accessed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "C22",
+   "text": "Netflix's film Narnia: The Magician's Nephew, directed by Greta Gerwig, opens in theaters on February 12, 2027 and comes to Netflix in April; its trailer released December 15, 2026 shows the lamp-post springing from the earth (Netflix's description).",
+   "status": "real_world_fact",
+   "source_ids": [
+    "S26",
+    "S27"
+   ],
+   "spoiler": "none",
+   "games": [],
+   "evidence": [
+    {
+     "source_id": "S26",
+     "status": "matched",
+     "passage": "theaters Feb 12, 2027; Netflix in April; trailer shows the iconic lamppost springing from the earth; article dated Dec 15, 2026",
+     "accessed": "2026-12-24"
+    },
+    {
+     "source_id": "S27",
+     "status": "matched",
+     "passage": "new trailer shows the lamp-post sprouting; Netflix debut April 2",
+     "accessed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "id": "C23",
+   "text": "Using magic rings made by Digory's Uncle Andrew, Digory and Polly reach the dead world of Charn and wake its queen, Jadis, who follows them back to London and causes chaos there.",
+   "status": "confirmed_canon",
+   "source_ids": [
+    "S31",
+    "S10"
+   ],
+   "spoiler": "major",
+   "games": [
+    "nephew"
+   ],
+   "continuity": "books",
+   "evidence": [
+    {
+     "source_id": "S10",
+     "status": "matched",
+     "passage": "Uncle Andrew's rings; in Charn Digory rings a bell that wakes Jadis; Jadis follows them back to London and causes chaos there",
+     "accessed": "2026-12-24"
+    }
+   ]
+  }
+ ],
+ "open_questions": [
+  "Magician's Nephew chapter locators were not re-read against a printed copy this run (chapter summaries used); Lion, the Witch and the Wardrobe chapters were checked against a plain-text copy.",
+  "No statement by Lewis about what the lamp-post means, or where the image came from, was found; the script says so rather than guessing.",
+  "Malvern and Oxford inspiration stories are local tradition only and are worded that way (C20, C21).",
+  "Release dates from Netflix Tudum (15 Dec 2026): theaters Feb 12, 2027; Netflix 'in April' (SYFY gives April 2). The script says 'in April'.",
+  "Independent fact check (separate agent, 2026-12-24) applied: trailer wording ('shows', not 'opens with'), crowns from the golden tree, 'the book gives no explanation', the faun-picture wording, the waiting-period phrasing, the London fight order and the in-between wood. Lantern Waste naming worded conservatively (the name is sourced to The Last Battle ch. 2)."
+ ]
+}

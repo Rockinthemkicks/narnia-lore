@@ -1,0 +1,80 @@
+{
+  "errors": [],
+  "warnings": [
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Magician's Nephew chapter locators were not re-read against a printed copy this run (chapter summaries used); Lion, the Witch and the Wardrobe chapters were checked against a plain-text copy."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "No statement by Lewis about what the lamp-post means, or where the image came from, was found; the script says so rather than guessing."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Malvern and Oxford inspiration stories are local tradition only and are worded that way (C20, C21)."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Release dates from Netflix Tudum (15 Dec 2026): theaters Feb 12, 2027; Netflix 'in April' (SYFY gives April 2). The script says 'in April'."
+    },
+    {
+      "level": "warning",
+      "where": "dossier",
+      "rule": "open_question",
+      "detail": "Independent fact check (separate agent, 2026-12-24) applied: trailer wording ('shows', not 'opens with'), crowns from the golden tree, 'the book gives no explanation', the faun-picture wording, the waiting-period phrasing, the London fight order and the in-between wood. Lantern Waste naming worded conservatively (the name is sourced to The Last Battle ch. 2)."
+    }
+  ],
+  "passed": true,
+  "structurally_valid": true,
+  "factually_verified": false,
+  "readiness": {
+    "C01": "corroborated",
+    "C02": "corroborated",
+    "C03": "corroborated",
+    "C04": "corroborated",
+    "C05": "corroborated",
+    "C06": "corroborated",
+    "C07": "matched",
+    "C08": "corroborated",
+    "C09": "corroborated",
+    "C10": "matched",
+    "C11": "matched",
+    "C12": "matched",
+    "C13": "matched",
+    "C14": "matched",
+    "C15": "matched",
+    "C16": "matched",
+    "C17": "corroborated",
+    "C18": "matched",
+    "C19": "corroborated",
+    "C20": "matched",
+    "C21": "matched",
+    "C22": "corroborated",
+    "C23": "matched"
+  },
+  "readiness_counts": {
+    "verified": 0,
+    "corroborated": 11,
+    "matched": 12,
+    "unsupported": 0,
+    "disputed": 0
+  },
+  "escalate": [],
+  "stats": {
+    "sources": 31,
+    "claims": 23,
+    "confirmed_canon": 16,
+    "interpretation": 1,
+    "fan_theory": 0,
+    "speculation": 0,
+    "real_world_fact": 6
+  }
+}

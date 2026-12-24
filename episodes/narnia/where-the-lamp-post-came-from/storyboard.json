@@ -1,0 +1,433 @@
+{
+  "visuals": [
+    {
+      "visual_id": "img_lamp_snow",
+      "scene": 1,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Atmospheric, wintry, quietly magical, non-graphic. A single old-fashioned black iron gas lamp-post with a glowing warm golden lantern stands alone in the centre of a deep snowy fir forest at night, soft snow falling through its light, deep blue shadows all around, a strong clear silhouette against the dark, high contrast, uncluttered, no people, no path. No text."
+    },
+    {
+      "visual_id": "img_lucy_lamp",
+      "scene": 2,
+      "chapter": "ch01",
+      "kind": "illustration",
+      "prompt": "Wondering, hushed, wintry, non-graphic. Seen from behind, a small girl of about eight with short fair hair, in a 1940s woollen cardigan and pleated skirt stands small in deep snow at night between dark fir trees, looking up at an old iron gas lamp-post glowing golden a few steps ahead, snowflakes in the light, an open wardrobe door faintly visible far behind her among the trees. No text."
+    },
+    {
+      "visual_id": "v003",
+      "scene": 3,
+      "chapter": "ch01",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v004",
+      "scene": 4,
+      "chapter": "ch02",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_faun_lamp",
+      "scene": 4,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Charming, wintry, gentle, non-graphic. Under an old iron gas lamp-post glowing golden in a snowy fir wood at dusk, a gentle faun with curly hair, small horns, goat legs and a red woollen scarf, holding an umbrella over his head and an armful of brown paper parcels, stops in surprise in front of a small girl of about eight with short fair hair, in a 1940s woollen cardigan and pleated skirt, both looking at each other, snow falling. No text."
+    },
+    {
+      "visual_id": "img_faun_alone",
+      "scene": 5,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Dreamlike, soft, wintry, non-graphic. a gentle faun with curly hair, small horns, goat legs and a red woollen scarf, holding an umbrella over his head and an armful of brown paper parcels, walks alone through a quiet snowy wood, seen from the side, his breath misting, the edges of the picture fading into white like a remembered daydream. No text."
+    },
+    {
+      "visual_id": "v007",
+      "scene": 6,
+      "chapter": "ch02",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_edmund_slip",
+      "scene": 7,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Tense, wintry, non-graphic. In a snowy fir wood by day, a boy of about ten with dark hair and a sulky face, in a grey 1940s school jumper and shorts points the way ahead with a careless hand, while two older children and a small girl of about eight with short fair hair, in a 1940s woollen cardigan and pleated skirt turn to stare at him in sudden realisation, a lamp-post just visible far off between the trees. No text."
+    },
+    {
+      "visual_id": "img_royals_lamp",
+      "scene": 8,
+      "chapter": "ch02",
+      "kind": "illustration",
+      "prompt": "Golden, wistful, non-graphic. Two grown young kings and two grown young queens in rich hunting clothes and simple gold circlets stand in a thicket of a sunlit forest, gazing curiously at an old iron lamp-post overgrown with ivy, a white stag vanishing between the trees beyond. No text."
+    },
+    {
+      "visual_id": "v010",
+      "scene": 9,
+      "chapter": "ch03",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_study_1950",
+      "scene": 9,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Quiet, scholarly, warm, non-graphic. A cluttered 1950s English study at evening, a typewriter-free wooden desk with a fountain pen, a stack of handwritten manuscript pages, a pipe in an ashtray, tall bookshelves, a green-shaded desk lamp, rain on the window. No people. No text."
+    },
+    {
+      "visual_id": "v012",
+      "scene": 10,
+      "chapter": "ch03",
+      "kind": "text_card"
+    },
+    {
+      "visual_id": "img_new_book",
+      "scene": 11,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Warm, nostalgic, non-graphic. A child's hands in 1950s cardigan sleeves open a brand-new plain cloth-bound hardback book with a blank green cover and no title, at a kitchen table by a sunny window, a cup of tea beside it. No text."
+    },
+    {
+      "visual_id": "img_london_1900",
+      "scene": 12,
+      "chapter": "ch03",
+      "kind": "illustration",
+      "prompt": "Atmospheric, bustling, non-graphic. A wet Edwardian London street around 1900 at dusk, horse-drawn hansom cabs, people in top hats and long skirts, a row of black iron gas street lamps glowing along the pavement, fog in the distance. No text."
+    },
+    {
+      "visual_id": "v015",
+      "scene": 13,
+      "chapter": "ch04",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_queen_london",
+      "scene": 13,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Dramatic, comic-tense, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, far taller than everyone around her, strides down a crowded Edwardian London street at dusk, astonished onlookers in hats stepping back, gas lamps glowing, a hansom cab behind her. No text."
+    },
+    {
+      "visual_id": "img_queen_bar",
+      "scene": 14,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Dramatic, non-graphic, non-violent. On a wet Edwardian London street at dusk, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands beside an old iron gas street lamp, holding high a long bent iron bar she has torn from it, a wary crowd and a few London policemen in tall helmets keeping their distance, the gas flame flickering. No text."
+    },
+    {
+      "visual_id": "img_chain",
+      "scene": 15,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Swirling, magical, non-graphic. A chain of figures caught in a whirl of green light: a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches gripping the heel of a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress holding his hand, a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat clinging on, and a sturdy London cabman in a bowler hat holding the bridle of a brown cart horse, all being pulled upward and away, a London street fading below. No text."
+    },
+    {
+      "visual_id": "img_dark_void",
+      "scene": 16,
+      "chapter": "ch04",
+      "kind": "illustration",
+      "prompt": "Mysterious, hushed, non-graphic. Almost total darkness, a few small dim figures and a horse barely visible standing on flat empty ground, and far off on the horizon the very first faint glow of light, as if something is about to begin. No text."
+    },
+    {
+      "visual_id": "v020",
+      "scene": 17,
+      "chapter": "ch05",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_lion_singing",
+      "scene": 17,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Wondrous, golden, non-graphic. a great golden lion with a deep mane and a kind, solemn face stands on a low hill at sunrise, mouth open as if singing, ribbons of golden light rising from newborn grass and young trees spreading across a wide empty valley below, the last stars fading. No text."
+    },
+    {
+      "visual_id": "img_queen_throws",
+      "scene": 18,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Dramatic, tense, non-graphic. At the edge of a new green valley at sunrise, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown draws back her arm to hurl a bent iron bar, her face twisted with fury, golden light streaming past her. No text."
+    },
+    {
+      "visual_id": "img_bar_grass",
+      "scene": 19,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Quiet, luminous, non-graphic. Close view of a long bent black iron bar lying in fresh, dewy, bright green new grass at sunrise, tiny new shoots and flowers around it, soft golden light. No text."
+    },
+    {
+      "visual_id": "img_small_lamp",
+      "scene": 20,
+      "chapter": "ch05",
+      "kind": "illustration",
+      "prompt": "Magical, wondrous, non-graphic. A small, knee-high old-fashioned iron lamp-post growing up out of fresh green grass in a new meadow like a young plant, its tiny lantern glowing, little roots and shoots at its base, morning light. No people. No text."
+    },
+    {
+      "visual_id": "v025",
+      "scene": 21,
+      "chapter": "ch05",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v026",
+      "scene": 22,
+      "chapter": "ch06",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_uncle_scheme",
+      "scene": 22,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Comic, greedy, non-graphic. a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat crouches beside a small glowing lamp-post growing in a sunlit meadow, rubbing his hands together, eyes gleaming, while in a dreamy cloud above him float little images of steam trains, battleships and a grand hotel. No text."
+    },
+    {
+      "visual_id": "img_polly_wonder",
+      "scene": 23,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Gentle, luminous, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress stands in a sunlit new meadow, face lit with wonder, watching flowers and young trees open around her, golden light on her face. No text."
+    },
+    {
+      "visual_id": "img_toffee_tree",
+      "scene": 24,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Whimsical, sunny, non-graphic. A small sapling with papery pale leaves and little brown date-like fruits growing in a fresh meadow at dawn, a crumpled paper sweet bag lying in the grass beside it. No text."
+    },
+    {
+      "visual_id": "img_gold_silver_trees",
+      "scene": 25,
+      "chapter": "ch06",
+      "kind": "illustration",
+      "prompt": "Rich, magical, non-graphic. Two young trees side by side in a new meadow, one with leaves of shining gold, one with leaves of bright silver, glittering in the sun, a few small coins half-buried in the grass at their roots. No text."
+    },
+    {
+      "visual_id": "v031",
+      "scene": 26,
+      "chapter": "ch06",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v032",
+      "scene": 27,
+      "chapter": "ch07",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_lamp_forest_day",
+      "scene": 27,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Peaceful, green, non-graphic. An old iron lamp-post glowing softly in broad daylight among tall young oak and beech trees of an ancient-feeling forest, birds in the branches, dappled light, no people. No text."
+    },
+    {
+      "visual_id": "img_dryad",
+      "scene": 28,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Sorrowful, solemn, non-graphic. A tall slender tree-spirit woman with leaf-green hair and bark-like robes runs out of a forest edge in grey evening light, her hands raised in alarm, a few felled tree stumps behind her. No text."
+    },
+    {
+      "visual_id": "img_wardrobe_tree",
+      "scene": 29,
+      "chapter": "ch07",
+      "kind": "illustration",
+      "prompt": "Warm, nostalgic, non-graphic. In a cosy Edwardian workshop, a craftsman's half-finished tall carved wooden wardrobe stands beside a great fallen apple-tree trunk and stacked planks of pale wood, sawdust in the sunlight. No people. No text."
+    },
+    {
+      "visual_id": "v036",
+      "scene": 30,
+      "chapter": "ch07",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v037",
+      "scene": 31,
+      "chapter": "ch08",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_lamp_dusk",
+      "scene": 31,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Contemplative, wintry, non-graphic. An old iron lamp-post glowing at the border where a snowy forest meets the edge of a darker wood at dusk, half its light falling on snow and half on shadow, no people. No text."
+    },
+    {
+      "visual_id": "v039",
+      "scene": 32,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v040",
+      "scene": 33,
+      "chapter": "ch08",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "img_malvern_lamps",
+      "scene": 34,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Nostalgic, misty, non-graphic. An old cast-iron gas lamp on a quiet hillside path above a small English spa town of Victorian houses, green hills rising behind, morning mist, no people. No text."
+    },
+    {
+      "visual_id": "img_oxford_door",
+      "scene": 35,
+      "chapter": "ch08",
+      "kind": "illustration",
+      "prompt": "Atmospheric, historic, non-graphic. A narrow old stone lane in an English university city at dusk, a heavy wooden door with a carved lion's-head door knocker framed by two small gilded carved faun figures, a lantern glowing nearby, no people. No text."
+    },
+    {
+      "visual_id": "v043",
+      "scene": 36,
+      "chapter": "ch09",
+      "kind": "chapter_card"
+    },
+    {
+      "visual_id": "img_cinema",
+      "scene": 36,
+      "chapter": "ch09",
+      "kind": "illustration",
+      "prompt": "Warm, anticipatory, non-graphic. The interior of a grand old empty cinema with rows of red velvet seats, a soft beam of projector light crossing the dark, a blank glowing screen. No people. No text."
+    },
+    {
+      "visual_id": "v045",
+      "scene": 37,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v046",
+      "scene": 38,
+      "chapter": "ch09",
+      "kind": "reuse"
+    },
+    {
+      "visual_id": "v047",
+      "scene": 39,
+      "chapter": "ch09",
+      "kind": "reuse"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "passed": true,
+  "open_slots": {},
+  "variety": {
+    "chapters": {
+      "ch01": {
+        "new_pictures": 2,
+        "repeats": 1,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch02": {
+        "new_pictures": 4,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch03": {
+        "new_pictures": 3,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 1,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch04": {
+        "new_pictures": 4,
+        "repeats": 0,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      },
+      "ch05": {
+        "new_pictures": 4,
+        "repeats": 0,
+        "reframes": 1,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      },
+      "ch06": {
+        "new_pictures": 4,
+        "repeats": 1,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 0
+      },
+      "ch07": {
+        "new_pictures": 3,
+        "repeats": 1,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 2
+      },
+      "ch08": {
+        "new_pictures": 3,
+        "repeats": 2,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 3
+      },
+      "ch09": {
+        "new_pictures": 1,
+        "repeats": 3,
+        "reframes": 0,
+        "graphics": 0,
+        "cards": 0,
+        "footage": 0,
+        "footage_slots": 0,
+        "generic_pictures": 1
+      }
+    },
+    "totals": {
+      "new_pictures": 28,
+      "repeats": 8,
+      "reframes": 1,
+      "graphics": 0,
+      "cards": 2,
+      "footage": 0,
+      "footage_slots": 0,
+      "generic_pictures": 12
+    },
+    "most_shown": {
+      "img_lamp_snow": 4,
+      "img_lucy_lamp": 3,
+      "img_bar_grass": 2,
+      "img_small_lamp": 2,
+      "img_lamp_dusk": 2,
+      "img_faun_lamp": 1,
+      "img_faun_alone": 1,
+      "img_edmund_slip": 1
+    },
+    "warnings": []
+  }
+}

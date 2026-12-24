@@ -65,12 +65,32 @@ Ranked ideas (demand · fit · timing · competition):
 4. The right order to read Narnia — perennial; best in late January, just before the film.
 5. Charn and the Deplorable Word — only a Spanish video found; overlaps episode 2, so leave a gap.
 
+## Weekly scout, 2026-12-24 (agent)
+
+Phase: **pre-release**, 7 weeks out (Netflix Tudum, 15 Dec 2026: theaters Feb 12, 2027, on Netflix in April; SYFY Wire gives
+Netflix Apr 2). Netflix describes the 15 Dec trailer as showing the lamp-post springing from the earth (SYFY: "reveals origin of
+iconic Narnia landmark"), so the lamp-post is a live search topic. Trade headlines are still mostly about the lion's voice casting
+(Hollywood Reporter: "fan fury"), which this channel deliberately avoids. YouTube data: 2 videos with analytics (23 and 14 views),
+far too few for lessons, so outside benchmarks only: the playbook's outliers are led by C.S. Lewis commentary (13x, 3.7x, 4.4x),
+full-story fantasy explainers (FF7 9.1x, Dune 5.2x) and a letters-based Susan explainer (2.2x). Not checked this week: TikTok/X
+and live Reddit threads (no direct access from this session); web search and NarniaWeb/NarniaFans used instead.
+
+Ranked ideas (demand · fit · timing · competition):
+1. **Where Narnia's lamp-post really came from** — named in Netflix's own trailer description, the channel's namesake, no dedicated
+   English explainer found (Grok lead confirmed by our search); book-canon fit. **Made this week (experiment: 8-10 min length arm).**
+2. The right order to read Narnia — perennial; best published late January, just before the film. Good candidate for the
+   12-13 min length arm.
+3. Why Susan wasn't at the end — steady outlier (2.2-10x on small channels); spoils The Last Battle, needs care.
+4. Aslan sings Narnia into being: the creation song — Gerwig's "universe built out of music" quote (SYFY, 15 Dec) makes it timely;
+   avoid the voice-casting argument.
+5. Charn and the Deplorable Word — still only a Spanish video; overlaps episode 2, leave a gap.
+
 ## Phase 1 — before the film (now to Feb 2027): set up The Magician's Nephew
 1. ~~The Magician's Nephew explained: how Narnia began~~ (done, see below)
 2. ~~Who is the White Witch? Her full story from her dead world to the hundred-year winter~~ (done, see below)
 3. The world that died: the full history of Charn and the Deplorable Word
 4. The Wood between the Worlds: how the rings work and every world we know of
-5. Why there's a lamp-post in the middle of a forest (and where the wardrobe really came from)
+5. ~~Why there's a lamp-post in the middle of a forest~~ (made 2026-12-24)
 6. Digory and Polly: the two children who started everything, and what happened to them after
 7. The right order to read Narnia (publication vs chronological) and what each order changes
 8. Every confirmed detail about Greta Gerwig's Narnia so far (official sources only, labelled as reported)

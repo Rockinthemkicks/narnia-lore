@@ -1,0 +1,85 @@
+{
+  "chapter_id": "ch03",
+  "summary": "The publication gap: 1950 to 1955.",
+  "segments": [
+    {
+      "narration": "The book gives no explanation at all. The book came out on the 16th of October 1950, and the lamp-post simply stands there, lit, in a forest with no streets.",
+      "claim_ids": [
+        "C06"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_study_1950",
+          "kind": "illustration",
+          "prompt": "Quiet, scholarly, warm, non-graphic. A cluttered 1950s English study at evening, a typewriter-free wooden desk with a fountain pen, a stack of handwritten manuscript pages, a pipe in an ashtray, tall bookshelves, a green-shaded desk lamp, rain on the window. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "He had actually started the story that explains it in 1949, right after the first book. But it stalled more than once, and he didn't finish it until early 1954.",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE LONG WAIT",
+          "lines": [],
+          "rows": [
+            [
+              "1949",
+              "the prequel begun"
+            ],
+            [
+              "1950",
+              "The Lion, the Witch and the Wardrobe published"
+            ],
+            [
+              "1954",
+              "the prequel finished"
+            ],
+            [
+              "1955",
+              "The Magician's Nephew published"
+            ]
+          ],
+          "motion": "none"
+        }
+      ]
+    },
+    {
+      "narration": "It was published on the 2nd of May 1955, the sixth Narnia book to come out, but the first in the story's own timeline. So it was four and a half years before readers learned where the lamp-post came from.",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "img_new_book",
+          "kind": "illustration",
+          "prompt": "Warm, nostalgic, non-graphic. A child's hands in 1950s cardigan sleeves open a brand-new plain cloth-bound hardback book with a blank green cover and no title, at a kitchen table by a sunny window, a cup of tea beside it. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "And the answer begins somewhere nobody expected: a London street, around 1900.",
+      "claim_ids": [
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "img_london_1900",
+          "kind": "illustration",
+          "prompt": "Atmospheric, bustling, non-graphic. A wet Edwardian London street around 1900 at dusk, horse-drawn hansom cabs, people in top hats and long skirts, a row of black iron gas street lamps glowing along the pavement, fog in the distance. No text.",
+          "motion": "pan_right",
+          "look": "neutral"
+        }
+      ]
+    }
+  ]
+}

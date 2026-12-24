@@ -1,0 +1,48 @@
+{
+  "chapter_id": "ch01",
+  "summary": "Story-led hook, 30-40 s, key frame, spoiler warning.",
+  "segments": [
+    {
+      "narration": "A little girl pushes through the fur coats at the back of a wardrobe, and finds snow under her shoes. It's night. And ahead of her, in the middle of the trees, a lamp-post is burning.",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamp_snow",
+          "kind": "illustration",
+          "prompt": "Atmospheric, wintry, quietly magical, non-graphic. A single old-fashioned black iron gas lamp-post with a glowing warm golden lantern stands alone in the centre of a deep snowy fir forest at night, soft snow falling through its light, deep blue shadows all around, a strong clear silhouette against the dark, high contrast, uncluttered, no people, no path. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Why is there a lamp-post in a wood? It would be almost five years before readers found out.",
+      "claim_ids": [
+        "C01",
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "img_lucy_lamp",
+          "kind": "illustration",
+          "prompt": "Wondering, hushed, wintry, non-graphic. Seen from behind, a small girl of about eight with short fair hair, in a 1940s woollen cardigan and pleated skirt stands small in deep snow at night between dark fir trees, looking up at an old iron gas lamp-post glowing golden a few steps ahead, snowflakes in the light, an open wardrobe door faintly visible far behind her among the trees. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "When C.S. Lewis gave one, it was stranger than anyone guessed. Full spoilers for The Magician's Nephew.",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_lamp_snow",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    }
+  ]
+}

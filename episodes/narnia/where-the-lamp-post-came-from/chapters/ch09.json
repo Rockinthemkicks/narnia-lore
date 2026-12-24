@@ -1,0 +1,66 @@
+{
+  "chapter_id": "ch09",
+  "summary": "The film (dates only), the close.",
+  "segments": [
+    {
+      "narration": "Netflix's new film of The Magician's Nephew, directed by Greta Gerwig, opens in theaters on February 12th, 2027, and comes to Netflix in April.",
+      "claim_ids": [
+        "C22"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_cinema",
+          "kind": "illustration",
+          "prompt": "Warm, anticipatory, non-graphic. The interior of a grand old empty cinema with rows of red velvet seats, a soft beam of projector light crossing the dark, a blank glowing screen. No people. No text.",
+          "motion": "zoom_in",
+          "look": "neutral"
+        }
+      ]
+    },
+    {
+      "narration": "Netflix says its newest trailer shows the lamp-post springing up out of the earth. How the film tells the rest is its own story, separate from the books.",
+      "claim_ids": [
+        "C22"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_small_lamp",
+          "motion": "zoom_to:0.5,0.5,0.7"
+        }
+      ]
+    },
+    {
+      "narration": "But in the book, it's one of the strangest origins in all of Narnia. A queen tore a piece off a London street lamp to fight with. She threw it at the one who was singing a world into life. It couldn't hurt him. So it grew, and it gave light.",
+      "claim_ids": [
+        "C09",
+        "C12",
+        "C13",
+        "C16"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_lamp_snow",
+          "motion": "zoom_to:0.5,0.45,0.7"
+        }
+      ]
+    },
+    {
+      "narration": "And one winter night, a little girl stepping out of a wardrobe saw it burning in the snow, and wondered why it was there. Now you know.",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_lucy_lamp",
+          "motion": "zoom_out"
+        }
+      ]
+    }
+  ]
+}

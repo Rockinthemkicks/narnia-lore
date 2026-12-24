@@ -28,6 +28,12 @@
       "episode": "true-story-magicians-nephew",
       "arm": "statement title",
       "date": "2026-12-17"
+    },
+    {
+      "key": "length_minutes",
+      "episode": "where-the-lamp-post-came-from",
+      "arm": "8-10 min",
+      "date": "2026-12-24"
     }
   ]
 }

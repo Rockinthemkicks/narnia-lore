@@ -1,0 +1,59 @@
+{
+  "mode": "gaming-lore",
+  "title": "Where Narnia's Lamp-Post Really Came From (Before the Movie)",
+  "franchise": "narnia",
+  "games": [
+    "lww",
+    "nephew",
+    "last-battle",
+    "netflix-nephew"
+  ],
+  "continuity": [
+    "books",
+    "netflix"
+  ],
+  "documentary_format": "explainer",
+  "target_minutes": [
+    8,
+    10
+  ],
+  "spoiler_level": "full",
+  "scope": "The lamp-post in The Lion, the Witch and the Wardrobe, its origin in The Magician's Nephew (full spoilers, announced in the opening), the five-year publication gap, readings of what it means (as interpretation), and the unconfirmed real-world inspiration stories. Film: release date and Netflix's own description of the trailer only.",
+  "thesis": "The lamp-post Lucy finds was never explained in 1950. Five years later Lewis revealed it was a weapon, thrown at the one who sang the world into being, and it grew into a light anyway.",
+  "experiment": "Length: the 8-10 minute arm of the playbook's 'length_minutes' experiment (first arm, 2026-12-24); the next comparable explainer gets the 12-13 minute arm. Opening stays the standard 30-40 s story-led hook and the title stays a statement, as in episode 3, so only the length changes.",
+  "description": "Lucy steps out of a wardrobe into a snowy wood at night, and the first thing she sees is a lamp-post. Why is there a lamp-post in the middle of a forest? For almost five years readers had no answer. Then, in The Magician's Nephew, C.S. Lewis told us: it was a broken piece of a London street lamp, thrown as a weapon at the lion who sang the world into being, and it grew.\n\nThis is the full story of the lamp-post in the books: the fight in a London street, the iron bar in the new grass, the toffee tree and the golden tree, Lantern Waste, the wardrobe made from an apple tree, and the lamp-post's last appearance. Plus what readers think it means, and the Malvern and Oxford stories about where Lewis got the idea (neither confirmed).\n\nFull spoilers for The Magician's Nephew, and some for The Lion, the Witch and the Wardrobe. The books are the canon this channel follows; Greta Gerwig's Netflix film (in theaters February 12, 2027) is its own continuity, and nothing here comes from it beyond its release date and Netflix's description of the trailer. Readings of the lamp-post's meaning are interpretation, and presented that way.",
+  "chapter_looks": {
+    "ch01": "winter",
+    "ch02": "winter",
+    "ch03": "neutral",
+    "ch04": "neutral",
+    "ch05": "new_creation",
+    "ch06": "new_creation",
+    "ch07": "new_creation",
+    "ch08": "neutral",
+    "ch09": "winter"
+  },
+  "score": true,
+  "watch_names": [
+    "Digory",
+    "Polly",
+    "Jadis",
+    "Lucy",
+    "Edmund",
+    "Tumnus",
+    "Andrew",
+    "Strawberry",
+    "Frank",
+    "Gerwig",
+    "Malvern",
+    "Lantern"
+  ],
+  "thumbnail": {
+    "bg": "img_lamp_snow",
+    "lines": [
+      "WHERE IT",
+      "CAME FROM"
+    ],
+    "tag": "BEFORE THE MOVIE · BOOK SPOILERS"
+  }
+}

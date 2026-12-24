@@ -1,0 +1,66 @@
+{
+  "chapter_id": "ch04",
+  "summary": "Jadis in London, the cross-bar, the fall into darkness.",
+  "segments": [
+    {
+      "narration": "In The Magician's Nephew, two children, Digory and Polly, use magic rings made by Digory's uncle, Andrew. They reach a dead world called Charn, and wake its queen, Jadis. And she follows them home, to London.",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_queen_london",
+          "kind": "illustration",
+          "prompt": "Dramatic, comic-tense, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, far taller than everyone around her, strides down a crowded Edwardian London street at dusk, astonished onlookers in hats stepping back, gas lamps glowing, a hansom cab behind her. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "As a crowd and the police close in, Jadis wrenches the iron cross-bar off a lamp-post and swings it to drive them back.",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "img_queen_bar",
+          "kind": "illustration",
+          "prompt": "Dramatic, non-graphic, non-violent. On a wet Edwardian London street at dusk, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands beside an old iron gas street lamp, holding high a long bent iron bar she has torn from it, a wary crowd and a few London policemen in tall helmets keeping their distance, the gas flame flickering. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Digory grabs hold of her with a magic ring, to drag her out of our world. But everyone touching is pulled along too: Polly, Uncle Andrew, a London cabman named Frank, and his horse, Strawberry. And the bar comes with them, still in her hand.",
+      "claim_ids": [
+        "C10",
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "img_chain",
+          "kind": "illustration",
+          "prompt": "Swirling, magical, non-graphic. A chain of figures caught in a whirl of green light: a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches gripping the heel of a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress holding his hand, a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat clinging on, and a sturdy London cabman in a bowler hat holding the bridle of a brown cart horse, all being pulled upward and away, a London street fading below. No text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "narration": "After a brief stop in a quiet, in-between wood, they end up somewhere completely dark and empty. And then, in the dark, a voice begins to sing.",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "img_dark_void",
+          "kind": "illustration",
+          "prompt": "Mysterious, hushed, non-graphic. Almost total darkness, a few small dim figures and a horse barely visible standing on flat empty ground, and far off on the horizon the very first faint glow of light, as if something is about to begin. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

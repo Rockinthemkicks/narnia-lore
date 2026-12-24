@@ -1,0 +1,87 @@
+{
+  "chapter_id": "ch02",
+  "summary": "The lamp-post in the first book: the faun, the landmark, Edmund's lie, the ending.",
+  "segments": [
+    {
+      "narration": "In The Lion, the Witch and the Wardrobe, the lamp-post is the first thing Lucy finds in Narnia, and it's where she meets a faun carrying parcels and an umbrella.",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_faun_lamp",
+          "kind": "illustration",
+          "prompt": "Charming, wintry, gentle, non-graphic. Under an old iron gas lamp-post glowing golden in a snowy fir wood at dusk, a gentle faun with curly hair, small horns, goat legs and a red woollen scarf, holding an umbrella over his head and an armful of brown paper parcels, stops in surprise in front of a small girl of about eight with short fair hair, in a 1940s woollen cardigan and pleated skirt, both looking at each other, snow falling. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "That faun is where the whole story started. Lewis said the book began with a picture he'd carried in his head since he was about sixteen: a faun with an umbrella and parcels, in a snowy wood.",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_faun_alone",
+          "kind": "illustration",
+          "prompt": "Dreamlike, soft, wintry, non-graphic. a gentle faun with curly hair, small horns, goat legs and a red woollen scarf, holding an umbrella over his head and an armful of brown paper parcels, walks alone through a quiet snowy wood, seen from the side, his breath misting, the edges of the picture fading into white like a remembered daydream. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "narration": "The picture, as he described it, doesn't mention a lamp-post. But in the book, the lamp-post becomes a landmark. The faun describes his whole country as everything between the lamp-post and a great castle on the eastern sea.",
+      "claim_ids": [
+        "C05",
+        "C02"
+      ],
+      "visuals": [
+        {
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "FROM THE LAMP-POST TO THE EASTERN SEA",
+          "lines": [
+            "The Lion, the Witch and the Wardrobe, ch. 2"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_faun_lamp"
+        }
+      ]
+    },
+    {
+      "narration": "It even gives a liar away. Edmund pretends he's never been to Narnia, until he lets slip that they ought to head for the lamp-post.",
+      "claim_ids": [
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "img_edmund_slip",
+          "kind": "illustration",
+          "prompt": "Tense, wintry, non-graphic. In a snowy fir wood by day, a boy of about ten with dark hair and a sulky face, in a grey 1940s school jumper and shorts points the way ahead with a careless hand, while two older children and a small girl of about eight with short fair hair, in a 1940s woollen cardigan and pleated skirt turn to stare at him in sudden realisation, a lamp-post just visible far off between the trees. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "And at the very end, the four children, now grown kings and queens, ride after a white stag and come upon it again. They half remember it, as if from a dream. A few steps on, branches become coats, and they tumble out of the wardrobe as children, in the very same hour they left.",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "img_royals_lamp",
+          "kind": "illustration",
+          "prompt": "Golden, wistful, non-graphic. Two grown young kings and two grown young queens in rich hunting clothes and simple gold circlets stand in a thicket of a sunlit forest, gazing curiously at an old iron lamp-post overgrown with ivy, a white stag vanishing between the trees beyond. No text.",
+          "motion": "zoom_in",
+          "look": "golden_age"
+        }
+      ]
+    }
+  ]
+}

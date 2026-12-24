@@ -1,0 +1,79 @@
+{
+  "chapter_id": "ch05",
+  "summary": "The creation song, the bar thrown, the bar grows.",
+  "segments": [
+    {
+      "narration": "The singer is a great lion. As he sings, stars come out, then the sun rises, and grass and trees spread across the empty land. Polly notices that what appears seems to follow the notes of the song.",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_lion_singing",
+          "kind": "illustration",
+          "prompt": "Wondrous, golden, non-graphic. a great golden lion with a deep mane and a kind, solemn face stands on a low hill at sunrise, mouth open as if singing, ribbons of golden light rising from newborn grass and young trees spreading across a wide empty valley below, the last stars fading. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "Jadis doesn't wait to see more. She hurls the iron bar straight at the lion's head.",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_queen_throws",
+          "kind": "illustration",
+          "prompt": "Dramatic, tense, non-graphic. At the edge of a new green valley at sunrise, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown draws back her arm to hurl a bent iron bar, her face twisted with fury, golden light streaming past her. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "It strikes him right between the eyes, and it does nothing at all. He doesn't even pause. The bar drops into the new grass.",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_bar_grass",
+          "kind": "illustration",
+          "prompt": "Quiet, luminous, non-graphic. Close view of a long bent black iron bar lying in fresh, dewy, bright green new grass at sunrise, tiny new shoots and flowers around it, soft golden light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "And then it starts to grow. A little later the children spot it: a small lamp-post, pushing up out of the ground, growing just like a young tree.",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_small_lamp",
+          "kind": "illustration",
+          "prompt": "Magical, wondrous, non-graphic. A small, knee-high old-fashioned iron lamp-post growing up out of fresh green grass in a new meadow like a young plant, its tiny lantern glowing, little roots and shoots at its base, morning light. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "This world is so new, and so full of life, that even a piece of broken street lamp takes root.",
+      "claim_ids": [
+        "C13",
+        "C15"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_small_lamp",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    }
+  ]
+}

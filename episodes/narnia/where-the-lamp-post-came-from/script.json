@@ -1,0 +1,786 @@
+{
+  "title": "Where Narnia's Lamp-Post Really Came From (Before the Movie)",
+  "mode": "gaming-lore",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "narration": "A little girl pushes through the fur coats at the back of a wardrobe, and finds snow under her shoes. It's night. And ahead of her, in the middle of the trees, a lamp-post is burning.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Opening",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "img_lamp_snow",
+          "kind": "illustration",
+          "prompt": "Atmospheric, wintry, quietly magical, non-graphic. A single old-fashioned black iron gas lamp-post with a glowing warm golden lantern stands alone in the centre of a deep snowy fir forest at night, soft snow falling through its light, deep blue shadows all around, a strong clear silhouette against the dark, high contrast, uncluttered, no people, no path. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 2,
+      "narration": "Why is there a lamp-post in a wood? It would be almost five years before readers found out.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Opening",
+      "claim_ids": [
+        "C01",
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "img_lucy_lamp",
+          "kind": "illustration",
+          "prompt": "Wondering, hushed, wintry, non-graphic. Seen from behind, a small girl of about eight with short fair hair, in a 1940s woollen cardigan and pleated skirt stands small in deep snow at night between dark fir trees, looking up at an old iron gas lamp-post glowing golden a few steps ahead, snowflakes in the light, an open wardrobe door faintly visible far behind her among the trees. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 3,
+      "narration": "When C.S. Lewis gave one, it was stranger than anyone guessed. Full spoilers for The Magician's Nephew.",
+      "image_prompt": "",
+      "chapter": "ch01",
+      "chapter_title": "Opening",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "v003",
+          "kind": "reuse",
+          "of": "img_lamp_snow",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 4,
+      "narration": "In The Lion, the Witch and the Wardrobe, the lamp-post is the first thing Lucy finds in Narnia, and it's where she meets a faun carrying parcels and an umbrella.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "A Light in the Snow",
+      "claim_ids": [
+        "C01",
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "v004",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_faun_lamp",
+          "kind": "illustration",
+          "prompt": "Charming, wintry, gentle, non-graphic. Under an old iron gas lamp-post glowing golden in a snowy fir wood at dusk, a gentle faun with curly hair, small horns, goat legs and a red woollen scarf, holding an umbrella over his head and an armful of brown paper parcels, stops in surprise in front of a small girl of about eight with short fair hair, in a 1940s woollen cardigan and pleated skirt, both looking at each other, snow falling. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 5,
+      "narration": "That faun is where the whole story started. Lewis said the book began with a picture he'd carried in his head since he was about sixteen: a faun with an umbrella and parcels, in a snowy wood.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "A Light in the Snow",
+      "claim_ids": [
+        "C05"
+      ],
+      "visuals": [
+        {
+          "id": "img_faun_alone",
+          "kind": "illustration",
+          "prompt": "Dreamlike, soft, wintry, non-graphic. a gentle faun with curly hair, small horns, goat legs and a red woollen scarf, holding an umbrella over his head and an armful of brown paper parcels, walks alone through a quiet snowy wood, seen from the side, his breath misting, the edges of the picture fading into white like a remembered daydream. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 6,
+      "narration": "The picture, as he described it, doesn't mention a lamp-post. But in the book, the lamp-post becomes a landmark. The faun describes his whole country as everything between the lamp-post and a great castle on the eastern sea.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "A Light in the Snow",
+      "claim_ids": [
+        "C05",
+        "C02"
+      ],
+      "visuals": [
+        {
+          "id": "v007",
+          "kind": "text_card",
+          "style": "stamp",
+          "heading": "FROM THE LAMP-POST TO THE EASTERN SEA",
+          "lines": [
+            "The Lion, the Witch and the Wardrobe, ch. 2"
+          ],
+          "rows": [],
+          "motion": "none",
+          "bg_of": "img_faun_lamp"
+        }
+      ]
+    },
+    {
+      "scene_number": 7,
+      "narration": "It even gives a liar away. Edmund pretends he's never been to Narnia, until he lets slip that they ought to head for the lamp-post.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "A Light in the Snow",
+      "claim_ids": [
+        "C03"
+      ],
+      "visuals": [
+        {
+          "id": "img_edmund_slip",
+          "kind": "illustration",
+          "prompt": "Tense, wintry, non-graphic. In a snowy fir wood by day, a boy of about ten with dark hair and a sulky face, in a grey 1940s school jumper and shorts points the way ahead with a careless hand, while two older children and a small girl of about eight with short fair hair, in a 1940s woollen cardigan and pleated skirt turn to stare at him in sudden realisation, a lamp-post just visible far off between the trees. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 8,
+      "narration": "And at the very end, the four children, now grown kings and queens, ride after a white stag and come upon it again. They half remember it, as if from a dream. A few steps on, branches become coats, and they tumble out of the wardrobe as children, in the very same hour they left.",
+      "image_prompt": "",
+      "chapter": "ch02",
+      "chapter_title": "A Light in the Snow",
+      "claim_ids": [
+        "C04"
+      ],
+      "visuals": [
+        {
+          "id": "img_royals_lamp",
+          "kind": "illustration",
+          "prompt": "Golden, wistful, non-graphic. Two grown young kings and two grown young queens in rich hunting clothes and simple gold circlets stand in a thicket of a sunlit forest, gazing curiously at an old iron lamp-post overgrown with ivy, a white stag vanishing between the trees beyond. No text.",
+          "motion": "zoom_in",
+          "look": "golden_age"
+        }
+      ]
+    },
+    {
+      "scene_number": 9,
+      "narration": "The book gives no explanation at all. The book came out on the 16th of October 1950, and the lamp-post simply stands there, lit, in a forest with no streets.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Five Years Without an Answer",
+      "claim_ids": [
+        "C06"
+      ],
+      "visuals": [
+        {
+          "id": "v010",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_study_1950",
+          "kind": "illustration",
+          "prompt": "Quiet, scholarly, warm, non-graphic. A cluttered 1950s English study at evening, a typewriter-free wooden desk with a fountain pen, a stack of handwritten manuscript pages, a pipe in an ashtray, tall bookshelves, a green-shaded desk lamp, rain on the window. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 10,
+      "narration": "He had actually started the story that explains it in 1949, right after the first book. But it stalled more than once, and he didn't finish it until early 1954.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Five Years Without an Answer",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "v012",
+          "kind": "text_card",
+          "style": "rows",
+          "heading": "THE LONG WAIT",
+          "lines": [],
+          "rows": [
+            [
+              "1949",
+              "the prequel begun"
+            ],
+            [
+              "1950",
+              "The Lion, the Witch and the Wardrobe published"
+            ],
+            [
+              "1954",
+              "the prequel finished"
+            ],
+            [
+              "1955",
+              "The Magician's Nephew published"
+            ]
+          ],
+          "motion": "none"
+        }
+      ]
+    },
+    {
+      "scene_number": 11,
+      "narration": "It was published on the 2nd of May 1955, the sixth Narnia book to come out, but the first in the story's own timeline. So it was four and a half years before readers learned where the lamp-post came from.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Five Years Without an Answer",
+      "claim_ids": [
+        "C07"
+      ],
+      "visuals": [
+        {
+          "id": "img_new_book",
+          "kind": "illustration",
+          "prompt": "Warm, nostalgic, non-graphic. A child's hands in 1950s cardigan sleeves open a brand-new plain cloth-bound hardback book with a blank green cover and no title, at a kitchen table by a sunny window, a cup of tea beside it. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 12,
+      "narration": "And the answer begins somewhere nobody expected: a London street, around 1900.",
+      "image_prompt": "",
+      "chapter": "ch03",
+      "chapter_title": "Five Years Without an Answer",
+      "claim_ids": [
+        "C08"
+      ],
+      "visuals": [
+        {
+          "id": "img_london_1900",
+          "kind": "illustration",
+          "prompt": "Atmospheric, bustling, non-graphic. A wet Edwardian London street around 1900 at dusk, horse-drawn hansom cabs, people in top hats and long skirts, a row of black iron gas street lamps glowing along the pavement, fog in the distance. No text.",
+          "motion": "pan_right",
+          "look": "neutral"
+        }
+      ]
+    },
+    {
+      "scene_number": 13,
+      "narration": "In The Magician's Nephew, two children, Digory and Polly, use magic rings made by Digory's uncle, Andrew. They reach a dead world called Charn, and wake its queen, Jadis. And she follows them home, to London.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Fight at the Lamp-Post",
+      "claim_ids": [
+        "C23"
+      ],
+      "visuals": [
+        {
+          "id": "v015",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_queen_london",
+          "kind": "illustration",
+          "prompt": "Dramatic, comic-tense, non-graphic. a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, far taller than everyone around her, strides down a crowded Edwardian London street at dusk, astonished onlookers in hats stepping back, gas lamps glowing, a hansom cab behind her. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 14,
+      "narration": "As a crowd and the police close in, Jadis wrenches the iron cross-bar off a lamp-post and swings it to drive them back.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Fight at the Lamp-Post",
+      "claim_ids": [
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "img_queen_bar",
+          "kind": "illustration",
+          "prompt": "Dramatic, non-graphic, non-violent. On a wet Edwardian London street at dusk, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown stands beside an old iron gas street lamp, holding high a long bent iron bar she has torn from it, a wary crowd and a few London policemen in tall helmets keeping their distance, the gas flame flickering. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 15,
+      "narration": "Digory grabs hold of her with a magic ring, to drag her out of our world. But everyone touching is pulled along too: Polly, Uncle Andrew, a London cabman named Frank, and his horse, Strawberry. And the bar comes with them, still in her hand.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Fight at the Lamp-Post",
+      "claim_ids": [
+        "C10",
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "img_chain",
+          "kind": "illustration",
+          "prompt": "Swirling, magical, non-graphic. A chain of figures caught in a whirl of green light: a boy of about twelve with untidy brown hair, in a grey Edwardian jacket and knee breeches gripping the heel of a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown, a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress holding his hand, a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat clinging on, and a sturdy London cabman in a bowler hat holding the bridle of a brown cart horse, all being pulled upward and away, a London street fading below. No text.",
+          "motion": "zoom_out"
+        }
+      ]
+    },
+    {
+      "scene_number": 16,
+      "narration": "After a brief stop in a quiet, in-between wood, they end up somewhere completely dark and empty. And then, in the dark, a voice begins to sing.",
+      "image_prompt": "",
+      "chapter": "ch04",
+      "chapter_title": "The Fight at the Lamp-Post",
+      "claim_ids": [
+        "C10"
+      ],
+      "visuals": [
+        {
+          "id": "img_dark_void",
+          "kind": "illustration",
+          "prompt": "Mysterious, hushed, non-graphic. Almost total darkness, a few small dim figures and a horse barely visible standing on flat empty ground, and far off on the horizon the very first faint glow of light, as if something is about to begin. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 17,
+      "narration": "The singer is a great lion. As he sings, stars come out, then the sun rises, and grass and trees spread across the empty land. Polly notices that what appears seems to follow the notes of the song.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Thrown at the Singer",
+      "claim_ids": [
+        "C11"
+      ],
+      "visuals": [
+        {
+          "id": "v020",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_lion_singing",
+          "kind": "illustration",
+          "prompt": "Wondrous, golden, non-graphic. a great golden lion with a deep mane and a kind, solemn face stands on a low hill at sunrise, mouth open as if singing, ribbons of golden light rising from newborn grass and young trees spreading across a wide empty valley below, the last stars fading. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 18,
+      "narration": "Jadis doesn't wait to see more. She hurls the iron bar straight at the lion's head.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Thrown at the Singer",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_queen_throws",
+          "kind": "illustration",
+          "prompt": "Dramatic, tense, non-graphic. At the edge of a new green valley at sunrise, a very tall, pale queen with a fierce, beautiful face and black hair under a thin jewelled crown, in a long crimson gown draws back her arm to hurl a bent iron bar, her face twisted with fury, golden light streaming past her. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 19,
+      "narration": "It strikes him right between the eyes, and it does nothing at all. He doesn't even pause. The bar drops into the new grass.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Thrown at the Singer",
+      "claim_ids": [
+        "C12"
+      ],
+      "visuals": [
+        {
+          "id": "img_bar_grass",
+          "kind": "illustration",
+          "prompt": "Quiet, luminous, non-graphic. Close view of a long bent black iron bar lying in fresh, dewy, bright green new grass at sunrise, tiny new shoots and flowers around it, soft golden light. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 20,
+      "narration": "And then it starts to grow. A little later the children spot it: a small lamp-post, pushing up out of the ground, growing just like a young tree.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Thrown at the Singer",
+      "claim_ids": [
+        "C13"
+      ],
+      "visuals": [
+        {
+          "id": "img_small_lamp",
+          "kind": "illustration",
+          "prompt": "Magical, wondrous, non-graphic. A small, knee-high old-fashioned iron lamp-post growing up out of fresh green grass in a new meadow like a young plant, its tiny lantern glowing, little roots and shoots at its base, morning light. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 21,
+      "narration": "This world is so new, and so full of life, that even a piece of broken street lamp takes root.",
+      "image_prompt": "",
+      "chapter": "ch05",
+      "chapter_title": "Thrown at the Singer",
+      "claim_ids": [
+        "C13",
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "v025",
+          "kind": "reuse",
+          "of": "img_small_lamp",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 22,
+      "narration": "Uncle Andrew looks at the little lamp-post and thinks only of money. Bury some old scrap iron here, he reckons, and up will come trains and battleships. He pictures a health resort.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Everything Grows Here",
+      "claim_ids": [
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "v026",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_uncle_scheme",
+          "kind": "illustration",
+          "prompt": "Comic, greedy, non-graphic. a thin, elderly gentleman with a long sharp face, untidy grey hair and a dusty dark frock coat crouches beside a small glowing lamp-post growing in a sunlit meadow, rubbing his hands together, eyes gleaming, while in a dreamy cloud above him float little images of steam trains, battleships and a grand hotel. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 23,
+      "narration": "Polly feels wonder. He feels greed. Same world, same song, and two completely different reactions.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Everything Grows Here",
+      "claim_ids": [
+        "C11",
+        "C14"
+      ],
+      "visuals": [
+        {
+          "id": "img_polly_wonder",
+          "kind": "illustration",
+          "prompt": "Gentle, luminous, non-graphic. a girl of about eleven with long dark plaits, in a blue Edwardian pinafore dress stands in a sunlit new meadow, face lit with wonder, watching flowers and young trees open around her, golden light on her face. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 24,
+      "narration": "And he isn't wrong about the soil. When the children plant a toffee, by morning it's grown into a toffee tree.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Everything Grows Here",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "img_toffee_tree",
+          "kind": "illustration",
+          "prompt": "Whimsical, sunny, non-graphic. A small sapling with papery pale leaves and little brown date-like fruits growing in a fresh meadow at dawn, a crumpled paper sweet bag lying in the grass beside it. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 25,
+      "narration": "Coins that fall from Uncle Andrew's pockets sprout into a golden tree and a silver tree, and gold from the golden tree makes the crowns of the very first king and queen.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Everything Grows Here",
+      "claim_ids": [
+        "C15"
+      ],
+      "visuals": [
+        {
+          "id": "img_gold_silver_trees",
+          "kind": "illustration",
+          "prompt": "Rich, magical, non-graphic. Two young trees side by side in a new meadow, one with leaves of shining gold, one with leaves of bright silver, glittering in the sun, a few small coins half-buried in the grass at their roots. No text.",
+          "motion": "pan_right"
+        }
+      ]
+    },
+    {
+      "scene_number": 26,
+      "narration": "But only one of the things that grew there started out as a weapon. And that one is still shining at the end of the book.",
+      "image_prompt": "",
+      "chapter": "ch06",
+      "chapter_title": "Everything Grows Here",
+      "claim_ids": [
+        "C16",
+        "C09"
+      ],
+      "visuals": [
+        {
+          "id": "v031",
+          "kind": "reuse",
+          "of": "img_lamp_snow",
+          "motion": "zoom_to:0.5,0.45,0.75"
+        }
+      ]
+    },
+    {
+      "scene_number": 27,
+      "narration": "On the last pages, Lewis tells us that the lamp-post the Witch planted, without ever meaning to, goes on shining day and night in the forest.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Lantern Waste",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "v032",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_lamp_forest_day",
+          "kind": "illustration",
+          "prompt": "Peaceful, green, non-graphic. An old iron lamp-post glowing softly in broad daylight among tall young oak and beech trees of an ancient-feeling forest, birds in the branches, dappled light, no people. No text.",
+          "motion": "zoom_in",
+          "look": "new_creation"
+        }
+      ]
+    },
+    {
+      "scene_number": 28,
+      "narration": "That part of the forest is known as Lantern Waste. The name lasts all the way to the final book, where its talking trees are being cut down, and a dryad runs out of the woods with the news.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Lantern Waste",
+      "claim_ids": [
+        "C18"
+      ],
+      "visuals": [
+        {
+          "id": "img_dryad",
+          "kind": "illustration",
+          "prompt": "Sorrowful, solemn, non-graphic. A tall slender tree-spirit woman with leaf-green hair and bark-like robes runs out of a forest edge in grey evening light, her hands raised in alarm, a few felled tree stumps behind her. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 29,
+      "narration": "And here's the other half of the answer. Digory brings home an apple from that new world, and plants its core in a London garden. Years later the tree blows down in a storm, and he has its wood made into a wardrobe.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Lantern Waste",
+      "claim_ids": [
+        "C17"
+      ],
+      "visuals": [
+        {
+          "id": "img_wardrobe_tree",
+          "kind": "illustration",
+          "prompt": "Warm, nostalgic, non-graphic. In a cosy Edwardian workshop, a craftsman's half-finished tall carved wooden wardrobe stands beside a great fallen apple-tree trunk and stacked planks of pale wood, sawdust in the sunlight. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 30,
+      "narration": "So the wardrobe Lucy walks through, and the lamp-post she finds on the other side, both came from that one adventure.",
+      "image_prompt": "",
+      "chapter": "ch07",
+      "chapter_title": "Lantern Waste",
+      "claim_ids": [
+        "C17",
+        "C16",
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "v036",
+          "kind": "reuse",
+          "of": "img_lucy_lamp",
+          "motion": "zoom_to:0.5,0.4,0.65"
+        }
+      ]
+    },
+    {
+      "scene_number": 31,
+      "narration": "As far as we could find, Lewis never said what the lamp-post means. So what follows is interpretation.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "What Does It Mean?",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "v037",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_lamp_dusk",
+          "kind": "illustration",
+          "prompt": "Contemplative, wintry, non-graphic. An old iron lamp-post glowing at the border where a snowy forest meets the edge of a darker wood at dusk, half its light falling on snow and half on shadow, no people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "scene_number": 32,
+      "narration": "One reading goes like this. Jadis brings a weapon from an industrial city and throws it at the one who is creating. It can't hurt him. Instead it becomes a light, burning in the forest, and a signpost on the border between two worlds.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "What Does It Mean?",
+      "claim_ids": [
+        "C19",
+        "C12",
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "v039",
+          "kind": "reuse",
+          "of": "img_bar_grass",
+          "motion": "zoom_to:0.5,0.5,0.7"
+        }
+      ]
+    },
+    {
+      "scene_number": 33,
+      "narration": "Some readers see in that the old idea of evil being turned to good. Others think Lewis was simply tying up a loose end from the first book. The books don't settle it.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "What Does It Mean?",
+      "claim_ids": [
+        "C19"
+      ],
+      "visuals": [
+        {
+          "id": "v040",
+          "kind": "reuse",
+          "of": "img_lamp_dusk",
+          "motion": "zoom_to:0.5,0.4,0.6"
+        }
+      ]
+    },
+    {
+      "scene_number": 34,
+      "narration": "And the real lamp-post behind it? Lewis went to school in Malvern, in England, from 1911, and the town's old gas lamps are often said to have inspired it. But that claim comes from local tradition, not from Lewis.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "What Does It Mean?",
+      "claim_ids": [
+        "C20"
+      ],
+      "visuals": [
+        {
+          "id": "img_malvern_lamps",
+          "kind": "illustration",
+          "prompt": "Nostalgic, misty, non-graphic. An old cast-iron gas lamp on a quiet hillside path above a small English spa town of Victorian houses, green hills rising behind, morning mist, no people. No text.",
+          "motion": "pan_right",
+          "look": "neutral"
+        }
+      ]
+    },
+    {
+      "scene_number": 35,
+      "narration": "In Oxford, a doorway in a narrow lane, with a lion's head and two golden fauns, gets the same kind of story. Guidebooks admit it may or may not be true. Neither tale has any evidence from Lewis himself.",
+      "image_prompt": "",
+      "chapter": "ch08",
+      "chapter_title": "What Does It Mean?",
+      "claim_ids": [
+        "C21"
+      ],
+      "visuals": [
+        {
+          "id": "img_oxford_door",
+          "kind": "illustration",
+          "prompt": "Atmospheric, historic, non-graphic. A narrow old stone lane in an English university city at dusk, a heavy wooden door with a carved lion's-head door knocker framed by two small gilded carved faun figures, a lantern glowing nearby, no people. No text.",
+          "motion": "zoom_in",
+          "look": "neutral"
+        }
+      ]
+    },
+    {
+      "scene_number": 36,
+      "narration": "Netflix's new film of The Magician's Nephew, directed by Greta Gerwig, opens in theaters on February 12th, 2027, and comes to Netflix in April.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "A Light That Grew",
+      "claim_ids": [
+        "C22"
+      ],
+      "visuals": [
+        {
+          "id": "v043",
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_cinema",
+          "kind": "illustration",
+          "prompt": "Warm, anticipatory, non-graphic. The interior of a grand old empty cinema with rows of red velvet seats, a soft beam of projector light crossing the dark, a blank glowing screen. No people. No text.",
+          "motion": "zoom_in",
+          "look": "neutral"
+        }
+      ]
+    },
+    {
+      "scene_number": 37,
+      "narration": "Netflix says its newest trailer shows the lamp-post springing up out of the earth. How the film tells the rest is its own story, separate from the books.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "A Light That Grew",
+      "claim_ids": [
+        "C22"
+      ],
+      "visuals": [
+        {
+          "id": "v045",
+          "kind": "reuse",
+          "of": "img_small_lamp",
+          "motion": "zoom_to:0.5,0.5,0.7"
+        }
+      ]
+    },
+    {
+      "scene_number": 38,
+      "narration": "But in the book, it's one of the strangest origins in all of Narnia. A queen tore a piece off a London street lamp to fight with. She threw it at the one who was singing a world into life. It couldn't hurt him. So it grew, and it gave light.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "A Light That Grew",
+      "claim_ids": [
+        "C09",
+        "C12",
+        "C13",
+        "C16"
+      ],
+      "visuals": [
+        {
+          "id": "v046",
+          "kind": "reuse",
+          "of": "img_lamp_snow",
+          "motion": "zoom_to:0.5,0.45,0.7"
+        }
+      ]
+    },
+    {
+      "scene_number": 39,
+      "narration": "And one winter night, a little girl stepping out of a wardrobe saw it burning in the snow, and wondered why it was there. Now you know.",
+      "image_prompt": "",
+      "chapter": "ch09",
+      "chapter_title": "A Light That Grew",
+      "claim_ids": [
+        "C01"
+      ],
+      "visuals": [
+        {
+          "id": "v047",
+          "kind": "reuse",
+          "of": "img_lucy_lamp",
+          "motion": "zoom_out"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "chapter_id": "ch07",
+  "summary": "The lamp-post shines on; the name; the wardrobe link; the last book.",
+  "segments": [
+    {
+      "narration": "On the last pages, Lewis tells us that the lamp-post the Witch planted, without ever meaning to, goes on shining day and night in the forest.",
+      "claim_ids": [
+        "C16"
+      ],
+      "visuals": [
+        {
+          "kind": "chapter_card"
+        },
+        {
+          "id": "img_lamp_forest_day",
+          "kind": "illustration",
+          "prompt": "Peaceful, green, non-graphic. An old iron lamp-post glowing softly in broad daylight among tall young oak and beech trees of an ancient-feeling forest, birds in the branches, dappled light, no people. No text.",
+          "motion": "zoom_in",
+          "look": "new_creation"
+        }
+      ]
+    },
+    {
+      "narration": "That part of the forest is known as Lantern Waste. The name lasts all the way to the final book, where its talking trees are being cut down, and a dryad runs out of the woods with the news.",
+      "claim_ids": [
+        "C18"
+      ],
+      "visuals": [
+        {
+          "id": "img_dryad",
+          "kind": "illustration",
+          "prompt": "Sorrowful, solemn, non-graphic. A tall slender tree-spirit woman with leaf-green hair and bark-like robes runs out of a forest edge in grey evening light, her hands raised in alarm, a few felled tree stumps behind her. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "And here's the other half of the answer. Digory brings home an apple from that new world, and plants its core in a London garden. Years later the tree blows down in a storm, and he has its wood made into a wardrobe.",
+      "claim_ids": [
+        "C17"
+      ],
+      "visuals": [
+        {
+          "id": "img_wardrobe_tree",
+          "kind": "illustration",
+          "prompt": "Warm, nostalgic, non-graphic. In a cosy Edwardian workshop, a craftsman's half-finished tall carved wooden wardrobe stands beside a great fallen apple-tree trunk and stacked planks of pale wood, sawdust in the sunlight. No people. No text.",
+          "motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "narration": "So the wardrobe Lucy walks through, and the lamp-post she finds on the other side, both came from that one adventure.",
+      "claim_ids": [
+        "C17",
+        "C16",
+        "C01"
+      ],
+      "visuals": [
+        {
+          "kind": "reuse",
+          "of": "img_lucy_lamp",
+          "motion": "zoom_to:0.5,0.4,0.65"
+        }
+      ]
+    }
+  ]
+}

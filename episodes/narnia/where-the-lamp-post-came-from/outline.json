@@ -1,0 +1,114 @@
+{
+  "status": "Agent outline 2026-12-24 (standing owner authorization)",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Opening",
+      "purpose": "Story-led hook, 30-40 s, key frame, spoiler warning.",
+      "target_words": 71,
+      "claim_ids": [
+        "C01",
+        "C07"
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "A Light in the Snow",
+      "purpose": "The lamp-post in the first book: the faun, the landmark, Edmund's lie, the ending.",
+      "target_words": 185,
+      "claim_ids": [
+        "C01",
+        "C03",
+        "C05",
+        "C02",
+        "C04"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "Five Years Without an Answer",
+      "purpose": "The publication gap: 1950 to 1955.",
+      "target_words": 112,
+      "claim_ids": [
+        "C06",
+        "C07",
+        "C08"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "The Fight at the Lamp-Post",
+      "purpose": "Jadis in London, the cross-bar, the fall into darkness.",
+      "target_words": 131,
+      "claim_ids": [
+        "C23",
+        "C09",
+        "C10"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "Thrown at the Singer",
+      "purpose": "The creation song, the bar thrown, the bar grows.",
+      "target_words": 126,
+      "claim_ids": [
+        "C11",
+        "C12",
+        "C13",
+        "C15"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "Everything Grows Here",
+      "purpose": "Uncle Andrew's greed, the toffee tree, the gold and silver trees.",
+      "target_words": 126,
+      "claim_ids": [
+        "C14",
+        "C11",
+        "C15",
+        "C16",
+        "C09"
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "Lantern Waste",
+      "purpose": "The lamp-post shines on; the name; the wardrobe link; the last book.",
+      "target_words": 129,
+      "claim_ids": [
+        "C16",
+        "C18",
+        "C17",
+        "C01"
+      ]
+    },
+    {
+      "id": "ch08",
+      "title": "What Does It Mean?",
+      "purpose": "Interpretation, labelled; the Malvern and Oxford traditions.",
+      "target_words": 173,
+      "claim_ids": [
+        "C19",
+        "C12",
+        "C16",
+        "C20",
+        "C21"
+      ]
+    },
+    {
+      "id": "ch09",
+      "title": "A Light That Grew",
+      "purpose": "The film (dates only), the close.",
+      "target_words": 130,
+      "claim_ids": [
+        "C22",
+        "C09",
+        "C12",
+        "C13",
+        "C16",
+        "C01"
+      ]
+    }
+  ]
+}
